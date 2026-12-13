@@ -92,7 +92,9 @@ async function verifyRoutes(paths) {
       const canonical = '/games/star-letter' + path;
       for (const url of [canonical, path]) {
         const response = await request(url);
-        assert.equal(response.headers.get('content-type')?.split(';')[0], expected.type, url);
+        const mime = response.headers.get('content-type')?.split(';')[0];
+        // Vercel and the original media host use equivalent WAV MIME labels.
+        assert.equal(mime === 'audio/wave' ? 'audio/wav' : mime, expected.type, url);
         assert.equal(hash(await bytes(response)), expected.sha256, url);
       }
     });
