@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {IDBFactory,IDBObjectStore} from 'fake-indexeddb';
-import {PROJECT_LIMIT,WRITE_LIMIT,assertWritableProjectSize,isLargeProject,projectWriteLimit} from '../src/storage-policy.mjs';
-import {saveProject,loadProject,objectURL,blobOf,usage} from '../src/storage.mjs';
+import {PROJECT_LIMIT,WRITE_LIMIT,assertWritableProjectSize,isLargeProject,projectWriteLimit} from '../apps/maker/src/storage-policy.mjs';
+import {saveProject,loadProject,objectURL,blobOf,usage} from '../apps/maker/src/storage.mjs';
 import {setup,wait} from './p1c-dom-harness.mjs';
 const p=()=>({id:'experimental-5gb-unit',storagePolicy:{version:1,mode:'experimental-5gb',testProject:true},title:'測試',images:[],chapters:[{id:'c',title:'劇情',events:[{id:'e',type:'dialogue',text:'測試'}]}]});
 test('r4 explicit test project alone can use the 5e9 policy; normal projects and invalid markers retain 2GiB protection',()=>{const q=p();assert.equal(projectWriteLimit(q),PROJECT_LIMIT);assertWritableProjectSize(PROJECT_LIMIT,q);assert.throws(()=>assertWritableProjectSize(PROJECT_LIMIT+1,q),/政策上限/);for(const normal of [{},{...q,id:'important'},{...q,storagePolicy:{version:1,mode:'experimental-5gb'}}]){assert.equal(isLargeProject(normal),false);assert.throws(()=>assertWritableProjectSize(WRITE_LIMIT+1,normal),/未開始寫入/)}});

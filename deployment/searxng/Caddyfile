@@ -1,0 +1,7 @@
+{$SEARXNG_HOSTNAME} {
+  @unauthorized not header X-Krate-Search-Key {$SEARXNG_ACCESS_TOKEN}
+  respond @unauthorized "Not found" 404
+  reverse_proxy core:8080 {
+    header_up -X-Krate-Search-Key
+  }
+}

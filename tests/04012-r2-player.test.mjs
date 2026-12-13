@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import JSZip from 'jszip';
 import {setup,wait,set} from './p1c-dom-harness.mjs';
-import {gameUI,elementStyle} from '../src/game-ui.mjs';
+import {gameUI,elementStyle} from '../apps/maker/src/game-ui.mjs';
 
 for(const device of ['desktop','mobile'])test('r2 Player: existing dialogue radius control applies 0/4/8/custom, saves, restores and reaches the real '+device+' renderer',{timeout:10000},async()=>{
  const h=await setup();try{h.w.__tools('gameDesigner');await wait();set(h.w,h.d.querySelector('[aria-label="畫面編輯版面"]'),device);await wait();const before=JSON.stringify(h.w.__p().chapters);for(const n of [0,4,8,13]){set(h.w,h.d.querySelector('[aria-label="圓角 px"]'),String(n));await wait();assert.equal(gameUI(h.w.__p(),device).elements.dialogue.radius,n)}await h.w.KoiStorage.saveProject(h.w.__p());const restored=await h.w.KoiStorage.loadProject(h.w.__p().id);assert.equal(gameUI(restored,device).elements.dialogue.radius,13);h.w.KoiPlayer.mount(restored,{start:{chapter:0,index:0},previewDevice:device});await wait(140);assert.equal(h.d.querySelector('.koi-player .game-textbox').style.borderRadius,'13px');assert.equal(JSON.stringify(h.w.__p().chapters),before);assert.equal(h.errors.length,0)}finally{h.dom.window.close()}

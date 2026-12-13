@@ -1,0 +1,3 @@
+import {readChatSources} from './chat-sources.mjs';
+const list=document.querySelector('[data-chat-source-list]');
+if(list){const rows=readChatSources();if(rows.length){list.replaceChildren();for(const row of rows){const item=document.createElement('p'),link=document.createElement('a');link.href=row.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=row.title;const stamp=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'short',timeStyle:'short',hour12:false}).format(new Date(row.checkedAt));item.append(link,document.createTextNode('（讀取：'+stamp+'）'));list.append(item);}}}

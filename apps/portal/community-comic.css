@@ -1,0 +1,26 @@
+@font-face{font-family:ComicHandwritten;src:url('/fonts/works-handwritten-068r5.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+body.comic-page{position:relative;isolation:isolate;background:#f7f9fd}
+body.comic-page::before{content:'';display:block;position:fixed;inset:-25px;z-index:-2;background:url('/images/comic-street-068r3.webp') center/cover no-repeat;filter:blur(10px);opacity:.18;pointer-events:none;transform:none;animation:none;mask-image:none}
+body.comic-page::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(#fff9 1.2px,transparent 1.7px) 0 0/12px 12px}
+.comic-page>.site-breadcrumb{background:transparent;margin-bottom:0;padding-bottom:14px;position:relative;z-index:1}
+.community-making{max-width:1520px;margin:auto;padding:38px 60px 105px;color:#5a4b6a}
+.community-making h1{margin:0 0 55px;font:400 32px/1.6 system-ui,sans-serif;letter-spacing:.08em}
+.community-making-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:65px 40px}
+.community-making-item{min-width:0}
+.community-making-image{aspect-ratio:16/10;position:relative;background:linear-gradient(120deg,#f9f6fb,#f2f7fb);border-bottom:2px solid #efbfdc}
+.community-making-item:nth-child(3n+2) .community-making-image{border-color:#c7afe9}
+.community-making-item:nth-child(3n) .community-making-image{border-color:#acdff1}
+.community-making h2{margin:22px 0 0;font:400 25px/1.6 system-ui,sans-serif;letter-spacing:.03em}
+@media(max-width:760px){.community-making{padding:25px 24px 80px}
+.community-making h1{font-size:28px;margin-bottom:35px}
+.community-making-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px 22px}
+.community-making h2{font-size:22px;margin-top:17px}
+}
+@media(max-width:480px){.community-making-grid{grid-template-columns:1fr;gap:40px}
+.community-making-image{aspect-ratio:16/10}
+.community-making h2{font-size:23px}
+}
+.community-making{width:100%;box-sizing:border-box;position:relative;z-index:1}
+body.comic-page::before,body.comic-page::after{z-index:0}
+.comic-page>.site-footer{position:relative;z-index:1}
+body.community-making-page::after{display:none}

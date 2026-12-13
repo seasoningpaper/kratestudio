@@ -4,20 +4,25 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node portal/build.mjs && node scripts/validate-worker.mjs",
+    "build": "npm run build:vercel",
+    "pretest": "npm run build:vercel && npm run build:editor-r4",
     "test": "node scripts/test-local.mjs",
     "predev": "npm run build",
     "dev": "node scripts/serve-local.mjs",
     "start": "node scripts/serve-local.mjs",
-    "test:local": "node scripts/test-local.mjs",
+    "test:local": "npm test",
     "test:all": "node scripts/test-local.mjs --all",
     "check:assets": "node scripts/verify-static-assets.mjs",
-    "test:softflow": "node --test --test-concurrency=1 --test-timeout=30000 tests/0410-r3-gui.test.mjs tests/0410-r3-integration.test.mjs",
-    "build:editor-r4": "node scripts/generate-feature-matrix.mjs && node scripts/generate-script-guide.mjs && node scripts/generate-features.mjs && node scripts/generate-game-skins.mjs && node scripts/build-editor-styles.mjs && node scripts/bundle.mjs && node scripts/build-worker.mjs && node scripts/validate-worker.mjs",
-    "test:portal": "node --test tests/portal-foundation.test.mjs"
+    "test:softflow": "node --test tests/04012-r4-blocks.test.mjs tests/04012-r4-player.test.mjs",
+    "build:editor-r4": "node scripts/prepare-editor.mjs && node scripts/generate-feature-matrix.mjs && node scripts/generate-script-guide.mjs && node scripts/generate-features.mjs && node scripts/generate-game-skins.mjs && node scripts/build-editor-styles.mjs && node scripts/bundle.mjs",
+    "test:portal": "node --test --test-concurrency=2 tests/portal-foundation.test.mjs tests/works-arrow-068r3.test.mjs tests/portal-regressions.test.mjs tests/mascot-drag-064r3.test.mjs tests/portal-home-intro.test.mjs",
+    "build:vercel": "node scripts/build-vercel.mjs",
+    "verify:vercel": "node scripts/verify-site.mjs",
+    "verify:site": "node scripts/verify-site.mjs"
   },
   "dependencies": {
     "jszip": "^3.10.1",
+    "phaser": "3.90.0",
     "qrcode": "^1.5.4",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
@@ -27,7 +32,9 @@
     "esbuild": "^0.25.0",
     "fake-indexeddb": "^6.2.0",
     "jsdom": "^26.0.0",
-    "jsqr": "^1.4.0"
+    "jsqr": "^1.4.0",
+    "nerdamer": "^1.1.13",
+    "playwright": "^1.66.0"
   },
   "packageManager": "npm@11.9.0",
   "engines": {

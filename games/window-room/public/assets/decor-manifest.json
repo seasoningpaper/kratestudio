@@ -1,0 +1,528 @@
+{
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "authors": [
+    "Pixel-Boy",
+    "AAA"
+  ],
+  "license": "CC0-1.0",
+  "images": {
+    "key-w": {
+      "file": "interface/key-w.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyW.png"
+    },
+    "key-a": {
+      "file": "interface/key-a.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyA.png"
+    },
+    "key-s": {
+      "file": "interface/key-s.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyS.png"
+    },
+    "key-d": {
+      "file": "interface/key-d.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyD.png"
+    },
+    "key-e": {
+      "file": "interface/key-e.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyE.png"
+    },
+    "key-h": {
+      "file": "interface/key-h.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyH.png"
+    },
+    "key-r": {
+      "file": "interface/key-r.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyR.png"
+    },
+    "key-shift": {
+      "file": "interface/key-shift.png",
+      "width": 30,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyShift.png"
+    },
+    "key-ctrl": {
+      "file": "interface/key-ctrl.png",
+      "width": 26,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyCtrl.png"
+    },
+    "key-escape": {
+      "file": "interface/key-escape.png",
+      "width": 18,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/KeyEscape.png"
+    },
+    "key-1": {
+      "file": "interface/key-1.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key1.png"
+    },
+    "key-2": {
+      "file": "interface/key-2.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key2.png"
+    },
+    "key-3": {
+      "file": "interface/key-3.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key3.png"
+    },
+    "key-4": {
+      "file": "interface/key-4.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key4.png"
+    },
+    "key-5": {
+      "file": "interface/key-5.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key5.png"
+    },
+    "key-6": {
+      "file": "interface/key-6.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key6.png"
+    },
+    "key-7": {
+      "file": "interface/key-7.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key7.png"
+    },
+    "key-8": {
+      "file": "interface/key-8.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key8.png"
+    },
+    "key-9": {
+      "file": "interface/key-9.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Input/Keyboard/Key9.png"
+    },
+    "mouse-left": {
+      "file": "interface/mouse-left.png",
+      "width": 15,
+      "height": 20,
+      "source": "Ui/Input/Mouse/MouseButtonLeft.png"
+    },
+    "mouse-right": {
+      "file": "interface/mouse-right.png",
+      "width": 15,
+      "height": 20,
+      "source": "Ui/Input/Mouse/MouseButtonRight.png"
+    },
+    "mouse-wheel-up": {
+      "file": "interface/mouse-wheel-up.png",
+      "width": 15,
+      "height": 24,
+      "source": "Ui/Input/Mouse/MouseWheelUp.png"
+    },
+    "mouse-wheel-down": {
+      "file": "interface/mouse-wheel-down.png",
+      "width": 15,
+      "height": 20,
+      "source": "Ui/Input/Mouse/MouseWheelDown.png"
+    },
+    "mouse": {
+      "file": "interface/mouse.png",
+      "width": 15,
+      "height": 20,
+      "source": "Ui/Input/Mouse/Mouse.png"
+    },
+    "panel-wood": {
+      "file": "interface/panel-wood.png",
+      "width": 16,
+      "height": 16,
+      "source": "Ui/Theme/Theme Wood/nine_path_panel_3.png"
+    },
+    "panel-cream": {
+      "file": "interface/panel-cream.png",
+      "width": 16,
+      "height": 16,
+      "source": "Ui/Theme/Theme Wood/nine_path_panel_disabled.png"
+    },
+    "button": {
+      "file": "interface/button.png",
+      "width": 16,
+      "height": 8,
+      "source": "Ui/Theme/Theme Wood/button_normal.png"
+    },
+    "button-hover": {
+      "file": "interface/button-hover.png",
+      "width": 16,
+      "height": 8,
+      "source": "Ui/Theme/Theme Wood/button_hover.png"
+    },
+    "slot-selected": {
+      "file": "interface/slot-selected.png",
+      "width": 8,
+      "height": 8,
+      "source": "Ui/Theme/Theme Wood/nine_path_focus.png"
+    },
+    "page-left": {
+      "file": "interface/page-left.png",
+      "width": 16,
+      "height": 16,
+      "source": "Ui/Theme/Theme Wood/arrow_left.png"
+    },
+    "page-right": {
+      "file": "interface/page-right.png",
+      "width": 16,
+      "height": 16,
+      "source": "Ui/Theme/Theme Wood/arrow_right.png"
+    },
+    "option-pointer": {
+      "file": "interface/option-pointer.png",
+      "width": 13,
+      "height": 13,
+      "source": "Ui/Arrow.png"
+    },
+    "heart": {
+      "file": "interface/heart.png",
+      "width": 64,
+      "height": 16,
+      "source": "Ui/Receptacle/Heart3.png"
+    },
+    "book-icon": {
+      "file": "interface/book-icon.png",
+      "width": 9,
+      "height": 9,
+      "source": "Items/WeaponCharacter/Book/Sprite.png"
+    },
+    "sun-icon": {
+      "file": "interface/sun-icon.png",
+      "width": 24,
+      "height": 24,
+      "source": "Ui/Skill Icon/Meteo/Sun.png"
+    },
+    "rain-icon": {
+      "file": "interface/rain-icon.png",
+      "width": 24,
+      "height": 24,
+      "source": "Ui/Skill Icon/Meteo/Rain.png"
+    },
+    "panel-paper": {
+      "file": "interface/panel-paper.png",
+      "width": 16,
+      "height": 16,
+      "source": [
+        "Ui/Theme/Theme Wood/nine_path_panel_3.png",
+        "Ui/Theme/Theme Wood/nine_path_panel_disabled.png"
+      ],
+      "operation": "source-only center replacement; 4px nine-slice"
+    },
+    "lamp-post": {
+      "file": "decor/lamp-post.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        96,
+        48,
+        112,
+        80
+      ]
+    },
+    "stove": {
+      "file": "decor/stove.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        128,
+        0,
+        144,
+        16
+      ]
+    },
+    "clay-oven": {
+      "file": "decor/clay-oven.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        192,
+        0,
+        208,
+        16
+      ]
+    },
+    "counter": {
+      "file": "decor/counter.png",
+      "width": 48,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        176,
+        16,
+        224,
+        32
+      ]
+    },
+    "bookshelf": {
+      "file": "decor/bookshelf.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        128,
+        112,
+        160,
+        144
+      ]
+    },
+    "display-shelf": {
+      "file": "decor/display-shelf.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        160,
+        112,
+        192,
+        144
+      ]
+    },
+    "tall-plant": {
+      "file": "decor/tall-plant.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        0,
+        80,
+        16,
+        112
+      ]
+    },
+    "cashbox": {
+      "file": "decor/cashbox.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        64,
+        144,
+        80,
+        160
+      ]
+    },
+    "wall-books": {
+      "file": "decor/wall-books.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        48,
+        112,
+        64,
+        144
+      ]
+    },
+    "cupboard": {
+      "file": "decor/cupboard.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        32,
+        128,
+        48,
+        144
+      ]
+    },
+    "table-small": {
+      "file": "decor/table-small.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        48,
+        144,
+        64,
+        160
+      ]
+    },
+    "pot": {
+      "file": "decor/pot.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        80,
+        0,
+        96,
+        16
+      ]
+    },
+    "potted-flower": {
+      "file": "decor/potted-flower.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        0,
+        128,
+        16,
+        144
+      ]
+    },
+    "tatami": {
+      "file": "decor/tatami.png",
+      "width": 64,
+      "height": 64,
+      "source": "Backgrounds/Tilesets/Interior/TilesetInteriorFloor.png",
+      "crop": [
+        176,
+        0,
+        240,
+        64
+      ]
+    },
+    "tatami-center": {
+      "file": "decor/tatami-center.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/Interior/TilesetInteriorFloor.png",
+      "crop": [
+        192,
+        16,
+        208,
+        32
+      ]
+    },
+    "floor-inlay": {
+      "file": "decor/floor-inlay.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/Interior/TilesetInteriorFloor.png",
+      "crop": [
+        80,
+        16,
+        96,
+        32
+      ]
+    },
+    "floor-stone": {
+      "file": "decor/floor-stone.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/Interior/TilesetInteriorFloor.png",
+      "crop": [
+        208,
+        208,
+        224,
+        224
+      ]
+    },
+    "flower-stand": {
+      "file": "decor/flower-stand.png",
+      "width": 32,
+      "height": 32,
+      "source": [
+        "Backgrounds/Tilesets/TilesetElement.png"
+      ],
+      "operation": "source-only shelf and plant composite"
+    },
+    "water-ripple": {
+      "file": "decor/water-ripple.png",
+      "width": 64,
+      "height": 16,
+      "source": "Backgrounds/Animated/Water Ripples/SpriteSheet16x16.png",
+      "frames": 4,
+      "frameWidth": 16,
+      "frameHeight": 16
+    },
+    "water-foam": {
+      "file": "decor/water-foam.png",
+      "width": 48,
+      "height": 16,
+      "source": "Backgrounds/Animated/Waterfall/BottomSheet16x16.png",
+      "frames": 3,
+      "frameWidth": 16,
+      "frameHeight": 16
+    },
+    "god-rays": {
+      "file": "decor/god-rays.png",
+      "width": 216,
+      "height": 102,
+      "source": "FX/Environment/Raylight.png"
+    },
+    "fog": {
+      "file": "decor/fog.png",
+      "width": 320,
+      "height": 180,
+      "source": "FX/Environment/Fog.png"
+    },
+    "spark": {
+      "file": "decor/spark.png",
+      "width": 70,
+      "height": 8,
+      "source": "FX/Particle/Spark.png",
+      "frames": 7,
+      "frameWidth": 10,
+      "frameHeight": 8
+    },
+    "rain": {
+      "file": "decor/rain.png",
+      "width": 24,
+      "height": 8,
+      "source": "FX/Particle/Rain.png",
+      "frames": 3,
+      "frameWidth": 8,
+      "frameHeight": 8
+    },
+    "dust": {
+      "file": "decor/dust.png",
+      "width": 10,
+      "height": 8,
+      "source": "FX/Particle/Spark.png",
+      "crop": [
+        20,
+        0,
+        30,
+        8
+      ]
+    },
+    "petal": {
+      "file": "decor/petal.png",
+      "width": 8,
+      "height": 8,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        240,
+        16,
+        248,
+        24
+      ]
+    },
+    "cat-tower": {
+      "file": "decor/cat-tower.png",
+      "width": 24,
+      "height": 40,
+      "source": "Ninja Adventure bench + bed wood posts",
+      "processing": "PNG crop and composite"
+    }
+  }
+}

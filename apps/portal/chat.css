@@ -1,0 +1,123 @@
+.xixi-chat {width:min(1040px,100%);max-width:1040px;min-width:0;padding-bottom:40px}
+.chat-heading {display:flex;justify-content:space-between;align-items:center;gap:20px}
+.chat-heading .page-title {margin-bottom:0}
+.chat-icon,.chat-clear {display:inline-grid;place-items:center;width:40px;height:40px;flex-shrink:0;padding:8px;border:0;border-radius:50%;background:transparent;color:#315b7d;cursor:pointer}
+.chat-clear {align-self:center;border-radius:0}
+.chat-clear svg {display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chat-mode {font-size:14px;color:#526b80;margin:8px 0 18px}
+.chat-messages {display:flex;flex-direction:column;gap:24px;height:clamp(260px,49svh,560px);min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;padding:12px 16px 24px;scroll-behavior:auto}
+.chat-row {display:flex;align-items:flex-start;gap:18px;width:100%;max-width:100%;min-width:0;flex-shrink:0}
+.chat-row.is-user {align-self:flex-end;flex-direction:row-reverse;justify-content:flex-start;max-width:100%}
+.chat-avatar {width:76px;height:76px;flex-shrink:0;border-radius:50%;background:#e9f8fd;overflow:hidden;position:relative;margin-top:4px}
+.chat-avatar img {width:200%;height:auto;max-width:none;position:absolute;left:-50%;top:-55%}
+.chat-bubble {--bubble-edge:#9d83cc;position:relative;background:#fff;border:1px solid var(--bubble-edge);border-radius:20px;box-shadow:none;padding:16px 22px;color:#2c3c4e;min-width:0;max-width:100%;line-height:1.8;font-size:18px;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;flex:1 1 0}
+.is-user .chat-bubble {--bubble-edge:#24b7d7}
+.chat-bottom {border-top:1px solid #dce9ef;padding-top:16px}
+.chat-compose {display:flex;align-items:flex-end;gap:14px}
+.chat-compose textarea {display:block;appearance:none;-webkit-appearance:none;width:100%;min-width:0;height:50px;min-height:50px;max-height:130px;resize:none;overflow-y:auto;font:inherit;font-size:16px;color:#2b4564;line-height:1.6;padding:12px 14px;background:linear-gradient(135deg,#f4f7fcbb,#eaf0f8cc);border:0;border-radius:4px;box-shadow:inset 2px 2px 5px #7181a21a,inset -2px -2px 5px #fff;}
+.chat-compose button {display:grid;place-items:center;flex-shrink:0;width:48px;height:48px;border:0;border-radius:50%;background:#15b8d8;color:#fff;padding:11px;cursor:pointer;margin-bottom:1px}
+.chat-compose button svg {display:block;width:26px;height:26px}
+.chat-compose button:disabled {opacity:.55;cursor:wait}
+.xixi-chat :is(button,a,textarea,input,summary,.chat-messages):focus,
+.xixi-chat :is(button,a,textarea,input,summary,.chat-messages):focus-visible {outline:none;box-shadow:none}
+.xixi-chat .chat-icon:focus-visible,.xixi-chat summary:focus-visible {background:#e9f3fa}
+.xixi-chat a:focus-visible {text-decoration:underline}
+.xixi-chat .chat-compose textarea:focus,.xixi-chat .chat-compose textarea:focus-visible {border:0;outline:none;box-shadow:inset 2px 2px 5px #7181a21a,inset -2px -2px 5px #fff}
+.chat-note,.chat-connect p {font-size:13px;line-height:1.8;color:#60758b}
+.chat-status {font-size:14px;color:#315a7b;line-height:1.7;min-height:20px;margin:8px 0 4px}
+.chat-status button {border:0;background:none;color:#185b89;text-decoration:underline;font:inherit;cursor:pointer;margin-left:12px}
+.chat-connect {margin-top:12px;font-size:14px;color:#3b5e7c}
+.chat-connect summary {display:flex;align-items:center;gap:4px;cursor:pointer;width:fit-content;padding:7px;border-radius:6px;list-style:none}
+.chat-connect summary::-webkit-details-marker {display:none}
+.chat-connect summary::marker {content:''}
+.chat-connect summary svg {width:22px;height:22px}
+.chat-connect summary svg:last-child {width:22px;height:22px;transition:transform .15s}
+.chat-connect[open] summary svg:last-child {transform:rotate(90deg)}
+.chat-connect form {padding:12px 0}
+.chat-key-row {display:flex;gap:12px;align-items:center;margin-top:10px}
+.chat-key-row input {min-width:0;flex:1;border:1px solid #acc6d1;border-radius:6px;padding:10px 12px;font:inherit;background:#fff}
+.chat-key-row .chat-icon {width:36px;height:36px;padding:6px}
+.chat-compose .sr-only {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:760px){
+ .xixi-chat {padding-inline:20px}
+ .chat-heading {align-items:center;gap:12px}
+ .chat-heading .page-title {font-size:30px}
+ .chat-messages {gap:20px;padding:10px 8px 24px;height:clamp(250px,46svh,440px)}
+ .chat-row {max-width:100%;gap:12px}
+ .chat-row.is-user {max-width:100%}
+ .chat-avatar {width:44px;height:44px}
+ .chat-bubble {font-size:16px;padding:12px 14px;border-radius:20px;line-height:1.8}
+ .chat-compose {gap:10px}
+ .chat-compose button {width:44px;height:44px;padding:10px;margin-bottom:1px}
+ .chat-compose textarea {font-size:16px;padding:12px 14px;min-height:50px}
+}
+@media(prefers-reduced-motion:reduce){.chat-connect summary svg:last-child{transition:none}}
+
+.chat-avatar-user {background:#24b7d7}
+.chat-tail {position:absolute;left:-21px;top:14px;width:22px;height:26px;overflow:visible;fill:#fff;stroke:var(--bubble-edge);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+.is-user .chat-tail {left:auto;right:-21px;transform:scaleX(-1)}
+.chat-row {gap:26px}
+.chat-bubble {border-radius:26px}
+.chat-messages,.chat-compose textarea,html:has(.xixi-chat) {scrollbar-width:thin;scrollbar-color:#d4deea transparent}
+.chat-messages::-webkit-scrollbar,.chat-compose textarea::-webkit-scrollbar,html:has(.xixi-chat)::-webkit-scrollbar {width:6px;height:6px}
+.chat-messages::-webkit-scrollbar-track,.chat-compose textarea::-webkit-scrollbar-track,html:has(.xixi-chat)::-webkit-scrollbar-track {background:transparent}
+.chat-messages::-webkit-scrollbar-thumb,.chat-compose textarea::-webkit-scrollbar-thumb,html:has(.xixi-chat)::-webkit-scrollbar-thumb {background:#d4deea;border-radius:6px}
+.chat-messages::-webkit-scrollbar-button,.chat-compose textarea::-webkit-scrollbar-button,html:has(.xixi-chat)::-webkit-scrollbar-button {display:none;width:0;height:0}
+@media(max-width:760px){.chat-row{gap:20px}.chat-bubble{padding:12px 14px;border-radius:22px}.chat-tail{width:18px;left:-17px}.is-user .chat-tail{left:auto;right:-17px}}
+/* Keep the composer at the foot of the available chat viewport. */
+.xixi-chat {height:var(--chat-height,calc(100dvh - 190px));min-height:300px;display:flex;flex-direction:column;padding-bottom:0}
+.chat-heading,.chat-mode,.chat-bottom {flex-shrink:0}
+.chat-messages {flex:1 1 0;height:auto;min-height:0}
+.chat-row {width:fit-content;max-width:90%;align-self:flex-start;gap:22px}
+.chat-row.is-user {width:fit-content;max-width:90%;align-self:flex-end}
+.chat-bubble {flex:0 1 auto;font-size:16px;padding:12px 18px;border-radius:22px}
+.chat-avatar {width:42px;height:42px}
+.chat-avatar img {position:static;width:100%;height:100%;object-fit:cover;max-width:100%}
+.chat-tail {width:24px;left:-23px}
+.is-user .chat-tail {left:auto;right:-23px}
+.chat-bottom {display:flex;flex-direction:column;padding-top:10px}
+.chat-note {order:0;margin:0;font-size:12px}
+.chat-connect {order:1;margin:3px 0;max-height:180px;overflow-y:auto}
+.chat-status {order:2;margin:3px 0;min-height:0}
+.chat-compose {order:3;padding:6px 0 4px}
+.chat-compose textarea {transition:background .18s ease,box-shadow .18s ease}
+.chat-compose textarea:hover:not(:focus) {background:linear-gradient(135deg,#ffffffd9,#edf0facc);box-shadow:inset 2px 2px 6px #7181a218,inset -2px -2px 6px #fff}
+.xixi-chat .chat-compose textarea:focus {background:linear-gradient(135deg,#e8edf7e6,#f3f3fbe6);box-shadow:inset 3px 3px 8px #61759024,inset -3px -3px 7px #ffffffbd}
+.xixi-chat .chat-compose textarea:focus-visible {background:linear-gradient(135deg,#e1e7f3,#eeeafa);box-shadow:inset 4px 4px 9px #61759030,inset -3px -3px 7px #ffffffbf}
+.chat-action {display:block;width:fit-content;margin-top:10px;color:#27638e;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.chat-messages{height:auto}.chat-row,.chat-row.is-user{max-width:100%;gap:18px}.chat-avatar{width:30px;height:30px}.chat-bubble{font-size:15px;padding:10px 13px;border-radius:18px}.chat-tail{width:20px;left:-19px}.is-user .chat-tail{left:auto;right:-19px}}
+html:has(.xixi-chat),body:has(.xixi-chat) {height:100%;overflow:hidden}
+body:has(.xixi-chat) > * {flex-shrink:0}
+html:has(.xixi-chat),body:has(.xixi-chat) {overflow:clip}
+/* Normal document flow: only the message history scrolls. */
+html:has(.xixi-chat),body:has(.xixi-chat) {height:auto;overflow:visible}
+body:has(.xixi-chat)>* {flex-shrink:1}
+.xixi-chat {height:auto;min-height:0;display:block;padding-top:0;padding-bottom:36px}
+.wrap.page.xixi-chat {padding-top:0}
+.chat-heading {justify-content:flex-end;min-height:32px;margin-bottom:0}
+.chat-messages {height:clamp(260px,55svh,600px);flex:none}
+.chat-bottom {display:block;padding-top:10px}
+.chat-compose {padding:6px 0}
+.chat-visually-hidden {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.chat-message-text {display:inline-grid;min-width:0;max-width:100%;vertical-align:top}
+.chat-message-text>span {grid-area:1/1;min-width:0}
+.chat-message-full {opacity:0}
+@media(max-width:760px){.chat-messages{height:clamp(260px,52svh,460px)}}
+
+/* 0.5.9_r5: roomier history, normal document flow retained. */
+.xixi-chat {width:min(1240px,100%);max-width:1240px}
+.chat-messages {height:clamp(320px,65svh,740px)}
+.chat-clear svg {width:18px;height:18px}
+.chat-row {gap:30px}
+@media(max-width:760px){.chat-messages{height:clamp(300px,58svh,550px)}.chat-row,.chat-row.is-user{gap:23px}}
+
+/* 0.6.1_r4: slightly larger conversation avatars and a centered mobile send icon. */
+.chat-avatar {width:46px;height:46px}
+@media(max-width:760px){
+ .chat-avatar {width:34px;height:34px}
+ .chat-compose button {padding:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+ .chat-compose button svg {flex:0 0 26px;width:26px;height:26px;margin:0}
+}
+
+/* Search result titles share the established chat link styling. */
+.chat-result-title {color:#27638e;text-decoration:underline;text-underline-offset:3px}

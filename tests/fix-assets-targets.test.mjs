@@ -1,7 +1,7 @@
 import test from'node:test';import assert from'node:assert/strict';
-import{assetOptions,audioOptions}from'../src/asset-options.mjs';
-import{applyVisual}from'../src/visual-state.mjs';import{resolveActorTarget}from'../src/motion-state.mjs';
-import{Engine}from'../src/engine.mjs';
+import{assetOptions,audioOptions}from'../apps/maker/src/asset-options.mjs';
+import{applyVisual}from'../apps/maker/src/visual-state.mjs';import{resolveActorTarget}from'../apps/maker/src/motion-state.mjs';
+import{Engine}from'../apps/maker/src/engine.mjs';
 import{setup,wait}from'./p1c-dom-harness.mjs';
 test('Fix-04 asset options keep stable IDs, distinguish duplicate filenames and explicitly retain missing references',()=>{const assets=[{id:'one',name:'同名.png'},{id:'two',name:'同名.png'}],before=JSON.stringify(assets),rows=assetOptions(assets,'gone');assert.deepEqual(rows.map(r=>r[0]),['one','two','gone']);assert.notEqual(rows[0][1],rows[1][1]);assert.match(rows[2][1],/缺少素材/);assert.equal(JSON.stringify(assets),before);assert.ok(assetOptions([],undefined,[['classroom','教室']]).some(r=>r[0]==='classroom'))});
 test('Fix-04 voice classification retains legacy unclassified and current wrong-role IDs without guessing substitutions',()=>{const p={audio:[{id:'v',name:'語音.wav',role:'voice'},{id:'m',name:'配樂.mp3',role:'music'},{id:'s',name:'音效.wav',role:'sound'},{id:'old',name:'舊音訊.mp3'}]};assert.deepEqual(audioOptions(p,undefined,'voice').map(r=>r[0]),['v','old']);assert.match(audioOptions(p,'m','voice').find(r=>r[0]==='m')[1],/目前引用：音樂/);assert.match(audioOptions(p,'missing','voice').at(-1)[1],/缺少素材/);assert.ok(!audioOptions(p,'synth','music').some(r=>r[1].includes('缺少素材')))});

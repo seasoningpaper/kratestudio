@@ -4,10 +4,10 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {ProjectStore} from '../src/project-store.ts';
-import {Engine} from '../../src/engine.mjs';
-import {synchronizeWorkspace,planProgramApply,applyProgramResult} from '../../src/program-sync.mjs';
-import {stackLayout} from '../../src/stack-model.mjs';
-import {positions,edges} from '../../src/flow-math.mjs';
+import {Engine} from '../../apps/maker/src/engine.mjs';
+import {synchronizeWorkspace,planProgramApply,applyProgramResult} from '../../apps/maker/src/program-sync.mjs';
+import {stackLayout} from '../../apps/maker/src/stack-model.mjs';
+import {positions,edges} from '../../apps/maker/src/flow-math.mjs';
 
 for(const size of [50,300,500])test(`${size}事件：原生SQLite與四模式資料往返、執行結果、遊戲存檔一致`,()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'koi-native-capacity-'));let store;

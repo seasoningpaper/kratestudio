@@ -1,8 +1,9 @@
+import {editorOutput} from './editor-output.mjs';
 import{writeFile}from'node:fs/promises';
 import{fileURLToPath}from'node:url';
-import{koiCommands}from'../src/script-import.mjs';
-import{commandReference,programReference,referenceFields,legacyCommands}from'../src/script-reference.mjs';
-const root=fileURLToPath(new URL('../dist/',import.meta.url));
+import{koiCommands}from'../apps/maker/src/script-import.mjs';
+import{commandReference,programReference,referenceFields,legacyCommands}from'../apps/maker/src/script-reference.mjs';
+const root=fileURLToPath(editorOutput);
 const style='body{margin:0;background:var(--sf-bg);color:var(--sf-ink);font:15px/1.8 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 22px}h1{font-size:28px;font-weight:600}h2{font-size:20px;margin-top:32px}a{color:var(--sf-primary);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--sf-primary);outline-offset:3px}.wrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:12px;vertical-align:top;border-bottom:1px solid var(--sf-divide)}th{background:var(--sf-surface);white-space:nowrap}td:nth-child(2){min-width:220px}code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}pre{padding:18px;background:var(--sf-surface);border-radius:6px;overflow:auto}@media(max-width:600px){main{padding:20px 14px}h1{font-size:23px}td,th{padding:8px}}';
 const example=`; KOI Script — Koi Maker 0.41.0_r2 範本（相容0.40.10語法）；UTF-8 .txt／.koi；先匯入素材
 ; 必要素材：room.png、hero.png、face.png、warm.mp3、voice.wav

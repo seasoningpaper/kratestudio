@@ -1,10 +1,10 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {valueDropPlan,valueDetachPlan,boundReporter,reporterOutput,inputPatch} from '../src/value-sockets.mjs';
-import {stackLayout,stackSnap} from '../src/stack-model.mjs';
-import {measuredBlockHeight} from '../src/block-measure.mjs';
-import {compileProgram,serializeEvents} from '../src/program-files.mjs';
-import {Engine} from '../src/engine.mjs';
-import {pasteCards,copyCards} from '../src/card-clipboard.mjs';
+import {valueDropPlan,valueDetachPlan,boundReporter,reporterOutput,inputPatch} from '../apps/maker/src/value-sockets.mjs';
+import {stackLayout,stackSnap} from '../apps/maker/src/stack-model.mjs';
+import {measuredBlockHeight} from '../apps/maker/src/block-measure.mjs';
+import {compileProgram,serializeEvents} from '../apps/maker/src/program-files.mjs';
+import {Engine} from '../apps/maker/src/engine.mjs';
+import {pasteCards,copyCards} from '../apps/maker/src/card-clipboard.mjs';
 const fixture=()=>({id:'p',settings:{},images:[],audio:[{id:'v',name:'voice.ogg'}],variables:{主角:'小春',次數:2},editorSettings:{reporterBlocks:[]},chapters:[{id:'c',events:[{id:'a',type:'dialogue',name:'原角色',text:'原內容',voice:'v',speed:35},{id:'b',type:'dialogue',text:'下一句'},{id:'r',type:'repeat',count:2},{id:'re',type:'repeatEnd',loopId:'r'}]}]});
 const apply=(p,plan)=>{assert.ok(plan);for(const {id,patch} of plan.patches)Object.assign(p.chapters.flatMap(c=>c.events).find(e=>e.id===id),patch);p.editorSettings.reporterBlocks=plan.reporters};
 test('P0-C string sockets retain exact Unicode, newlines, quotes, voice/speed, fallback and serialize in KOI Script',()=>{const p=fixture(),text='早安\\\"\n小春🙂\n'+'測試中文'.repeat(400);apply(p,valueDropPlan(p,0,'a','text',{kind:'string',value:text}));const e=p.chapters[0].events[0];assert.equal(e.text,text);assert.equal(e.voice,'v');assert.equal(e.speed,35);assert.equal(boundReporter(e,'text').fallback,'原內容');const result=compileProgram({kind:'script',chapterId:'c',source:serializeEvents(p.chapters[0].events)},p);assert.deepEqual(result.diagnostics,[]);assert.equal(result.events[0].text,text);assert.deepEqual(result.events[0].blockInputs,e.blockInputs);const restored=JSON.parse(JSON.stringify(p));assert.equal(new Engine(restored).text(restored.chapters[0].events[0].text),text);apply(p,valueDetachPlan(p,0,'a','text'));assert.equal(e.text,'原內容');assert.equal(p.editorSettings.reporterBlocks[0].value,text)});

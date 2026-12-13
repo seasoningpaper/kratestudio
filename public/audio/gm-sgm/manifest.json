@@ -1,0 +1,2392 @@
+{
+  "sourceSha256": "0ca929ba416bbb18054c88385635f763852177dd6ae37fb506a23b9f93247ae0",
+  "sampleRate": 44100,
+  "format": "ogg",
+  "channels": 2,
+  "quality": 2,
+  "presets": [
+    {
+      "program": 0,
+      "name": "Grand Piano",
+      "piano": true
+    },
+    {
+      "program": 1,
+      "name": "Bright Grand",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 7.246
+    },
+    {
+      "program": 2,
+      "name": "Rock Piano",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 11.61711
+    },
+    {
+      "program": 3,
+      "name": "Honky-Tonk",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.91987
+    },
+    {
+      "program": 4,
+      "name": "E.Piano Rhodes",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 11.35267
+    },
+    {
+      "program": 5,
+      "name": "E.Piano FM",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 11.09425
+    },
+    {
+      "program": 6,
+      "name": "Harpsichord",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 7,
+      "name": "Clav.",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 8,
+      "name": "Celesta",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 10.35376
+    },
+    {
+      "program": 9,
+      "name": "Glockenspiel",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 10,
+      "name": "Music Box",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 11,
+      "name": "Vibraphone",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 12,
+      "name": "Marimba",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 10.59493
+    },
+    {
+      "program": 13,
+      "name": "Xylophone",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.23876
+    },
+    {
+      "program": 14,
+      "name": "Tubular Bells",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 15,
+      "name": "Dulcimer",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.76422
+    },
+    {
+      "program": 16,
+      "name": "Drawbar Organ",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.58749
+    },
+    {
+      "program": 17,
+      "name": "Percussive Organ",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 11.09425
+    },
+    {
+      "program": 18,
+      "name": "Rock Organ",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 19,
+      "name": "Pipe Organ",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.60843
+    },
+    {
+      "program": 20,
+      "name": "Reed Organ",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.41478
+    },
+    {
+      "program": 21,
+      "name": "Accordion",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.3299
+    },
+    {
+      "program": 22,
+      "name": "Harmonica",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 23,
+      "name": "Bandoneon",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.55208
+    },
+    {
+      "program": 24,
+      "name": "Nylon Guitar",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 25,
+      "name": "Steel Guitar",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 8.31952
+    },
+    {
+      "program": 26,
+      "name": "Jazz Guitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.16734
+    },
+    {
+      "program": 27,
+      "name": "Clean Guitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.3299
+    },
+    {
+      "program": 28,
+      "name": "Mute Guitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.0
+    },
+    {
+      "program": 29,
+      "name": "Overdrive Guitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.0
+    },
+    {
+      "program": 30,
+      "name": "Distortion Guitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.08106
+    },
+    {
+      "program": 31,
+      "name": "Gt.Harmonics",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 10.71761
+    },
+    {
+      "program": 32,
+      "name": "Acoustic Bass",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 6.68495
+    },
+    {
+      "program": 33,
+      "name": "Fingered Bass",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": false,
+      "gain": 6.09675
+    },
+    {
+      "program": 34,
+      "name": "Picked Bass",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.02696
+    },
+    {
+      "program": 35,
+      "name": "Fretless Bass",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 3.93639
+    },
+    {
+      "program": 36,
+      "name": "Slap Bass 1",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.311
+    },
+    {
+      "program": 37,
+      "name": "Slap Bass 2",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.76236
+    },
+    {
+      "program": 38,
+      "name": "Synth Bass 1",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.246
+    },
+    {
+      "program": 39,
+      "name": "Synth Bass 2",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.458
+    },
+    {
+      "program": 40,
+      "name": "Violin",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.03708
+    },
+    {
+      "program": 41,
+      "name": "Viola",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.55208
+    },
+    {
+      "program": 42,
+      "name": "Cello",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.38408
+    },
+    {
+      "program": 43,
+      "name": "Contrabass",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 5.95797
+    },
+    {
+      "program": 44,
+      "name": "Tremolo Strings",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 45,
+      "name": "Pizzicato Strings",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 5.95797
+    },
+    {
+      "program": 46,
+      "name": "Harp",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.84066
+    },
+    {
+      "program": 47,
+      "name": "Timpani",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 5.88977
+    },
+    {
+      "program": 48,
+      "name": "Strings",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.5133
+    },
+    {
+      "program": 49,
+      "name": "Slow Strings",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.91452
+    },
+    {
+      "program": 50,
+      "name": "Synth Strings 1",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 11.61711
+    },
+    {
+      "program": 51,
+      "name": "Synth Strings 2",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.22428
+    },
+    {
+      "program": 52,
+      "name": "Vocal Aaah",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 5.95797
+    },
+    {
+      "program": 53,
+      "name": "Vocal Oooh",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.23876
+    },
+    {
+      "program": 54,
+      "name": "Synth Vox",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.55208
+    },
+    {
+      "program": 55,
+      "name": "OrchestraHit",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.41478
+    },
+    {
+      "program": 56,
+      "name": "Trumpet",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.91452
+    },
+    {
+      "program": 57,
+      "name": "Trombone",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.41585
+    },
+    {
+      "program": 58,
+      "name": "Tuba",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.53278
+    },
+    {
+      "program": 59,
+      "name": "MutedTrumpet",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 60,
+      "name": "French Horns",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.91452
+    },
+    {
+      "program": 61,
+      "name": "Brass 1",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.81248
+    },
+    {
+      "program": 62,
+      "name": "Synth Brass 1",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 63,
+      "name": "Synth Brass 2",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 64,
+      "name": "Soprano Sax",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.47365
+    },
+    {
+      "program": 65,
+      "name": "Alto Sax",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.12217
+    },
+    {
+      "program": 66,
+      "name": "Tenor Sax",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 67,
+      "name": "Baritone Sax",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 68,
+      "name": "Oboe",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.84172
+    },
+    {
+      "program": 69,
+      "name": "English Horn",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.50064
+    },
+    {
+      "program": 70,
+      "name": "Bassoon",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.66269
+    },
+    {
+      "program": 71,
+      "name": "Clarinet",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.11808
+    },
+    {
+      "program": 72,
+      "name": "Piccolo",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 73,
+      "name": "Flute",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.91452
+    },
+    {
+      "program": 74,
+      "name": "Recorder",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.96726
+    },
+    {
+      "program": 75,
+      "name": "Pan Flute",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 76,
+      "name": "Bottle Blow",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 77,
+      "name": "Shakuhachi",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.02696
+    },
+    {
+      "program": 78,
+      "name": "Whistle",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 11.22272
+    },
+    {
+      "program": 79,
+      "name": "Ocarina",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.246
+    },
+    {
+      "program": 80,
+      "name": "Square Wave",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 81,
+      "name": "Saw Wave",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.01775
+    },
+    {
+      "program": 82,
+      "name": "Synth Calliope",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.41478
+    },
+    {
+      "program": 83,
+      "name": "Chiffer Lead",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.02696
+    },
+    {
+      "program": 84,
+      "name": "Charang",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.81248
+    },
+    {
+      "program": 85,
+      "name": "Solo Vox",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 86,
+      "name": "5th Saw Wave",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 5.43373
+    },
+    {
+      "program": 87,
+      "name": "Bass & Lead",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 5.37153
+    },
+    {
+      "program": 88,
+      "name": "Fantasia",
+      "notes": [
+        24,
+        30,
+        36,
+        42,
+        48,
+        54,
+        60,
+        66,
+        72,
+        78,
+        84,
+        90,
+        96,
+        102,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 89,
+      "name": "Warm Pad",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.88776
+    },
+    {
+      "program": 90,
+      "name": "Polysynth",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.77458
+    },
+    {
+      "program": 91,
+      "name": "Space Voice",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.13014
+    },
+    {
+      "program": 92,
+      "name": "Bowed Glass",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 93,
+      "name": "Metal Pad",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.11808
+    },
+    {
+      "program": 94,
+      "name": "Halo Pad",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.33465
+    },
+    {
+      "program": 95,
+      "name": "Sweep Pad",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.2278
+    },
+    {
+      "program": 96,
+      "name": "Ice Rain",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 97,
+      "name": "Soundtrack",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 6.68495
+    },
+    {
+      "program": 98,
+      "name": "Crystal",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 12
+    },
+    {
+      "program": 99,
+      "name": "Atmosphere",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 8.81248
+    },
+    {
+      "program": 100,
+      "name": "Brightness",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 10.47365
+    },
+    {
+      "program": 101,
+      "name": "Goblin",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.85413
+    },
+    {
+      "program": 102,
+      "name": "Echo Drops",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 7.85413
+    },
+    {
+      "program": 103,
+      "name": "Star Theme",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": true,
+      "loopStart": 0.6,
+      "loopEnd": 2.4,
+      "gain": 9.55208
+    },
+    {
+      "program": 104,
+      "name": "Sitar",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.31952
+    },
+    {
+      "program": 105,
+      "name": "Banjo",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.0
+    },
+    {
+      "program": 106,
+      "name": "Shamisen",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.68495
+    },
+    {
+      "program": 107,
+      "name": "Koto",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.246
+    },
+    {
+      "program": 108,
+      "name": "Kalimba",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.23876
+    },
+    {
+      "program": 109,
+      "name": "Bagpipe",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 110,
+      "name": "Fiddle",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.61188
+    },
+    {
+      "program": 111,
+      "name": "Shenai",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.41585
+    },
+    {
+      "program": 112,
+      "name": "Tinkle Bell",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 113,
+      "name": "Agogo",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 10.11808
+    },
+    {
+      "program": 114,
+      "name": "Steel Drums",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 10.00226
+    },
+    {
+      "program": 115,
+      "name": "Woodblock",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 6.76236
+    },
+    {
+      "program": 116,
+      "name": "Taiko",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.94508
+    },
+    {
+      "program": 117,
+      "name": "Melodic Tom",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.13014
+    },
+    {
+      "program": 118,
+      "name": "Synth Drum",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.03708
+    },
+    {
+      "program": 119,
+      "name": "Reverse Cym.",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 8.7116
+    },
+    {
+      "program": 120,
+      "name": "Gt.FretNoise",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 121,
+      "name": "Breath Noise",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 122,
+      "name": "Seashore",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 11.48413
+    },
+    {
+      "program": 123,
+      "name": "Bird",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 124,
+      "name": "Telephone",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 12
+    },
+    {
+      "program": 125,
+      "name": "Helicopter",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 9.44274
+    },
+    {
+      "program": 126,
+      "name": "Applause",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 11.61711
+    },
+    {
+      "program": 127,
+      "name": "Gun Shot",
+      "notes": [
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "loop": false,
+      "gain": 7.08106
+    },
+    {
+      "program": 128,
+      "name": "Standard Drum Kit",
+      "notes": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "loop": false,
+      "gain": 4.31617
+    }
+  ]
+}

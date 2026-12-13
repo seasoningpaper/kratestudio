@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {IDBFactory} from 'fake-indexeddb';
-import {PROJECT_LIMIT,WRITE_LIMIT,BUFFERED_EXPORT_LIMIT,assertProjectSize,assertWritableProjectSize,assertBufferedExport} from '../src/storage-policy.mjs';
-import {objectURL,saveProject,loadProject,portable} from '../src/storage.mjs';
-import {readProjectBackup} from '../src/project-backup.mjs';
-import {zipGame} from '../src/packaging.mjs';
+import {PROJECT_LIMIT,WRITE_LIMIT,BUFFERED_EXPORT_LIMIT,assertProjectSize,assertWritableProjectSize,assertBufferedExport} from '../apps/maker/src/storage-policy.mjs';
+import {objectURL,saveProject,loadProject,portable} from '../apps/maker/src/storage.mjs';
+import {readProjectBackup} from '../apps/maker/src/project-backup.mjs';
+import {zipGame} from '../apps/maker/src/packaging.mjs';
 import {setup,wait} from './p1c-dom-harness.mjs';
 const project=()=>({id:'public-safety',title:'安全副本',chapters:[{id:'c',title:'章節',events:[{id:'d',type:'dialogue',name:'小春',text:'原台詞',custom:{nested:[true,3]}},{id:'end',type:'end',text:'完'}]}],images:[],audio:[]});
 // Synthetic size boundary only: no multi-GB buffer or browser-capacity claim.

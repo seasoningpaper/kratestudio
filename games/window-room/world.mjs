@@ -1,0 +1,29 @@
+import{WORLD}from'./model.mjs';
+export const BUILDINGS=[{id:'home',name:'窗邊小屋',tex:'homeLarge',x:224,y:268,w:64,h:80},{id:'bakery',name:'小麥烘焙',tex:'shopBread',x:528,y:288,w:48,h:48},{id:'store',name:'阿紀雜貨',tex:'store',x:624,y:288,w:48,h:48},{id:'books',name:'詩織書屋',tex:'house',x:736,y:288,w:64,h:48},{id:'flower-shop',name:'日菜花房',tex:'shopFlower',x:1008,y:304,w:64,h:48},{id:'cafe',name:'木葉茶屋',tex:'houseRed',x:736,y:496,w:64,h:48},{id:'sora-home',name:'小空的家',tex:'house',x:384,y:688,w:64,h:48},{id:'mugi-home',name:'小麥的家',tex:'houseRed',x:288,y:688,w:64,h:48},{id:'shiori-home',name:'詩織的家',tex:'homeLarge',x:480,y:688,w:64,h:80},{id:'workshop',name:'源叔木工房',tex:'homeLarge',x:832,y:752,w:64,h:80}];
+export const riverCenter=y=>1112+Math.sin(y/138)*50+Math.sin(y/61)*18;
+const paths=[{x:192,y:272,w:64,h:176},{x:208,y:384,w:864,h:48},{x:592,y:272,w:64,h:480},{x:272,y:720,w:608,h:48},{x:976,y:304,w:48,h:432},{x:752,y:608,w:464,h:48},{x:480,y:288,w:304,h:48},{x:352,y:656,w:64,h:112}];
+const inside=(p,r,pad=0)=>p.x>=r.x-pad&&p.x<=r.x+r.w+pad&&p.y>=r.y-pad&&p.y<=r.y+r.h+pad;
+// Hand-authored groves: bounded groups follow terrain and leave clear walking routes.
+const groves=[[[64,96],[96,88],[132,112],[80,138],[122,152]],[[352,80],[392,68],[426,90],[366,117],[410,132]],[[832,96],[864,80],[900,100],[854,129]],[[52,448],[88,466],[64,502],[112,511],[144,490]],[[300,480],[330,500],[364,492],[392,524],[342,544]],[[748,520],[780,540],[814,524]],[[80,630],[108,648],[140,628],[92,680]],[[528,816],[560,836],[600,820],[632,852],[570,876]],[[900,864],[936,844],[968,875],[924,906]],[[1200,240],[1232,224],[1248,272]],[[160,864],[192,886],[224,860]],[[688,120],[724,108],[760,136]]];
+export function createWorld(){const scenery=[],resources=[],obstacles=[],water=[];
+for(const b of BUILDINGS){const x=b.x-b.w/2+4,w=b.w-8;obstacles.push({zone:'world',x,y:b.y-25,w:w/2-9,h:25},{zone:'world',x:b.x+9,y:b.y-25,w:w/2-9,h:25},{zone:'world',x:b.x-9,y:b.y-30,w:18,h:11});}
+for(let y=0;y<960;y+=16)for(let x=0;x<1280;x+=16){const wet=Math.abs(x+8-riverCenter(y+8))<43;if(wet){water.push({x,y});if(y<608||y>=656)obstacles.push({zone:'world',x,y,w:16,h:16});}}
+for(const [g,group]of groves.entries())for(const [i,p]of group.entries()){const[x,y]=p;scenery.push({tex:g%4===1&&i%2===0?'cherry':i===0?'treeLarge':'tree',x,y,kind:'tree'});obstacles.push({zone:'world',x:x-6,y:y-9,w:12,h:10});if(i%2===0)scenery.push({tex:'shrub',x:x+18,y:y+12,kind:'shrub'});}
+for(const [x,y,tex]of[[144,296,'flower-1'],[164,304,'flower-2'],[312,294,'flower-1'],[334,308,'flower-2'],[144,360,'pottedPlant'],[320,360,'pottedPlant'],[496,336,'pottedPlant'],[560,336,'pottedPlant'],[704,336,'pottedPlant'],[768,336,'pottedPlant'],[944,336,'pottedPlant'],[1056,336,'pottedPlant'],[928,168,'flower-1'],[952,178,'flower-2'],[984,154,'flower-0'],[1008,182,'flower-1'],[1040,164,'flower-2'],[1056,196,'flower-0'],[928,224,'flower-2'],[960,238,'flower-0'],[1000,220,'flower-1'],[1036,246,'flower-2'],[880,792,'shrub'],[920,824,'shrub'],[1008,788,'rock']])scenery.push({tex,x,y});
+for(const x of[128,176,288,336])scenery.push({tex:'fence',x,y:416});
+const spots={wood:[[402,498],[440,520],[472,486],[424,558],[480,560],[374,574]],stone:[[832,520],[872,536],[848,578],[904,568],[884,616]],flower:[[936,192],[968,216],[1008,196],[1040,224],[960,264],[1000,260]],berry:[[896,784],[928,816],[960,792],[912,852],[976,840]]};let index=0;for(const[kind,points]of Object.entries(spots))for(const[x,y]of points)resources.push({id:'harvest-v4-'+index++,kind,x,y,tex:kind==='wood'?'tree':kind==='stone'?'ore':kind==='flower'?'flower-1':'shrub'});
+resources.push({id:'fishing',kind:'fishing',x:Math.floor((riverCenter(720)-53)/8)*8,y:720,tex:'rod'});
+scenery.push({tex:'fountain',x:624,y:396,kind:'fountain'});obstacles.push({zone:'world',x:601,y:353,w:46,h:36});
+for(const[x,y]of[[560,448],[688,448],[960,752],[256,320],[176,320]])scenery.push({tex:'bench',x,y,kind:'bench'});
+const lights=[[264,352],[512,360],[752,360],[568,464],[696,464],[976,440],[1016,624],[352,720],[528,720],[848,784]];for(const[x,y]of lights){scenery.push({tex:'streetlamp',x,y,kind:'lamp'});obstacles.push({zone:'world',x:x-3,y:y-4,w:6,h:5});}
+return{scenery,resources,obstacles,paths,water,lights};}
+export function paintTerrain(scene,world){const canvas=document.createElement('canvas');canvas.width=WORLD.w;canvas.height=WORLD.h;const ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=false;const draw=(key,x,y,w=16,h=16)=>{const img=scene.textures.get('w-'+key).getSourceImage();ctx.drawImage(img,x,y,w,h);};
+for(let y=0;y<WORLD.h;y+=16)for(let x=0;x<WORLD.w;x+=16)draw((x*13+y*7)%19===0?'grassDetail':'grassDark',x,y);
+for(const r of world.paths)for(let y=r.y;y<r.y+r.h;y+=16)for(let x=r.x;x<r.x+r.w;x+=16){const row=y===r.y?0:y>=r.y+r.h-16?2:1,col=x===r.x?0:x>=r.x+r.w-16?2:1;draw('path-edge-'+col+'-'+row,x,y);}
+const wet=new Set(world.water.map(p=>p.x+','+p.y));for(const{x,y}of world.water){const left=wet.has(x-16+','+y),right=wet.has(x+16+','+y);draw(!left?'shore-0-1':!right?'shore-2-1':'water',x,y);}
+const bx=Math.floor((riverCenter(632)-64)/16)*16;for(let x=bx;x<bx+144;x+=32)draw('bridge',x,608,32,48);
+for(let y=336;y<432;y+=16)for(let x=560;x<704;x+=16)draw('plazaTile',x,y);
+// Fishing pier sits on the west bank with real timber tiles.
+for(let x=riverCenter(720)-72;x<riverCenter(720)+4;x+=24)draw('bridge',Math.round(x),720,24,24);
+if(scene.textures.exists('terrain'))scene.textures.remove('terrain');scene.textures.addCanvas('terrain',canvas);scene.add.image(0,0,'terrain').setOrigin(0).setDepth(-1000);
+const map=document.createElement('canvas');map.width=1280;map.height=960;const m=map.getContext('2d');m.imageSmoothingEnabled=false;m.drawImage(canvas,0,0);for(const o of[...BUILDINGS,...world.scenery]){const img=scene.textures.get('w-'+o.tex).getSourceImage();m.drawImage(img,o.x-img.width/2,o.y-img.height);}return map.toDataURL('image/png');}

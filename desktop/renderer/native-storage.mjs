@@ -1,6 +1,6 @@
 // Desktop-specific module binding. Browser source and storage keys stay intact.
-import * as web from '../../src/storage.mjs';
-export * from '../../src/storage.mjs';
+import * as web from '../../apps/maker/src/storage.mjs';
+export * from '../../apps/maker/src/storage.mjs';
 const api = () => { if (globalThis.KoiDesktop?.version !== 1)
     throw Error('原生儲存橋接未就緒，桌面版禁止退回瀏覽器儲存'); return globalThis.KoiDesktop; };
 export const LIMIT = 5000000000, WRITE_LIMIT = LIMIT;
@@ -40,7 +40,7 @@ export async function measureProject(p) { const record = web.metadata(p), rows =
         const stored = record[collection].find(a => a.id === asset.id);
         stored.bytes = blob.size;
         rows.push({ collection, asset, blob, source: asset.data, bytes: blob.size, key: stored.storageKey });
-    } const { capacityBreakdown } = await import('../../src/storage-capacity.mjs'); return { record, rows, ...capacityBreakdown(p, new Blob([JSON.stringify(record)]).size, rows) }; }
+    } const { capacityBreakdown } = await import('../../apps/maker/src/storage-capacity.mjs'); return { record, rows, ...capacityBreakdown(p, new Blob([JSON.stringify(record)]).size, rows) }; }
 export async function usage(p) { return (await measureProject(p)).bytes; }
 export const storageEstimate = () => api().disk.estimate();
 export async function estimate(p) { const x = await measureProject(p); return { bytes: x.bytes, metadataBytes: x.metadataBytes, categories: x.categories, limit: LIMIT, writeLimit: LIMIT, experimental: false, ...await storageEstimate() }; }
@@ -119,7 +119,7 @@ export const listProjects = () => api().project.list();
 export const renameProject = (id, title) => api().project.rename(id, title);
 export const deleteProject = id => api().project.remove(id);
 export const initialize = async () => ({ project: await loadProject(), migrated: false });
-export async function portable(p) { const { assertBufferedExport } = await import('../../src/storage-policy.mjs'); assertBufferedExport(await usage(p)); const out = JSON.parse(JSON.stringify(p)); for (const c of ['images', 'audio', 'videos', 'fonts'])
+export async function portable(p) { const { assertBufferedExport } = await import('../../apps/maker/src/storage-policy.mjs'); assertBufferedExport(await usage(p)); const out = JSON.parse(JSON.stringify(p)); for (const c of ['images', 'audio', 'videos', 'fonts'])
     for (let i = 0; i < (out[c] || []).length; i++) {
         let b = await blobOf(p[c][i]);
         if (!(b instanceof Blob))

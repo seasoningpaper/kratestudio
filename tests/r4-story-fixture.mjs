@@ -1,5 +1,5 @@
 import{readFileSync}from'node:fs';
-import{createActivity}from'../src/activities.mjs';
+import{createActivity}from'../apps/maker/src/activities.mjs';
 export const supplied=JSON.parse(readFileSync(new URL('./fixtures/r4/stage-story.json',import.meta.url),'utf8'));
 export const copy=v=>JSON.parse(JSON.stringify(v));
 export const semantic=es=>copy(es.map(({scriptLine,...e})=>e));

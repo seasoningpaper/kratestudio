@@ -1,0 +1,136 @@
+.krate-mascot {display:none}
+
+@media (min-width:0px) {
+  .krate-mascot {
+    position:fixed;
+    z-index:5;
+    inset:auto auto max(14px, env(safe-area-inset-bottom)) clamp(6px, 1.5vw, 24px);
+    display:flex;
+    align-items:flex-end;
+    pointer-events:none;
+  }
+  .krate-mascot-figure {
+    position:relative;
+    width:clamp(148px, 15vw, 204px);
+    aspect-ratio:4 / 5;
+    pointer-events:auto;
+  }
+  .krate-mascot-figure img {
+    display:block;
+    width:100%;
+    height:100%;
+    transform-origin:50% 94%;
+    user-select:none;
+  }
+  .krate-mascot-show {
+    position:absolute;
+    inset:0;
+    border:0;
+    background:transparent;
+  }
+  .krate-mascot-close {
+    position:absolute;
+    inset:9% 6% auto auto;
+    display:grid;
+    place-items:center;
+    width:32px;
+    height:32px;
+    padding:0;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    color:#315a82;
+    opacity:0;
+    pointer-events:none;
+  }
+  .krate-mascot-figure:hover .krate-mascot-close,
+  .krate-mascot-figure:focus-within .krate-mascot-close {
+    opacity:1;
+    pointer-events:auto;
+  }
+  .krate-mascot-line {
+    position:relative;
+    display:grid;
+    width:clamp(155px, 20vw, 242px);
+    margin:0 0 38px 12px;
+    padding:12px 15px;
+    --bubble-edge:#9d83cc;
+    border:1px solid var(--bubble-edge);
+    border-radius:20px;
+    min-height:56px;
+    background:#fff;
+    box-shadow:none;
+    color:#2c3c4e;
+    font-family:inherit;
+    font-size:14px;
+    line-height:1.55;
+    text-align:start;
+    overflow-wrap:anywhere;
+    pointer-events:auto;
+  }
+  .krate-mascot-line[hidden] {display:none}
+  .krate-mascot-line > span {grid-area:1 / 1;min-width:0}
+  .krate-mascot-full {opacity:0}
+  .krate-mascot-tail {position:absolute;left:-23px;top:calc(50% - 15.5px);width:24px;height:26px;overflow:visible;fill:#fff;stroke:var(--bubble-edge);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+
+}
+
+@media (max-width:760px) {
+  .krate-mascot {left:6px;max-width:calc(100vw - 12px)}
+  .krate-mascot-figure {width:144px;flex-shrink:0}
+  .krate-mascot-line {width:min(168px, calc(100vw - 168px));margin-left:12px;margin-bottom:24px;padding:10px 12px;font-size:13px}
+}
+
+@media (hover:none), (pointer:coarse) {
+  .krate-mascot-close {opacity:1;pointer-events:auto}
+}
+
+@media (max-width:760px) {
+  .krate-mascot-close,
+  .krate-mascot-figure:hover .krate-mascot-close,
+  .krate-mascot-figure:focus-within .krate-mascot-close {
+    border:0;
+    border-radius:0;
+    background:transparent;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+  }
+  .krate-mascot.is-close-visible .krate-mascot-close {
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+  }
+  .krate-mascot-close svg {width:20px;height:20px}
+}
+
+.krate-mascot-chat-link {position:absolute;inset:0}
+.krate-mascot-show {z-index:1}
+.krate-mascot-close {z-index:2}
+.krate-mascot-chat-mobile {display:none}
+@media (max-width:760px) {
+  .krate-mascot-chat-link {display:none}
+  .krate-mascot.is-close-visible .krate-mascot-chat-mobile {
+    display:block;position:absolute;bottom:0;left:12px;padding:4px 8px;
+    background:#f4faff;color:#24557b;font-size:13px;pointer-events:auto;
+  }
+}
+
+/* Only direct character dragging moves the companion; page layout is unchanged. */
+.krate-mascot{transform:translate(var(--mascot-x,0px),var(--mascot-y,0px))}
+.krate-mascot-figure,.krate-mascot-chat-link{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.krate-mascot.is-dragging .krate-mascot-figure,.krate-mascot.is-dragging .krate-mascot-chat-link{cursor:grabbing}
+.krate-mascot:is(.is-dragging,.is-falling) .krate-mascot-line{visibility:hidden}
+
+/* Companion controls never draw a frame around the character. */
+.krate-mascot .krate-mascot-figure,.krate-mascot .krate-mascot-figure :is(a,button,img),.krate-mascot .krate-mascot-figure :is(a,button):is(:focus,:focus-visible,:active){outline:none;border:0;box-shadow:none}
+.krate-mascot .krate-mascot-line{align-items:center}
+.krate-mascot:not(.has-landed) .krate-mascot-close,.krate-mascot:is(.is-grabbed,.is-dragging,.is-falling) .krate-mascot-close{visibility:hidden;opacity:0;pointer-events:none}
+.krate-mascot.has-landed .krate-mascot-close{visibility:hidden;opacity:0;pointer-events:none}
+@media(hover:hover) and (pointer:fine){.krate-mascot.has-landed:not(.is-grabbed):not(.is-dragging):not(.is-falling) .krate-mascot-figure:hover .krate-mascot-close{visibility:visible;opacity:1;pointer-events:auto}}
+@media(hover:none),(pointer:coarse){.krate-mascot.has-landed.is-close-visible:not(.is-grabbed):not(.is-dragging):not(.is-falling) .krate-mascot-close{visibility:visible;opacity:1;pointer-events:auto}}
+.krate-mascot-figure img{rotate:var(--mascot-tilt,0deg)}
+.krate-mascot:is(.is-grabbed,.is-dragging,.is-falling) .krate-mascot-figure img{transform-origin:50% 20%}
+
+/* Every touch target over the character participates in the same direct drag. */
+.krate-mascot-figure :is(img,.krate-mascot-show,.krate-mascot-chat-link){touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}

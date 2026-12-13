@@ -1,0 +1,213 @@
+{
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0-1.0",
+  "archive_sha256": "ef3c0abcac9f3e124476a8d5ab0a525d69e59f6d2fdef5c621e8260f5c62d1eb",
+  "crops": {
+    "floor": [
+      "Backgrounds/Tilesets/TilesetHouse.png",
+      [
+        176,
+        248,
+        192,
+        264
+      ]
+    ],
+    "wallpaper": [
+      "Backgrounds/Tilesets/Interior/TilesetInteriorFloor.png",
+      [
+        192,
+        16,
+        208,
+        32
+      ]
+    ],
+    "beam": [
+      "Backgrounds/Tilesets/TilesetHouse.png",
+      [
+        272,
+        296,
+        288,
+        300
+      ]
+    ],
+    "bed": [
+      "Backgrounds/Tilesets/tileset_bed.png",
+      [
+        112,
+        48,
+        144,
+        96
+      ]
+    ],
+    "desk": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        176,
+        16,
+        224,
+        32
+      ]
+    ],
+    "shelf": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        128,
+        112,
+        160,
+        144
+      ]
+    ],
+    "chair": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "plant": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        0,
+        112,
+        16,
+        144
+      ]
+    ],
+    "plant2": [
+      "Backgrounds/Tilesets/TilesetNature.png",
+      [
+        0,
+        224,
+        16,
+        240
+      ]
+    ],
+    "lamp": [
+      "Backgrounds/Tilesets/TilesetHouse.png",
+      [
+        480,
+        272,
+        496,
+        288
+      ]
+    ],
+    "basket": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        16,
+        16,
+        32,
+        32
+      ]
+    ],
+    "rug": [
+      "Backgrounds/Tilesets/tileset_camp.png",
+      [
+        224,
+        16,
+        352,
+        112
+      ]
+    ],
+    "cup": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        80,
+        0,
+        96,
+        16
+      ]
+    ],
+    "kettle": [
+      "Backgrounds/Tilesets/tileset_camp.png",
+      [
+        208,
+        112,
+        224,
+        128
+      ]
+    ],
+    "radio": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        32,
+        96,
+        48,
+        112
+      ]
+    ],
+    "book": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        160,
+        16,
+        176,
+        32
+      ]
+    ],
+    "frame": [
+      "Backgrounds/Tilesets/TilesetElement.png",
+      [
+        128,
+        160,
+        144,
+        176
+      ]
+    ],
+    "yarn": [
+      "Backgrounds/Tilesets/tileset_camp.png",
+      [
+        144,
+        128,
+        160,
+        144
+      ]
+    ],
+    "flower": [
+      "Backgrounds/Tilesets/TilesetNature.png",
+      [
+        80,
+        224,
+        96,
+        240
+      ]
+    ]
+  },
+  "files": {
+    "player": "Actor/Character/Villager4/SpriteSheet.png",
+    "cat": "Actor/Animal/Cat/SpriteSheet.png",
+    "shadow": "Actor/Character/Shadow.png",
+    "heart": "Ui/Emote/emote27.png",
+    "hint": "Ui/Emote/emote22.png",
+    "music": "Items/Symbol/Note.png",
+    "hammer": "Items/Equipment/Tool/Hammer.png",
+    "sun": "Ui/Skill Icon/Meteo/Sun.png",
+    "rain-icon": "Ui/Skill Icon/Meteo/Rain.png",
+    "album-icon": "Items/Object/Book.png",
+    "rain": "FX/Particle/Rain.png",
+    "steam": "FX/Particle/Clouds.png",
+    "light": "FX/Environment/Raylight.png",
+    "panel": "Ui/Theme/Theme Wood/nine_path_panel.png",
+    "paper": "Ui/Theme/Wip/ThemeWood2/nine_path_panel.png",
+    "button": "Ui/Theme/Theme Wood/button_normal.png",
+    "key-e": "Ui/Input/Keyboard/KeyE.png",
+    "key-b": "Ui/Input/Keyboard/KeyB.png",
+    "key-r": "Ui/Input/Keyboard/KeyR.png"
+  },
+  "derivatives": {
+    "window-frame": "Eight border slices from Ui/Theme/Wip/ThemeWood2/nine_path_panel.png plus wooden mullions from beam.png",
+    "room-frame": "Nine-slice expansion of Ui/Theme/Theme Wood/nine_path_panel.png to 328x224",
+    "sky": "White cloud crop (30,12,46,24) from FX/Particle/Clouds.png, palette multiplied for three times of day",
+    "curtain": "TilesetElement.png crop (112,144,128,160)",
+    "catTree": "Two stool sprite crops joined by a crop of the pack wooden plank",
+    "fish": "Bed pillow crop (0,96,32,128), resized with nearest neighbour and composed with Items/Food/Fish.png",
+    "palette": "Geometry-preserving RGB multiplication; sunset=(255,201,171), rain=(151,144,169)",
+    "cabinet": "TilesetElement crop (96,112,128,144)",
+    "pillow": "tileset_bed crop (0,96,32,128), nearest resized to 16x16",
+    "rug": "TilesetElement crop (208,64,256,112)",
+    "warm-light": "FX/Particle/Clouds.png silhouette, nearest resized to 48x22 and warm palette multiplied",
+    "outline": "Source sprite alpha expanded by one pixel minus the original alpha; warm highlight preserves original silhouette"
+  }
+}

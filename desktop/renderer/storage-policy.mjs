@@ -1,5 +1,5 @@
 // Preserve the web export/import memory gates, independent of native disk quota.
-export * from '../../src/storage-policy.mjs';
+export * from '../../apps/maker/src/storage-policy.mjs';
 export const WRITE_LIMIT = 5000000000;
 export const projectWriteLimit = () => WRITE_LIMIT;
 export const isLargeProject = () => false;

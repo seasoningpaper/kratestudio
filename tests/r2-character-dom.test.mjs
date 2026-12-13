@@ -1,4 +1,4 @@
-import{Engine}from'../src/engine.mjs';
+import{Engine}from'../apps/maker/src/engine.mjs';
 import test from'node:test';import assert from'node:assert/strict';import{setup,wait}from'./p1c-dom-harness.mjs';
 const actor=(id,name,pos='left')=>({id,type:'character',text:'登場',character:name,position:pos,image:'bg',replaceMode:'keep'});
 const set=(w,el,value)=>{assert.ok(el);el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}))};

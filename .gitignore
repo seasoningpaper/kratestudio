@@ -5,3 +5,10 @@ desktop/artifacts/
 
 # Isolated full-app browser fixtures are never release assets.
 /dist/_qa/
+
+# Self-hosted search credentials and local data.
+/deployment/searxng/.env
+
+# Reproducible build outputs.
+/dist/
+/dist-editor/

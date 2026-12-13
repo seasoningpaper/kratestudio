@@ -43,11 +43,11 @@ test('原生素材串流尊重背壓與取消，不預載整個素材', async (t
     assert.ok(cancelled);
 });
 test('桌面生成版本沿用相同DOM、CSS和Logo，只變更版本文案與啟動腳本', () => {
-    const web = new JSDOM(fs.readFileSync('../dist/index.html', 'utf8')), desktop = new JSDOM(fs.readFileSync('out/renderer/index.html', 'utf8'));
+    const web = new JSDOM(fs.readFileSync('../dist-editor/index.html', 'utf8')), desktop = new JSDOM(fs.readFileSync('out/renderer/index.html', 'utf8'));
     const normalize = d => { d.querySelectorAll('script').forEach(e => e.remove()); return d.documentElement.outerHTML.replaceAll('0.40.12_r4', 'VERSION').replaceAll('0.41.0 開發驗證版', 'VERSION'); };
     assert.equal(normalize(web.window.document), normalize(desktop.window.document));
     for (const file of ['style.css', 'player.css', 'editor-fixes.css', 'brand.css', 'assets/brand/koi-maker-light.png', 'assets/brand/koi-maker-dark.png'])
-        assert.deepEqual(fs.readFileSync('out/renderer/' + file), fs.readFileSync('../dist/' + file));
+        assert.deepEqual(fs.readFileSync('out/renderer/' + file), fs.readFileSync('../dist-editor/' + file));
     web.window.close();
     desktop.window.close();
 });

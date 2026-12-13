@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {stackLayout,stackSnap} from '../src/stack-model.mjs';
-import {measuredBlockHeight} from '../src/block-measure.mjs';
+import {stackLayout,stackSnap} from '../apps/maker/src/stack-model.mjs';
+import {measuredBlockHeight} from '../apps/maker/src/block-measure.mjs';
 import {setup,wait,set} from './p1c-dom-harness.mjs';
 
 test('Fix-02 actual measured content can shrink a detailed character block below the estimated 310px',()=>{

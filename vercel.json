@@ -1,0 +1,1341 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build:vercel",
+  "outputDirectory": "dist",
+  "routes": [
+    {
+      "src": "^/api/.*$",
+      "dest": "/api/router"
+    },
+    {
+      "src": "^/.*$",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE",
+        "OPTIONS"
+      ],
+      "status": 405,
+      "headers": {
+        "Allow": "GET, HEAD"
+      }
+    },
+    {
+      "src": "^/maker/04012r4/?$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 302,
+      "headers": {
+        "Location": "/maker/"
+      }
+    },
+    {
+      "src": "^/maker/04012r4/local$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/maker/04012r4/local/"
+      }
+    },
+    {
+      "src": "^/maker/04012r4/(?!local(?:/|$)).+$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 302,
+      "headers": {
+        "Location": "/login/"
+      }
+    },
+    {
+      "src": "^/live-news/([1-9][0-9]{0,8})$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/live-news/$1/"
+      }
+    },
+    {
+      "src": "^/live-news/[1-9][0-9]{0,8}/$",
+      "dest": "/live-news/read/index.html"
+    },
+    {
+      "src": "^\\/audio\\/gm-sgm\\/([0-9]+)\\/([0-9]+)\\.mp3$",
+      "dest": "/audio/gm-sgm/$1/$2.ogg",
+      "headers": {
+        "Content-Type": "audio/ogg"
+      }
+    },
+    {
+      "src": "^/04012-r1-release-notes\\.md$",
+      "dest": "/maker/04012r4/local/04012-r1-release-notes.md"
+    },
+    {
+      "src": "^/04012-r2-release-notes\\.md$",
+      "dest": "/maker/04012r4/local/04012-r2-release-notes.md"
+    },
+    {
+      "src": "^/04012-r3-release-notes\\.md$",
+      "dest": "/maker/04012r4/local/04012-r3-release-notes.md"
+    },
+    {
+      "src": "^/04012-r4-release-notes\\.md$",
+      "dest": "/maker/04012r4/local/04012-r4-release-notes.md"
+    },
+    {
+      "src": "^/app\\.js$",
+      "dest": "/maker/04012r4/local/app.js"
+    },
+    {
+      "src": "^/assets/brand/icon-16\\.png$",
+      "dest": "/brand/icon-16.png"
+    },
+    {
+      "src": "^/assets/brand/icon-180\\.png$",
+      "dest": "/brand/icon-180.png"
+    },
+    {
+      "src": "^/assets/brand/icon-32\\.png$",
+      "dest": "/brand/icon-32.png"
+    },
+    {
+      "src": "^/assets/brand/koi-maker-dark\\.png$",
+      "dest": "/brand/koi-maker-dark.png"
+    },
+    {
+      "src": "^/assets/brand/koi-maker-light\\.png$",
+      "dest": "/brand/koi-maker-light.png"
+    },
+    {
+      "src": "^/assets/classroom\\.png$",
+      "dest": "/maker/04012r4/local/assets/classroom.webp",
+      "headers": {
+        "Content-Type": "image/webp"
+      }
+    },
+    {
+      "src": "^/assets/icons\\.svg$",
+      "dest": "/maker/04012r4/local/assets/icons.svg"
+    },
+    {
+      "src": "^/assets/koi\\.svg$",
+      "dest": "/maker/04012r4/local/assets/koi.svg"
+    },
+    {
+      "src": "^/assets/ui/click\\.mp3$",
+      "dest": "/maker/04012r4/local/assets/ui/click.mp3"
+    },
+    {
+      "src": "^/assets/ui/delete\\.mp3$",
+      "dest": "/maker/04012r4/local/assets/ui/delete.mp3"
+    },
+    {
+      "src": "^/assets/ui/disconnect\\.wav$",
+      "dest": "/maker/04012r4/local/assets/ui/disconnect.wav"
+    },
+    {
+      "src": "^/brand\\.css$",
+      "dest": "/maker/04012r4/local/brand.css"
+    },
+    {
+      "src": "^/editor-fixes\\.css$",
+      "dest": "/maker/04012r4/local/editor-fixes.css"
+    },
+    {
+      "src": "^/feature-matrix\\.md$",
+      "dest": "/maker/04012r4/local/feature-matrix.md"
+    },
+    {
+      "src": "^/features-04010\\.html$",
+      "dest": "/maker/04012r4/local/features-04010.html"
+    },
+    {
+      "src": "^/features-0408\\.html$",
+      "dest": "/maker/04012r4/local/features-0408.html"
+    },
+    {
+      "src": "^/features-0409\\.html$",
+      "dest": "/maker/04012r4/local/features-04010.html"
+    },
+    {
+      "src": "^/games/window-room/assets/world/LICENSE-CC0\\.txt$",
+      "dest": "/games/window-room/assets/pack/LICENSE.txt"
+    },
+    {
+      "src": "^/games/window-room/assets/world/bookshelf\\.png$",
+      "dest": "/games/window-room/assets/pack/shelf.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/cookie\\.png$",
+      "dest": "/games/window-room/assets/world/cake.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/flower\\.png$",
+      "dest": "/games/window-room/assets/world/bouquet.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/houseBlue\\.png$",
+      "dest": "/games/window-room/assets/world/house.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/path\\.png$",
+      "dest": "/games/window-room/assets/world/path-edge-1-1.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/pottedPlant\\.png$",
+      "dest": "/games/window-room/assets/pack/plant.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/table\\.png$",
+      "dest": "/games/window-room/assets/pack/desk.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/water\\.png$",
+      "dest": "/games/window-room/assets/world/shore-1-1.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/yellowFlower\\.png$",
+      "dest": "/games/window-room/assets/world/mushrooms.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/yui-face\\.png$",
+      "dest": "/games/window-room/assets/world/player-face.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/yui-idle\\.png$",
+      "dest": "/games/window-room/assets/world/player-idle.png"
+    },
+    {
+      "src": "^/games/window-room/assets/world/yui-walk\\.png$",
+      "dest": "/games/window-room/assets/world/player-walk.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/NINJA-LICENSE-CC0\\.txt$",
+      "dest": "/games/window-room/assets/pack/LICENSE.txt"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/bookshelf\\.png$",
+      "dest": "/games/window-room/assets/pack/shelf.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/counter\\.png$",
+      "dest": "/games/window-room/assets/pack/desk.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/god-rays\\.png$",
+      "dest": "/games/window-room/assets/pack/light.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/lamp-post\\.png$",
+      "dest": "/games/window-room/assets/world/lamp.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/pot\\.png$",
+      "dest": "/games/window-room/assets/pack/cup.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/decor/tatami-center\\.png$",
+      "dest": "/games/window-room/assets/pack/wallpaper.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-1\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key1.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-2\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key2.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-3\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key3.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-4\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key4.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-5\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key5.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-6\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key6.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-7\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key7.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-8\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key8.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-9\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/Key9.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-a\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyA.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-ctrl\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyCtrl.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-d\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyD.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-e\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyE.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-escape\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyEscape.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-h\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyH.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-r\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyR.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-s\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyS.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-shift\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyShift.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/key-w\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Keyboard/KeyW.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/mouse-left\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Mouse/MouseButtonLeft.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/mouse-right\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Mouse/MouseButtonRight.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/mouse-wheel-down\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Mouse/MouseWheelDown.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/mouse-wheel-up\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Mouse/MouseWheelUp.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/mouse\\.png$",
+      "dest": "/games/window-room/public/assets/interface/input/Mouse/Mouse.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/receptacle/Heart3\\.png$",
+      "dest": "/games/window-room/public/assets/interface/heart.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/arrow_left\\.png$",
+      "dest": "/games/window-room/public/assets/interface/page-left.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/arrow_right\\.png$",
+      "dest": "/games/window-room/public/assets/interface/page-right.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/button_hover\\.png$",
+      "dest": "/games/window-room/public/assets/interface/button-hover.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/button_normal\\.png$",
+      "dest": "/games/window-room/public/assets/interface/button.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/nine_path_focus\\.png$",
+      "dest": "/games/window-room/public/assets/interface/slot-selected.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/nine_path_panel\\.png$",
+      "dest": "/games/window-room/assets/pack/panel.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/nine_path_panel_3\\.png$",
+      "dest": "/games/window-room/public/assets/interface/panel-wood.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/nine_path_panel_disabled\\.png$",
+      "dest": "/games/window-room/public/assets/interface/panel-cream.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/interface/wood/tab_selected\\.png$",
+      "dest": "/games/window-room/public/assets/interface/wood/tab.png"
+    },
+    {
+      "src": "^/games/window-room/public/assets/ninja/LICENSE\\.txt$",
+      "dest": "/games/window-room/assets/pack/LICENSE.txt"
+    },
+    {
+      "src": "^/koi-script-errors\\.txt$",
+      "dest": "/maker/04012r4/local/koi-script-errors.txt"
+    },
+    {
+      "src": "^/koi-script-example\\.txt$",
+      "dest": "/maker/04012r4/local/koi-script-example.txt"
+    },
+    {
+      "src": "^/koi-script-guide\\.html$",
+      "dest": "/maker/04012r4/local/koi-script-guide.html"
+    },
+    {
+      "src": "^/koi-script-legacy-example\\.txt$",
+      "dest": "/maker/04012r4/local/koi-script-legacy-example.txt"
+    },
+    {
+      "src": "^/koi-script-reference\\.json$",
+      "dest": "/maker/04012r4/local/koi-script-reference.json"
+    },
+    {
+      "src": "^/koi-script-reference\\.md$",
+      "dest": "/maker/04012r4/local/koi-script-reference.md"
+    },
+    {
+      "src": "^/koi-script-repeat-until-example\\.txt$",
+      "dest": "/maker/04012r4/local/koi-script-repeat-until-example.txt"
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/brand/icon-16\\.png$",
+      "dest": "/brand/icon-16.png"
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/brand/icon-180\\.png$",
+      "dest": "/brand/icon-180.png"
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/brand/icon-32\\.png$",
+      "dest": "/brand/icon-32.png"
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/brand/koi-maker-dark\\.png$",
+      "dest": "/brand/koi-maker-dark.png"
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/brand/koi-maker-light\\.png$",
+      "dest": "/brand/koi-maker-light.png"
+    },
+    {
+      "src": "^/maker/04012r4/local/features-0409\\.html$",
+      "dest": "/maker/04012r4/local/features-04010.html"
+    },
+    {
+      "src": "^/player\\.css$",
+      "dest": "/maker/04012r4/local/player.css"
+    },
+    {
+      "src": "^/player\\.js$",
+      "dest": "/maker/04012r4/local/player.js"
+    },
+    {
+      "src": "^/r3-user-guide\\.md$",
+      "dest": "/maker/04012r4/local/r3-user-guide.md"
+    },
+    {
+      "src": "^/r4-release-notes\\.md$",
+      "dest": "/maker/04012r4/local/r4-release-notes.md"
+    },
+    {
+      "src": "^/style\\.css$",
+      "dest": "/maker/04012r4/local/style.css"
+    },
+    {
+      "src": "^/workspace\\.js$",
+      "dest": "/maker/04012r4/local/workspace.js"
+    },
+    {
+      "src": "^/images/comic-street-068r3\\.png$",
+      "dest": "/images/comic-street-068r3.webp",
+      "headers": {
+        "Content-Type": "image/webp"
+      }
+    },
+    {
+      "src": "^/maker/04012r4/local/assets/classroom\\.png$",
+      "dest": "/maker/04012r4/local/assets/classroom.webp",
+      "headers": {
+        "Content-Type": "image/webp"
+      }
+    },
+    {
+      "src": "^/fonts/DelaGothicOne-Regular\\.ttf$",
+      "dest": "/fonts/DelaGothicOne-Regular.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/LXGWMarkerGothic-Regular\\.ttf$",
+      "dest": "/fonts/LXGWMarkerGothic-Regular.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/dotgothic16-home\\.ttf$",
+      "dest": "/fonts/dotgothic16-home.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/dotgothic16-latin\\.ttf$",
+      "dest": "/fonts/dotgothic16-latin.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/montserrat-latin\\.ttf$",
+      "dest": "/fonts/montserrat-latin.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/tanuki-magic-068r7\\.ttf$",
+      "dest": "/fonts/tanuki-magic-068r7.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/works-handwritten-067\\.ttf$",
+      "dest": "/fonts/works-handwritten-067.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/works-handwritten-068\\.ttf$",
+      "dest": "/fonts/works-handwritten-068.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/works-handwritten-068r2\\.ttf$",
+      "dest": "/fonts/works-handwritten-068r2.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/works-handwritten-068r3\\.ttf$",
+      "dest": "/fonts/works-handwritten-068r3.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/fonts/works-handwritten-068r5\\.ttf$",
+      "dest": "/fonts/works-handwritten-068r5.woff2",
+      "headers": {
+        "Content-Type": "font/woff2"
+      }
+    },
+    {
+      "src": "^/media/audio/advance\\.wav$",
+      "dest": "/games/star-letter/media/audio/advance.wav"
+    },
+    {
+      "src": "^/media/audio/bell\\.mp3$",
+      "dest": "/games/star-letter/media/audio/bell.mp3"
+    },
+    {
+      "src": "^/media/audio/click\\.wav$",
+      "dest": "/games/star-letter/media/audio/click.wav"
+    },
+    {
+      "src": "^/media/audio/confession\\.mp3$",
+      "dest": "/games/star-letter/media/audio/confession.mp3"
+    },
+    {
+      "src": "^/media/audio/daily\\.mp3$",
+      "dest": "/games/star-letter/media/audio/daily.mp3"
+    },
+    {
+      "src": "^/media/audio/heart\\.mp3$",
+      "dest": "/games/star-letter/media/audio/heart.mp3"
+    },
+    {
+      "src": "^/media/audio/hover\\.wav$",
+      "dest": "/games/star-letter/media/audio/hover.wav"
+    },
+    {
+      "src": "^/media/audio/page\\.wav$",
+      "dest": "/games/star-letter/media/audio/page.wav"
+    },
+    {
+      "src": "^/media/audio/surprise\\.mp3$",
+      "dest": "/games/star-letter/media/audio/surprise.mp3"
+    },
+    {
+      "src": "^/media/audio/title\\.mp3$",
+      "dest": "/games/star-letter/media/audio/title.mp3"
+    },
+    {
+      "src": "^/media/bg/club-day\\.webp$",
+      "dest": "/games/star-letter/media/bg/club-day.webp"
+    },
+    {
+      "src": "^/media/bg/club-evening\\.webp$",
+      "dest": "/games/star-letter/media/bg/club-evening.webp"
+    },
+    {
+      "src": "^/media/bg/club-night\\.webp$",
+      "dest": "/games/star-letter/media/bg/club-night.webp"
+    },
+    {
+      "src": "^/media/bg/hall-day\\.webp$",
+      "dest": "/games/star-letter/media/bg/hall-day.webp"
+    },
+    {
+      "src": "^/media/bg/hall-evening\\.webp$",
+      "dest": "/games/star-letter/media/bg/hall-evening.webp"
+    },
+    {
+      "src": "^/media/bg/hall-night\\.webp$",
+      "dest": "/games/star-letter/media/bg/hall-night.webp"
+    },
+    {
+      "src": "^/media/bg/roof-day\\.webp$",
+      "dest": "/games/star-letter/media/bg/roof-day.webp"
+    },
+    {
+      "src": "^/media/bg/roof-evening\\.webp$",
+      "dest": "/games/star-letter/media/bg/roof-evening.webp"
+    },
+    {
+      "src": "^/media/bg/roof-night\\.webp$",
+      "dest": "/games/star-letter/media/bg/roof-night.webp"
+    },
+    {
+      "src": "^/media/cast/hina-body\\.webp$",
+      "dest": "/games/star-letter/media/cast/hina-body.webp"
+    },
+    {
+      "src": "^/media/cast/hina-serious\\.webp$",
+      "dest": "/games/star-letter/media/cast/hina-serious.webp"
+    },
+    {
+      "src": "^/media/cast/hina-shy\\.webp$",
+      "dest": "/games/star-letter/media/cast/hina-shy.webp"
+    },
+    {
+      "src": "^/media/cast/hina-surprise\\.webp$",
+      "dest": "/games/star-letter/media/cast/hina-surprise.webp"
+    },
+    {
+      "src": "^/media/cast/nagi-body\\.webp$",
+      "dest": "/games/star-letter/media/cast/nagi-body.webp"
+    },
+    {
+      "src": "^/media/cast/nagi-serious\\.webp$",
+      "dest": "/games/star-letter/media/cast/nagi-serious.webp"
+    },
+    {
+      "src": "^/media/cast/nagi-shy\\.webp$",
+      "dest": "/games/star-letter/media/cast/nagi-shy.webp"
+    },
+    {
+      "src": "^/media/cast/nagi-surprise\\.webp$",
+      "dest": "/games/star-letter/media/cast/nagi-surprise.webp"
+    },
+    {
+      "src": "^/media/ui/button\\.png$",
+      "dest": "/games/star-letter/media/ui/button.png"
+    },
+    {
+      "src": "^/media/ui/cursor\\.png$",
+      "dest": "/games/star-letter/media/ui/cursor.png"
+    },
+    {
+      "src": "^/media/ui/frame\\.png$",
+      "dest": "/games/star-letter/media/ui/frame.png"
+    },
+    {
+      "src": "^/media/ui/heart\\.png$",
+      "dest": "/games/star-letter/media/ui/heart.png"
+    },
+    {
+      "src": "^/media/ui/panel\\.png$",
+      "dest": "/games/star-letter/media/ui/panel.png"
+    },
+    {
+      "src": "^/media/ui/pattern\\.png$",
+      "dest": "/games/star-letter/media/ui/pattern.png"
+    },
+    {
+      "src": "^/media/ui/petals\\.png$",
+      "dest": "/games/star-letter/media/ui/petals.png"
+    },
+    {
+      "src": "^/news$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/news/"
+      }
+    },
+    {
+      "src": "^/works$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/works/"
+      }
+    },
+    {
+      "src": "^/community$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/community/"
+      }
+    },
+    {
+      "src": "^/creators$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/creators/"
+      }
+    },
+    {
+      "src": "^/maker$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/maker/"
+      }
+    },
+    {
+      "src": "^/login$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/login/"
+      }
+    },
+    {
+      "src": "^/studio$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/studio/"
+      }
+    },
+    {
+      "src": "^/tutorials$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tutorials/"
+      }
+    },
+    {
+      "src": "^/about$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/about/"
+      }
+    },
+    {
+      "src": "^/contact$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/contact/"
+      }
+    },
+    {
+      "src": "^/privacy$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/privacy/"
+      }
+    },
+    {
+      "src": "^/status$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/status/"
+      }
+    },
+    {
+      "src": "^/news/platform-start$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/news/platform-start/"
+      }
+    },
+    {
+      "src": "^/news/maker-04012r4$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/news/maker-04012r4/"
+      }
+    },
+    {
+      "src": "^/tools$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/"
+      }
+    },
+    {
+      "src": "^/tools/weather$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/weather/"
+      }
+    },
+    {
+      "src": "^/tools/draw$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/draw/"
+      }
+    },
+    {
+      "src": "^/tools/timer$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/timer/"
+      }
+    },
+    {
+      "src": "^/tools/date-difference$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/date-difference/"
+      }
+    },
+    {
+      "src": "^/tools/currency$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/currency/"
+      }
+    },
+    {
+      "src": "^/tools/bmi$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/bmi/"
+      }
+    },
+    {
+      "src": "^/tools/password$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/password/"
+      }
+    },
+    {
+      "src": "^/tools/selection-sort$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/selection-sort/"
+      }
+    },
+    {
+      "src": "^/tools/clock$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/clock/"
+      }
+    },
+    {
+      "src": "^/tools/scoreboard$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/scoreboard/"
+      }
+    },
+    {
+      "src": "^/tools/text-diff$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/text-diff/"
+      }
+    },
+    {
+      "src": "^/tools/timezone$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/timezone/"
+      }
+    },
+    {
+      "src": "^/tools/wheel$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/wheel/"
+      }
+    },
+    {
+      "src": "^/tools/translate$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/translate/"
+      }
+    },
+    {
+      "src": "^/tools/cool-text$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/cool-text/"
+      }
+    },
+    {
+      "src": "^/tools/qr-code$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/qr-code/"
+      }
+    },
+    {
+      "src": "^/tools/qr-code/embed$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/qr-code/embed/"
+      }
+    },
+    {
+      "src": "^/tools/yutong$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/yutong/"
+      }
+    },
+    {
+      "src": "^/live-news$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/live-news/"
+      }
+    },
+    {
+      "src": "^/live-news/read$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/live-news/read/"
+      }
+    },
+    {
+      "src": "^/chat$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/chat/"
+      }
+    },
+    {
+      "src": "^/tools/keyboard-test$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/keyboard-test/"
+      }
+    },
+    {
+      "src": "^/tools/mouse-rate$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/mouse-rate/"
+      }
+    },
+    {
+      "src": "^/tools/piano$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/tools/piano/"
+      }
+    },
+    {
+      "src": "^/games/merge$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/games/merge/"
+      }
+    },
+    {
+      "src": "^/games/window-room$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/games/window-room/"
+      }
+    },
+    {
+      "src": "^/games/star-letter$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "/games/star-letter/"
+      }
+    },
+    {
+      "src": "^/$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/news/$",
+      "dest": "/news/index.html"
+    },
+    {
+      "src": "^/works/$",
+      "dest": "/works/index.html"
+    },
+    {
+      "src": "^/community/$",
+      "dest": "/community/index.html"
+    },
+    {
+      "src": "^/creators/$",
+      "dest": "/creators/index.html"
+    },
+    {
+      "src": "^/maker/$",
+      "dest": "/maker/index.html"
+    },
+    {
+      "src": "^/login/$",
+      "dest": "/login/index.html"
+    },
+    {
+      "src": "^/studio/$",
+      "dest": "/studio/index.html"
+    },
+    {
+      "src": "^/tutorials/$",
+      "dest": "/tutorials/index.html"
+    },
+    {
+      "src": "^/about/$",
+      "dest": "/about/index.html"
+    },
+    {
+      "src": "^/contact/$",
+      "dest": "/contact/index.html"
+    },
+    {
+      "src": "^/privacy/$",
+      "dest": "/privacy/index.html"
+    },
+    {
+      "src": "^/status/$",
+      "dest": "/status/index.html"
+    },
+    {
+      "src": "^/news/platform-start/$",
+      "dest": "/news/platform-start/index.html"
+    },
+    {
+      "src": "^/news/maker-04012r4/$",
+      "dest": "/news/maker-04012r4/index.html"
+    },
+    {
+      "src": "^/tools/$",
+      "dest": "/tools/index.html"
+    },
+    {
+      "src": "^/tools/weather/$",
+      "dest": "/tools/weather/index.html"
+    },
+    {
+      "src": "^/tools/draw/$",
+      "dest": "/tools/draw/index.html"
+    },
+    {
+      "src": "^/tools/timer/$",
+      "dest": "/tools/timer/index.html"
+    },
+    {
+      "src": "^/tools/date-difference/$",
+      "dest": "/tools/date-difference/index.html"
+    },
+    {
+      "src": "^/tools/currency/$",
+      "dest": "/tools/currency/index.html"
+    },
+    {
+      "src": "^/tools/bmi/$",
+      "dest": "/tools/bmi/index.html"
+    },
+    {
+      "src": "^/tools/password/$",
+      "dest": "/tools/password/index.html"
+    },
+    {
+      "src": "^/tools/selection-sort/$",
+      "dest": "/tools/selection-sort/index.html"
+    },
+    {
+      "src": "^/tools/clock/$",
+      "dest": "/tools/clock/index.html"
+    },
+    {
+      "src": "^/tools/scoreboard/$",
+      "dest": "/tools/scoreboard/index.html"
+    },
+    {
+      "src": "^/tools/text-diff/$",
+      "dest": "/tools/text-diff/index.html"
+    },
+    {
+      "src": "^/tools/timezone/$",
+      "dest": "/tools/timezone/index.html"
+    },
+    {
+      "src": "^/tools/wheel/$",
+      "dest": "/tools/wheel/index.html"
+    },
+    {
+      "src": "^/tools/translate/$",
+      "dest": "/tools/translate/index.html"
+    },
+    {
+      "src": "^/tools/cool-text/$",
+      "dest": "/tools/cool-text/index.html"
+    },
+    {
+      "src": "^/tools/qr-code/$",
+      "dest": "/tools/qr-code/index.html"
+    },
+    {
+      "src": "^/tools/qr-code/embed/$",
+      "dest": "/tools/qr-code/embed/index.html"
+    },
+    {
+      "src": "^/tools/yutong/$",
+      "dest": "/tools/yutong/index.html"
+    },
+    {
+      "src": "^/live-news/$",
+      "dest": "/live-news/index.html"
+    },
+    {
+      "src": "^/live-news/read/$",
+      "dest": "/live-news/read/index.html"
+    },
+    {
+      "src": "^/chat/$",
+      "dest": "/chat/index.html"
+    },
+    {
+      "src": "^/tools/keyboard-test/$",
+      "dest": "/tools/keyboard-test/index.html"
+    },
+    {
+      "src": "^/tools/mouse-rate/$",
+      "dest": "/tools/mouse-rate/index.html"
+    },
+    {
+      "src": "^/tools/piano/$",
+      "dest": "/tools/piano/index.html"
+    },
+    {
+      "src": "^/games/merge/$",
+      "dest": "/games/merge/index.html"
+    },
+    {
+      "src": "^/games/window-room/$",
+      "dest": "/games/window-room/index.html"
+    },
+    {
+      "src": "^/games/star-letter/$",
+      "dest": "/games/star-letter/index.html"
+    },
+    {
+      "src": "^/maker/04012r4/local/$",
+      "dest": "/maker/04012r4/local/index.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/.*$",
+      "dest": "/404.html",
+      "status": 404
+    }
+  ]
+}

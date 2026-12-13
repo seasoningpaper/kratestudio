@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {transferStack,stackLayout} from '../src/stack-model.mjs';
+import {transferStack,stackLayout} from '../apps/maker/src/stack-model.mjs';
 const floating=()=>({chapters:[{id:'c',events:['a','b','c'].map((id,i)=>({id,type:'wait',duration:1,blockDetached:true,blockStack:'a',blockPos:{x:600,y:200+i*66}}))}]});
 test('r4 video reproduction: extracting a floating head must preserve the remaining tail world position',()=>{
  const p=floating(),before=stackLayout(p.chapters[0].events,-1,true,()=>''),anchors=Object.fromEntries(before.map(r=>[r.id,{x:r.x,y:r.y}]));
@@ -9,8 +9,8 @@ test('r4 video reproduction: extracting a floating head must preserve the remain
  assert.deepEqual({x:next.x,y:next.y},{x:old.x,y:old.y});
  assert.equal(after.find(r=>r.id==='a').y,400);
 });
-import {statementContainers,stackSpan} from '../src/stack-model.mjs';
-import {inspectBlocks} from '../src/block-integrity.mjs';
+import {statementContainers,stackSpan} from '../apps/maker/src/stack-model.mjs';
+import {inspectBlocks} from '../apps/maker/src/block-integrity.mjs';
 import {setup,wait} from './p1c-dom-harness.mjs';
 function pointer(h,el,type,x,y){const ev=new h.w.MouseEvent(type,{bubbles:true,cancelable:true,button:0,clientX:x,clientY:y});Object.defineProperties(ev,{pointerId:{value:7},pointerType:{value:'mouse'},isPrimary:{value:true}});el.dispatchEvent(ev)}
 function nested(depth){const es=[];for(let i=0;i<depth;i++)es.push({id:'r'+i,type:'repeat',count:2});es.push({id:'body',type:'wait',duration:1});for(let i=depth-1;i>=0;i--)es.push({id:'end'+i,type:'repeatEnd',loopId:'r'+i});return es}

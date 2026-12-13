@@ -1,0 +1,47 @@
+KOTONOHA LITE — Free Japanese Galgame VN GUI Starter (Ren'Py 8 + 1080p PNG)
+Free Commercial & Personal Visual Novel License Agreement
+===========================================================================
+
+Copyright (c) 2026 Atelier Atori / NatoriLatte. All rights reserved.
+
+1. PERMITTED USES
+-----------------
+Downloading an authorized copy of Kotonoha Lite grants you a worldwide,
+non-exclusive, royalty-free license to:
+  (a) Use, modify, recolor, and integrate the .rpy scripts, 1080p PNG UI
+      slices, and synthesized .wav audio files in UNLIMITED commercial and
+      non-commercial games, visual novels, kinetic novels, and interactive
+      fiction projects across any engine (Ren'Py, Godot, Unity, RPG Maker,
+      TyranoScript, Web, Steam, itch.io, DLsite, consoles, and mobile).
+  (b) Ship compiled/packaged builds of your game containing these assets
+      without paying any royalties or revenue share.
+  (c) Credit is appreciated ("GUI Starter: Kotonoha Lite by Atelier Atori")
+      but NOT required.
+
+2. RESTRICTIONS
+---------------
+You may NOT:
+  (a) Resell, redistribute, sublicense, or repackage the raw GUI kit, raw
+      PNG UI slices, WAV files, or .rpy source templates on their own or
+      as part of another asset pack, UI kit, template, or engine plugin
+      (whether free or paid).
+  (b) Claim authorship of the standalone Kotonoha Lite template itself.
+
+3. BUNDLED OPEN-SOURCE FONTS (SIL OFL 1.1)
+------------------------------------------
+The 9 fonts located in `Kotonoha_Lite_RenPy8/game/fonts/`
+(`ZenMaruGothic-Regular.ttf`, `ZenMaruGothic-Medium.ttf`,
+`ZenMaruGothic-Bold.ttf`, `ShipporiMinchoB1-Medium.ttf`,
+`ShipporiMinchoB1-SemiBold.ttf`, `DMSans-Regular.ttf`, `DMSans-Medium.ttf`,
+`DMSans-SemiBold.ttf`, `DMSans-Italic.ttf`) are open-source font software
+licensed separately under the SIL Open Font License, Version 1.1
+(`game/fonts/OFL.txt`), and are bundled free of charge for your convenience.
+
+4. SAMPLE PHOTOGRAPHY (CC0 1.0) & ZERO GENERATIVE AI STATEMENT
+--------------------------------------------------------------
+Both film-graded sample backgrounds in `Kotonoha_Lite_RenPy8/game/images/bg/`
+(`bg_train.png`, `bg_cafe.png`) are derived from genuine human-captured
+photographs dedicated to the public domain under CC0 1.0 Universal (full
+Wikimedia Commons provenance in `game/images/CC0_CREDITS.txt`).
+Every UI graphic, sound effect, script, and sample background in this pack
+contains ZERO generative AI art or audio.

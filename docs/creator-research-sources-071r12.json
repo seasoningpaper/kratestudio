@@ -1,0 +1,1759 @@
+{
+  "checkedAt": "2026-11-27T00:15:43.038414+08:00",
+  "method": "public HTML/CSS/JS and browser DOM; F12 blocked by managed Chrome policy",
+  "sites": [
+    {
+      "name": "hololive",
+      "url": "https://hololive.hololivepro.com/",
+      "final": "https://hololive.hololivepro.com/",
+      "status": 200,
+      "htmlSHA": "099197ab9f45d203c5c6fcd5b9340f26b72437d33f06b86d33d8f4b357f177a2",
+      "htmlBytes": 162001,
+      "inlineCSS": 14097,
+      "inlineJS": 2459,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/css/reset.css",
+          "status": 200,
+          "bytes": 785,
+          "sha": "5f4739838366c90c404a58d7b0f326beffe9d56ea6d882b7e10f1e73d159b5d9"
+        },
+        {
+          "type": "css",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/css/common.css?0318",
+          "status": 200,
+          "bytes": 18650,
+          "sha": "a87d0e554f8472ee0a0ac89a03ef93c8b7461798c7491ca5bae53c5083ca66e6"
+        },
+        {
+          "type": "css",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/css/swiper.css",
+          "status": 200,
+          "bytes": 16326,
+          "sha": "f0d238169ba5e0ed26587a59822f94ebfcb033c8c9b70f32b0f3f16a2b83e796"
+        },
+        {
+          "type": "js",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/js/script.js?0214",
+          "status": 200,
+          "bytes": 4481,
+          "sha": "d9912e7fee24727a263a977d53012d9b05013c061706bdb40a0dd8ca3f1cf2b9"
+        },
+        {
+          "type": "js",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/js/swiper.js",
+          "status": 200,
+          "bytes": 314068,
+          "sha": "bc3531f0a72238786271e0f00b7f45fce77fa46585fee8e4a248d5484ed21e98"
+        },
+        {
+          "type": "js",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/js/script_swiper.js?0214",
+          "status": 200,
+          "bytes": 2279,
+          "sha": "7c515ba74f705a7f2800e45ea4ffb9c568f9378d3a34e9123518728bb6096697"
+        },
+        {
+          "type": "css",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/css/pages.css?0318",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/json/list.js?pro_a",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://hololive.hololivepro.com/wp-content/themes/hololive/js/script_top.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "NIJISANJI",
+      "url": "https://www.nijisanji.jp/",
+      "final": "https://www.nijisanji.jp/",
+      "status": 200,
+      "htmlSHA": "691e2269f86c6d60c8406017adbca67c3b51b0546246a5348df0f859b0e09a84",
+      "htmlBytes": 727131,
+      "inlineCSS": 324573,
+      "inlineJS": 342538,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://www.nijisanji.jp/_next/static/css/ca3c5dbd180e8685.css",
+          "status": 200,
+          "bytes": 195432,
+          "sha": "72adba22ed70865f79ddf00a80d1c010b8e8d60a0ac5aab26f021180de7baea9"
+        },
+        {
+          "type": "css",
+          "url": "https://www.nijisanji.jp/_next/static/css/ca3c5dbd180e8685.css",
+          "status": 200,
+          "bytes": 195432,
+          "sha": "72adba22ed70865f79ddf00a80d1c010b8e8d60a0ac5aab26f021180de7baea9"
+        },
+        {
+          "type": "css",
+          "url": "https://www.nijisanji.jp/_next/static/css/ef46db3751d8e999.css",
+          "status": 200,
+          "bytes": 0,
+          "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "type": "js",
+          "url": "https://www.nijisanji.jp/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "status": 200,
+          "bytes": 112541,
+          "sha": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+        },
+        {
+          "type": "js",
+          "url": "https://www.nijisanji.jp/_next/static/chunks/webpack-4189a9eaef8573b9.js",
+          "status": 200,
+          "bytes": 1723,
+          "sha": "680f86e94ea22d518dc7e4bada088fab3047b59a364dadb6705a7344fa487a18"
+        },
+        {
+          "type": "js",
+          "url": "https://www.nijisanji.jp/_next/static/chunks/framework-e952fed463eb8e34.js",
+          "status": 200,
+          "bytes": 140000,
+          "sha": "d93db332ed552c328115b285b537b3ee93af329b2ba980d9796733b33f837a48"
+        },
+        {
+          "type": "css",
+          "url": "https://www.nijisanji.jp/_next/static/css/aa11f1684af53954.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://www.nijisanji.jp/_next/static/css/aa11f1684af53954.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://www.nijisanji.jp/_next/static/chunks/pages/_app-6dacbd25be0f2aac.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://www.nijisanji.jp/_next/static/chunks/pages/index-026e8b9626783661.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "VSPO",
+      "url": "https://vspo.jp/",
+      "final": "https://vspo.jp/",
+      "status": 200,
+      "htmlSHA": "29defaeb2c8fe61a7677eab44996c824a207289c36cf3961adb031e9e1f71df5",
+      "htmlBytes": 214634,
+      "inlineCSS": 14438,
+      "inlineJS": 4771,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+          "status": 200,
+          "bytes": 83981,
+          "sha": "a361e7885c36bacb3fd9cb068da207c3b9329962cac022d06e28923939f575e8"
+        },
+        {
+          "type": "css",
+          "url": "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css",
+          "status": 200,
+          "bytes": 18451,
+          "sha": "79a42e24b867ff52d9e4d766b96d8882c83f18e7442408a41c4b09a043dffccb"
+        },
+        {
+          "type": "css",
+          "url": "https://vspo.jp/wp-content/themes/vspo/assets/css/main.css?v=1789114623",
+          "status": 200,
+          "bytes": 125992,
+          "sha": "0dcbb2e7dd8c89f4a4cd459b4113649991333e9b14470e90a4523294b8e48b13"
+        },
+        {
+          "type": "js",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js",
+          "status": 200,
+          "bytes": 71520,
+          "sha": "efc85c7eb141819717cda0033484a84b1c890d13b02e355a2fec79d424b20e7a"
+        },
+        {
+          "type": "js",
+          "url": "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 143046,
+          "sha": "d3422c182871135666da685419bbed480a08f51fead9546fb95965a6e47450a3"
+        },
+        {
+          "type": "js",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js",
+          "status": 200,
+          "bytes": 8887,
+          "sha": "de6fa8d3f40dbae2726a72f7d1ae46bb0588267af05355bef1d128f737f4a282"
+        },
+        {
+          "type": "css",
+          "url": "https://vspo.jp/wp-content/themes/vspo/style.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://vspo.jp/wp-content/themes/vspo/assets/js/app.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://vspo.jp/wp-content/themes/vspo/assets/js/20240926.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://vspo.jp/wp-content/themes/vspo/js/file-size-validation.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Specialite",
+      "url": "https://specialite.games/",
+      "final": "https://specialite.games/",
+      "status": 200,
+      "htmlSHA": "3229ee82909ddd4a58e50081a9be54b986b7f36973d2e070a06564718a41d2cb",
+      "htmlBytes": 69743,
+      "inlineCSS": 0,
+      "inlineJS": 1207,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://specialite.games/wp/wp-content/themes/specialite-theme/_assets/css/array.css?2026-11-26-16-00-46",
+          "status": 200,
+          "bytes": 954,
+          "sha": "da3ee94ad42fa5dc59445dc7191741a2f76c6520f9f65c9288cb0d1d5d703179"
+        },
+        {
+          "type": "css",
+          "url": "https://specialite.games/wp/wp-content/themes/specialite-theme/_assets/css/clash-display.css?2026-11-26-16-00-46",
+          "status": 200,
+          "bytes": 1969,
+          "sha": "00062d2f472f0287d3b37b3a1b6115cc873e8fb600b78a967b40cb23374ee338"
+        },
+        {
+          "type": "css",
+          "url": "https://specialite.games/wp/wp-content/themes/specialite-theme/_assets/css/style.css?2026-11-26-16-00-46",
+          "status": 200,
+          "bytes": 325633,
+          "sha": "7cc7d284635b785c9a510584a49750989318e82392c37d3852c8b3a6acdd9cc1"
+        },
+        {
+          "type": "js",
+          "url": "https://specialite.games/wp/wp-content/themes/specialite-theme/_assets/js/bundle.js?2026-11-26-16-00-46",
+          "status": 200,
+          "bytes": 160968,
+          "sha": "d28a74c2c325ae27aa19bd45f457d30977da73b903f902f559d5b2366a7d6af0"
+        }
+      ]
+    },
+    {
+      "name": "Neo-Porte",
+      "url": "https://neo-porte.jp/",
+      "final": "https://neo-porte.jp/",
+      "status": 200,
+      "htmlSHA": "eab71384cefddc8ce660d8d33ea6ef667ea819c250b97e05451a2f8e390923a8",
+      "htmlBytes": 77471,
+      "inlineCSS": 9533,
+      "inlineJS": 5168,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://neo-porte.jp/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+          "status": 200,
+          "bytes": 2947,
+          "sha": "4048fd0e6c44412465449ba4f5c7272349ee1574401cec755d6b8d9c0ccc28dd"
+        },
+        {
+          "type": "css",
+          "url": "https://neo-porte.jp/wp-content/themes/neo-porte_v0/assets/css/app.css?ver=51317010",
+          "status": 200,
+          "bytes": 295543,
+          "sha": "c86e9a9ddb5fe9025f84237943ace8c62ea568c228f88e2aa15b3ba151eb56ad"
+        },
+        {
+          "type": "js",
+          "url": "https://neo-porte.jp/wp-content/themes/neo-porte_v0/assets/js/lib.js?ver=51317010",
+          "status": 200,
+          "bytes": 144128,
+          "sha": "255ed0541e68fedadbcdf6c6e215c2ec2d6f491b22dcf00e393ff691ba64cf10"
+        },
+        {
+          "type": "js",
+          "url": "https://neo-porte.jp/wp-content/themes/neo-porte_v0/assets/js/app.bundle.js?ver=51317010",
+          "status": 200,
+          "bytes": 97909,
+          "sha": "ef4322a50c5bc27f4341468488b2c4a4ba97e0a4a6a9e37219ee15dc8a56afb7"
+        },
+        {
+          "type": "js",
+          "url": "https://neo-porte.jp/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6",
+          "status": 200,
+          "bytes": 4776,
+          "sha": "9a1e0d38b691f1d22a92cff65ec0439b428170ac39a4493c7ecb06d5585f56a3"
+        }
+      ]
+    },
+    {
+      "name": "774",
+      "url": "https://www.774.ai/",
+      "final": "https://www.774.ai/",
+      "status": 200,
+      "htmlSHA": "627e42e837b02138d3c426551752a20e424a638987cb73d9733ea645631713e1",
+      "htmlBytes": 1161767,
+      "inlineCSS": 453830,
+      "inlineJS": 600065,
+      "assets": [
+        {
+          "type": "js",
+          "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+          "status": 200,
+          "bytes": 3323,
+          "sha": "3c9d035f17872f6a5972090b296a9f93e287a72313b1a8081250bee37299cc6e"
+        },
+        {
+          "type": "js",
+          "url": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+          "status": 200,
+          "bytes": 10751,
+          "sha": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd"
+        },
+        {
+          "type": "js",
+          "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+          "status": 200,
+          "bytes": 131835,
+          "sha": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d"
+        },
+        {
+          "type": "js",
+          "url": "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.5fc31d89.bundle.min.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.63cbc4da.bundle.min.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "ReAcT",
+      "url": "https://www.v-react.com/",
+      "final": "https://www.v-react.com/",
+      "status": 200,
+      "htmlSHA": "3e786a344e504a3d01d918b19017250e57a26cfa85cf31e1cf6d9d64ff263674",
+      "htmlBytes": 70463,
+      "inlineCSS": 10015,
+      "inlineJS": 6690,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://www.v-react.com/wp-includes/css/dist/block-library/style.min.css?ver=6.8.2",
+          "status": 200,
+          "bytes": 116342,
+          "sha": "838ede31a58a3cdb411d6dd7f13cbe65d4a26193d9fa31882854e63938f12bac"
+        },
+        {
+          "type": "css",
+          "url": "https://www.v-react.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.1",
+          "status": 200,
+          "bytes": 2947,
+          "sha": "4048fd0e6c44412465449ba4f5c7272349ee1574401cec755d6b8d9c0ccc28dd"
+        },
+        {
+          "type": "css",
+          "url": "https://use.fontawesome.com/releases/v5.6.3/css/all.css?ver=5.6.3",
+          "status": 200,
+          "bytes": 53592,
+          "sha": "481a0574246e281316ffa0e15399bf5388bb81ae550ce0401a0353b6bb2d1e5a"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-content/plugins/data-tables-generator-by-supsystic/app/assets/js/dtgsnonce.js?ver=0.01",
+          "status": 200,
+          "bytes": 41,
+          "sha": "2e599dfaffe056d6e6f7f19cd3e1d47169ac4468bd9fb2f9f4033940f7fc7584"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6",
+          "status": 200,
+          "bytes": 4776,
+          "sha": "9a1e0d38b691f1d22a92cff65ec0439b428170ac39a4493c7ecb06d5585f56a3"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6",
+          "status": 200,
+          "bytes": 9141,
+          "sha": "f313d12ea6124bd28fc4a6b7163d253bb83d5aeab5edce594880c5c3df475cbc"
+        },
+        {
+          "type": "css",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/css/animate.css?ver=1.0.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/css/magnific-popup.css?ver=1.0.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/css/style.css?ver=1.0.5",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/js/wow.js?ver=1.0.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/js/magnific-popup.js?ver=1.0.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://www.v-react.com/wp-content/themes/mikai/js/script.js?ver=1.0.0",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "NoriPro",
+      "url": "https://noripro.jp/",
+      "final": "https://noripro.jp/",
+      "status": 200,
+      "htmlSHA": "079782b102365d43331f6c5f9d1ed39a9d8da6ec6a31314eccb7379f2b2efc13",
+      "htmlBytes": 43255,
+      "inlineCSS": 0,
+      "inlineJS": 890,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://noripro.jp/wp-content/themes/noripro_2_7_2/style.css?v2.7.2",
+          "status": 200,
+          "bytes": 110547,
+          "sha": "0c7a6435efcb648641b17132f27a0e9c39dd90d45a2e55ecc042951901adf365"
+        },
+        {
+          "type": "css",
+          "url": "https://use.typekit.net/rhj4oyw.css",
+          "status": 200,
+          "bytes": 3419,
+          "sha": "94692d25acf8ecbdcc5936711faa8a827929c15c9bb58e69633a23b9aaaad3c3"
+        },
+        {
+          "type": "js",
+          "url": "https://noripro.jp/wp-content/themes/noripro_2_7_2/js/common.js?v2.7.2",
+          "status": 200,
+          "bytes": 15108,
+          "sha": "1ddddd4077fa47420d7f7147d67d50dbcc1878e6b0835b66adf17f6357caf7fb"
+        }
+      ]
+    },
+    {
+      "name": "Aogiri",
+      "url": "https://aogirihighschool.com/",
+      "final": "https://vhs-city.com/aogirihighschool/",
+      "status": 200,
+      "htmlSHA": "fd2ac9d27e8cd57052cabf3158b917933e4f32dbe0f656409f41fec0eacc5771",
+      "htmlBytes": 77446,
+      "inlineCSS": 54479,
+      "inlineJS": 400,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://vhs-city.com/aogirihighschool/_nuxt/entry.0v98-ydX.css",
+          "status": 200,
+          "bytes": 32284,
+          "sha": "7e6fc3f2c66f78f91bfd87867303827fa52a40c726708c85b7d1fb76346f272b"
+        },
+        {
+          "type": "css",
+          "url": "https://vhs-city.com/aogirihighschool/_nuxt/splide-core._uKa6oH9.css",
+          "status": 200,
+          "bytes": 1822,
+          "sha": "5f1067c005ac22315f101f48f9d0ed17e9197e7e77647a486cab9d41b62e2930"
+        },
+        {
+          "type": "js",
+          "url": "https://vhs-city.com/aogirihighschool/_nuxt/D79oSHIC.js",
+          "status": 200,
+          "bytes": 207735,
+          "sha": "919f933d94a9ddc7bce854bbb66a4c4a22db1e0b34279c0d733560bbf7247f9d"
+        },
+        {
+          "type": "js",
+          "url": "https://vhs-city.com/aogirihighschool/_payload.json?be5347df-b98b-44af-bdf0-fd50281144e4",
+          "status": 200,
+          "bytes": 69,
+          "sha": "c31d1c1ada9affd07756e20a8be6fa72ff7014e5a49508fbc8366860df5412b0"
+        }
+      ]
+    },
+    {
+      "name": "RIOT",
+      "url": "https://riot-music.com/",
+      "final": "https://riot-music.com/",
+      "status": 200,
+      "htmlSHA": "ec09d7fbb20397f9aa51052891718150dc0444f0868684398d265767b80e39df",
+      "htmlBytes": 41217,
+      "inlineCSS": 0,
+      "inlineJS": 161,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://riot-music.com/_assets/css/style.css?2026-11-26-16-01-26",
+          "status": 200,
+          "bytes": 224614,
+          "sha": "2bceb023d24738028189139cc0e2e51ad45ac814f3a9df1b4f3904cba3a711d1"
+        },
+        {
+          "type": "js",
+          "url": "https://riot-music.com/_assets/js/bundle.js?2026-11-26-16-01-26",
+          "status": 200,
+          "bytes": 307910,
+          "sha": "a608ac7432279df3a1a2d59b148d424bc173ae81f11382f2c2ceb1d250dc09a9"
+        }
+      ]
+    },
+    {
+      "name": "Million",
+      "url": "https://milpr.com/",
+      "final": "https://milpr.com/",
+      "status": 200,
+      "htmlSHA": "77483dd81f789cfa05f090a4cb729d555e9127ab822aa6d4499f3e4f3958083a",
+      "htmlBytes": 16936,
+      "inlineCSS": 164,
+      "inlineJS": 13270,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://milpr.com/_nuxt/entry.C8IAa5VU.css",
+          "status": 200,
+          "bytes": 235,
+          "sha": "613cfaf45aea1cab046acf82ea7304ccf8b35b99be1def9a35ba3e5d89146db2"
+        },
+        {
+          "type": "css",
+          "url": "https://milpr.com/_nuxt/routes.D9DVXBn2.css",
+          "status": 200,
+          "bytes": 25882,
+          "sha": "3231eb54a4c9537b2f737514d7e22ae7f1306a1dfb5366258e639934ab3a9d82"
+        },
+        {
+          "type": "css",
+          "url": "https://milpr.com/_nuxt/error-404.D2Wex12w.css",
+          "status": 200,
+          "bytes": 2701,
+          "sha": "fdc6533965c178ba9c9f2463156ed511b92988f2d69cdb6ef6fee2a05cfe844a"
+        },
+        {
+          "type": "js",
+          "url": "https://milpr.com/_nuxt/BWHSK6II.js",
+          "status": 200,
+          "bytes": 82485,
+          "sha": "e735af7412df328352c8435d9578869b3e783cfdc6b58f5d05d1bd0a72a87612"
+        },
+        {
+          "type": "css",
+          "url": "https://milpr.com/_nuxt/error-500.DGEtY7Nt.css",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Haconect",
+      "url": "https://haconect.com/",
+      "final": "https://haconect.com/",
+      "status": 200,
+      "htmlSHA": "b52a926d6f3441005f56d2d01c81d744772bd856b9620a924e36460d94c48553",
+      "htmlBytes": 22719,
+      "inlineCSS": 0,
+      "inlineJS": 0,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://haconect.com/wp/wp-content/themes/haconect/css/common.css?version=20250915",
+          "status": 200,
+          "bytes": 13259,
+          "sha": "294ccbfd0e9b071322d8d8ba367820f0787b733513004aae42713f0525c8d5b1"
+        },
+        {
+          "type": "css",
+          "url": "https://haconect.com/wp/wp-content/themes/haconect/css/index.css?version=20250915",
+          "status": 200,
+          "bytes": 19435,
+          "sha": "158f1b7bfdb0449de7a9641428d70d3de840b477d2b39201cbe96e63410f124c"
+        },
+        {
+          "type": "js",
+          "url": "https://webfonts.xserver.jp/js/xserver.js",
+          "status": 200,
+          "bytes": 19987,
+          "sha": "b96773c4b9e609994855c2ff9b4463610ee73c5a4a3f11938d88dcc2894d1c16"
+        },
+        {
+          "type": "js",
+          "url": "https://haconect.com/wp/wp-content/themes/haconect/js/common.min.js",
+          "status": 200,
+          "bytes": 1765,
+          "sha": "68716d2462e94d8c125408446fdd092ba6b27ce9889713f152c8ad6979ea4e44"
+        },
+        {
+          "type": "js",
+          "url": "https://haconect.com/wp/wp-content/themes/haconect/js/index.min.js?version=20220608",
+          "status": 200,
+          "bytes": 2389,
+          "sha": "d9459f118aacda8a17b8e23fc812c2965136c0f941a8fad50ce9180f1cc7a8ce"
+        },
+        {
+          "type": "js",
+          "url": "https://haconect.com/wp/wp-content/themes/haconect/js/member.min.js?version=20250915",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Varium",
+      "url": "https://varium.jp/",
+      "final": "https://varium.jp/",
+      "status": 200,
+      "htmlSHA": "ed7faccd4783447a93b11cf2d441a65ccafecc8e79b58797e68dc2b82a009d5a",
+      "htmlBytes": 154046,
+      "inlineCSS": 14752,
+      "inlineJS": 9592,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://varium.jp/wp-content/themes/varium/css/common.css?ver=250814",
+          "status": 200,
+          "bytes": 59458,
+          "sha": "cb4fd271bb8121b21b389f264b00a2155bfcc635cff51ecc581e53fca1dd9f71"
+        },
+        {
+          "type": "css",
+          "url": "https://unpkg.com/aos@2.3.1/dist/aos.css",
+          "status": 200,
+          "bytes": 26053,
+          "sha": "1aa8845fd06e475aefe733d4e55b36a92fcd487975049c8172341827ac9cc03e"
+        },
+        {
+          "type": "css",
+          "url": "https://varium.jp/wp-content/themes/varium/style.css?ver=7.1.5",
+          "status": 200,
+          "bytes": 2959,
+          "sha": "a342def1b7832a9fc0fc6a34ef2c77acf9d30fcce0bd1921e3b62f54484076b6"
+        },
+        {
+          "type": "js",
+          "url": "https://varium.jp/wp-content/themes/varium/js/common.js",
+          "status": 200,
+          "bytes": 547,
+          "sha": "3a51fe069e3b8142504604e44205eb0c3e8a50fb3b418024e75422fe7a6b7f92"
+        },
+        {
+          "type": "js",
+          "url": "https://unpkg.com/aos@2.3.1/dist/aos.js",
+          "status": 200,
+          "bytes": 14239,
+          "sha": "f268612ba59ead1b24353bb77d66783bcc435aff1c22be5f93c40bac3869968e"
+        },
+        {
+          "type": "js",
+          "url": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js",
+          "status": 200,
+          "bytes": 42863,
+          "sha": "0c7178cc6ca34fb18e30f070a5e7a1c287b2d7ccfcba2cfdf06e0f46eda55740"
+        },
+        {
+          "type": "css",
+          "url": "https://varium.jp/wp-content/themes/varium/css/animate.min.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://varium.jp/wp-content/themes/varium/js/index.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Palette",
+      "url": "https://paletteproject.jp/",
+      "final": "https://paletteproject.jp/",
+      "status": 200,
+      "htmlSHA": "1974fa68f3ed7db41f6e00cc9d1d43b580d26df94d39c21b8a59fe52a276b87c",
+      "htmlBytes": 55720,
+      "inlineCSS": 10415,
+      "inlineJS": 7588,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/themes/palette-project-web-site/style.css?v=19",
+          "status": 200,
+          "bytes": 64412,
+          "sha": "348098b0605f3f8dda9f448bee0b7f11ca0b6ca2fff8d8ad9e204ba7a6fa1e47"
+        },
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/themes/palette-project-web-site/css/spstyle.css?v=2",
+          "status": 200,
+          "bytes": 16205,
+          "sha": "dc92daf3c95aedcdcee02731021fe4145bc4c70005ac25ed89da3ea7dd99e898"
+        },
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/themes/palette-project-web-site/css/pcstyle.css",
+          "status": 200,
+          "bytes": 19,
+          "sha": "157cf9d1a9adc3a5f496a9ceadfe6e9204581b245c4a4687f8069d2d09215937"
+        },
+        {
+          "type": "js",
+          "url": "https://unpkg.com/swiper@7/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 135912,
+          "sha": "8954ae9654aea5d46a68bc5d91c063a3896a0d8a5927822049e4e06a4252b4a6"
+        },
+        {
+          "type": "js",
+          "url": "https://platform.x.com/widgets.js",
+          "status": 200,
+          "bytes": 93966,
+          "sha": "2ba02cd55d865d24d23534d6f33db4654634d5ecaea53e2e5c2df6c8e9700e6f"
+        },
+        {
+          "type": "js",
+          "url": "https://paletteproject.jp/wp-content/themes/palette-project-web-site/js/admin.js?ver=1.0.0",
+          "status": 200,
+          "bytes": 2283,
+          "sha": "2347648b4f26958b4a92a1b4f1fd15cb4097762e75ea63b4fdd4ca68be19b43e"
+        },
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/themes/palette-project-web-site/css/edit.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/plugins/weglot/dist/css/front-css.css?ver=6.5",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://paletteproject.jp/wp-content/plugins/weglot/dist/css/new-flags.css?ver=6.5",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://paletteproject.jp/wp-content/plugins/weglot/dist/front-js.js?ver=6.5",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Kamitsubaki",
+      "url": "https://kamitsubaki.jp/",
+      "final": "https://kamitsubaki.jp/",
+      "status": 200,
+      "htmlSHA": "3c021203c38190c340be53acaf54328746bd594032610ce446705460e76d6a00",
+      "htmlBytes": 53570,
+      "inlineCSS": 9515,
+      "inlineJS": 1516,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://kamitsubaki.jp/assets/css/main.css?1.0.9",
+          "status": 200,
+          "bytes": 78797,
+          "sha": "bffe81fb1119a7845ccff8cf576d808603e1bd5074926c2c48dad64f3314bf33"
+        },
+        {
+          "type": "js",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.js",
+          "status": 200,
+          "bytes": 352816,
+          "sha": "d12a2734636ea9775dbc8a0c60cde9003fd1cdd6121b80c5156a6692dc8d7d7f"
+        },
+        {
+          "type": "js",
+          "url": "https://cdn.jsdelivr.net/npm/ua-parser-js/dist/ua-parser.min.js",
+          "status": 200,
+          "bytes": 36813,
+          "sha": "480403493cba89f0e291741bedf900eebcd21cd50eb0a482b2050675e5717161"
+        },
+        {
+          "type": "js",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js",
+          "status": 200,
+          "bytes": 65262,
+          "sha": "1b765b0cbd95391f6db0b565988eeb70ea68aa77bb9f8f7c8a880d96474c2aa8"
+        },
+        {
+          "type": "js",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://kamitsubaki.jp/assets/js/main.min.js?1.0.9",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "KizunaAI",
+      "url": "https://kizunaai.com/",
+      "final": "https://kizunaai.com/",
+      "status": 200,
+      "htmlSHA": "1c9518355981bfdafe51bf6eb2d66c1b54a98e906762d5359b6471a35775cc70",
+      "htmlBytes": 44450,
+      "inlineCSS": 14438,
+      "inlineJS": 5996,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://use.typekit.net/wfp7eli.css",
+          "status": 200,
+          "bytes": 1923,
+          "sha": "e1323c2a5181c21406de05225c0c7c699d1b43478d4e4e64962319dadb13a732"
+        },
+        {
+          "type": "css",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/css/pc.css",
+          "status": 200,
+          "bytes": 62268,
+          "sha": "2de719f58e19712bb7c2efde9e320928cff37ed4e3464e08d0a018bcf92361c1"
+        },
+        {
+          "type": "css",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/css/sp.css",
+          "status": 200,
+          "bytes": 36241,
+          "sha": "74839782d6a4bc40b1314d8f91d7235facccf0db330990d1be79321a6238c02b"
+        },
+        {
+          "type": "js",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/js/ScrollMagic.min.js",
+          "status": 200,
+          "bytes": 17293,
+          "sha": "6c03fe5cc3317107db6fffdf35c349a5f0da9e20a9d0033dd226bd5eb492b11d"
+        },
+        {
+          "type": "js",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/js/ytmovie.js",
+          "status": 200,
+          "bytes": 1825,
+          "sha": "25ec2a11f64bc77f97867db898b049232d01e22a03bd89e324bf64c5b5454e2f"
+        },
+        {
+          "type": "js",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/js/common.js",
+          "status": 200,
+          "bytes": 13258,
+          "sha": "62214d78fd6ce6ebea6238ba1ffaa918e9aa4f3b3971303f8c67e8b7bd56eeb3"
+        },
+        {
+          "type": "css",
+          "url": "https://kizunaai.com/2026/wp-content/themes/ka_official/assets/css/local.css",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Holostars",
+      "url": "https://holostars.hololivepro.com/",
+      "final": "https://holostars.hololivepro.com/",
+      "status": 200,
+      "htmlSHA": "95e60c872e0278fa320ffdf37fed90701187f0e3b1351e097ae2bc37fc4db919",
+      "htmlBytes": 67253,
+      "inlineCSS": 14097,
+      "inlineJS": 1029,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/css/reset.css",
+          "status": 200,
+          "bytes": 925,
+          "sha": "af99a2a8c11f42574498464f448c4331e7412e509aa95a0d6a9ecc979c2d3af6"
+        },
+        {
+          "type": "css",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/css/common.css?1020",
+          "status": 200,
+          "bytes": 14570,
+          "sha": "a2d90be2ce98a4d044bb051410d17b3232e485839058ba63204a0ba2b5f365fe"
+        },
+        {
+          "type": "css",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/css/colorbox.css",
+          "status": 200,
+          "bytes": 4515,
+          "sha": "ecbb2a1bb27e28fd5eb363bf3c2245a2e5dee0b8aeeb68e2b53e91b05175a070"
+        },
+        {
+          "type": "js",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/js/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 144358,
+          "sha": "99cd6f289f55c42fba56e86f99ee63b5f15370017d579c07cbde8a243e2a1f59"
+        },
+        {
+          "type": "js",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/js/script.js?0214",
+          "status": 200,
+          "bytes": 3936,
+          "sha": "d4dd3ae81ed1a4a962b94e05cdfd70c644fb4c8c9182ded4d79f1fceff3e4ffe"
+        },
+        {
+          "type": "js",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/js/script_swiper.js",
+          "status": 200,
+          "bytes": 1751,
+          "sha": "4825dd4e89d2aba2899e1c587aa754157a5b84b52672e3e320bec09447e2af33"
+        },
+        {
+          "type": "css",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/css/pages.css?1020",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://cdn.jsdelivr.net/npm/yakuhanjp@3.4.1/dist/css/yakuhanjp.min.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://holostars.hololivepro.com/wp-content/themes/holostars/json/list.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "VOMS",
+      "url": "https://voms.net/",
+      "final": "https://voms.net/",
+      "status": 200,
+      "htmlSHA": "6bf9efe880feb307b4510d1dd1229cacad46892fb57100ae38de57f3e2b6ba1f",
+      "htmlBytes": 75417,
+      "inlineCSS": 9906,
+      "inlineJS": 703,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://voms.net/wordpress/wp-content/themes/voms/css/sanitize.css",
+          "status": 200,
+          "bytes": 1825,
+          "sha": "bef96afb332610dbe4d26d65b1adcc3a8dd60531bd9ac7c41e50a4063d3b09f8"
+        },
+        {
+          "type": "css",
+          "url": "https://voms.net/wordpress/wp-content/themes/voms/css/style.css?1247",
+          "status": 200,
+          "bytes": 98086,
+          "sha": "81db1170b483525a16230d27d92dacbb485813b60e034d6ae3906b8bb19b7fb8"
+        },
+        {
+          "type": "js",
+          "url": "https://voms.net/wordpress/wp-content/themes/voms/js/common.js?1623",
+          "status": 200,
+          "bytes": 9852,
+          "sha": "848e991bb480f3d42e18c1e9fbfaa7780ee27143cba49da189f44335e485b468"
+        },
+        {
+          "type": "js",
+          "url": "https://platform.twitter.com/widgets.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "VEE",
+      "url": "https://vee-official.jp/",
+      "error": "HTTP Error 403: Forbidden",
+      "assets": []
+    },
+    {
+      "name": "Uomusume",
+      "url": "https://uomusume.com/",
+      "final": "https://uomusume.com/",
+      "status": 200,
+      "htmlSHA": "028df5a15726a70c5bb5000bd15e11e421e8c249c5f64080f2ba68fcb5c3af36",
+      "htmlBytes": 26018,
+      "inlineCSS": 0,
+      "inlineJS": 10714,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://uomusume.com/assets/css/style.css",
+          "status": 200,
+          "bytes": 7929,
+          "sha": "d341e4679e9887c91327ebbb435594e232d394954f2c5c7329039235b4ec0fc9"
+        },
+        {
+          "type": "css",
+          "url": "https://uomusume.com/assets/css/index.css",
+          "status": 200,
+          "bytes": 12608,
+          "sha": "78a053d281939856bc2e6899decdd7f13d47d079cc520bbf33681bff12048db4"
+        },
+        {
+          "type": "css",
+          "url": "https://unpkg.com/swiper/swiper-bundle.min.css",
+          "status": 200,
+          "bytes": 14613,
+          "sha": "f8be957d6f58e7a9a77c0d5b60510dc94263af3cd76b9da4305b7b30fc076237"
+        },
+        {
+          "type": "js",
+          "url": "https://unpkg.com/swiper/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 154826,
+          "sha": "2ec62f21a16674b6b3eb3e3509b6307af6b7dc5eb1d48c81708a9e62c4926c7a"
+        },
+        {
+          "type": "js",
+          "url": "https://www.youtube.com/iframe_api",
+          "status": 200,
+          "bytes": 993,
+          "sha": "7cc394017eca85ca11c3828dc2cb4ac70c9a160d613996f061c3c55e9ff25b67"
+        },
+        {
+          "type": "js",
+          "url": "https://uomusume.com/assets/js/include.js",
+          "status": 200,
+          "bytes": 8060,
+          "sha": "01ead6aac112e75a8e155aef85dd60ba8b2e668ce2961b51555ed8e49ca45a9f"
+        },
+        {
+          "type": "js",
+          "url": "https://uomusume.com/assets/js/script.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://uomusume.com/assets/js/loading.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://uomusume.com/assets/js/top-animate.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Mahoroba",
+      "url": "https://mahoroba.world/",
+      "final": "https://mahoroba.world/",
+      "status": 200,
+      "htmlSHA": "f6d19fa0b79a211f3649e99491b279d0cbaf7b512b4ee859c945502d3f1b5a78",
+      "htmlBytes": 67496,
+      "inlineCSS": 14044,
+      "inlineJS": 17539,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-includes/css/dist/block-library/style.min.css?ver=6.8.13",
+          "status": 200,
+          "bytes": 116342,
+          "sha": "838ede31a58a3cdb411d6dd7f13cbe65d4a26193d9fa31882854e63938f12bac"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/plugins/flexy-breadcrumb/public/css/flexy-breadcrumb-public.css?ver=1.2.1",
+          "status": 200,
+          "bytes": 3355,
+          "sha": "d38edd3e9209756eaa6f10aff3e1a96deb2bf739fbcb6d0f9a553205440de001"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/plugins/flexy-breadcrumb/public/css/font-awesome.min.css?ver=4.7.0",
+          "status": 200,
+          "bytes": 31004,
+          "sha": "820e169ce24824066d9973fd4b6561aae9dcd6dbef6435da905d5a1d6482997c"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/ele-custom-skin/assets/js/ecs_ajax_pagination.js?ver=3.0.0",
+          "status": 200,
+          "bytes": 3421,
+          "sha": "b9eafc3e30e5eef7effbf5a58856fe1f5df5e5131d442094bf25227d9b12170e"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/ele-custom-skin/assets/js/ecs.js?ver=3.0.0",
+          "status": 200,
+          "bytes": 284,
+          "sha": "566d4c5dfefc9c4d867e6bef080917a4273b4228731a8700e81f1763eae3d861"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/flexy-breadcrumb/public/js/flexy-breadcrumb-public.js?ver=1.2.1",
+          "status": 200,
+          "bytes": 49,
+          "sha": "f1db0cf96145459e12918da4d5c1f8c12ff5814959deedcb1dcda327829dcbd2"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/plugins/wpfront-scroll-top/css/wpfront-scroll-top.min.css?ver=2.0.2",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.4",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.4",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/plugins/jet-menu/assets/public/css/public.css?ver=2.0.4",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://mahoroba.world/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.9.1",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/wpfront-scroll-top/js/wpfront-scroll-top.min.js?ver=2.0.2",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/jet-menu/assets/public/js/vue.min.js?ver=2.6.11",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://mahoroba.world/wp-content/plugins/jet-menu/assets/public/js/jet-menu-public-script.js?ver=2.0.4",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Nanahapi",
+      "url": "https://v.seventhh.com/",
+      "error": "HTTP Error 403: Forbidden",
+      "assets": []
+    },
+    {
+      "name": "LIVEUNION",
+      "url": "https://liveunion.jp/",
+      "final": "https://liveunion.jp/",
+      "status": 200,
+      "htmlSHA": "dc2f4800008ba10f187d9965061f8954e77998905b02c4035c95c16f2cfd5f92",
+      "htmlBytes": 31489,
+      "inlineCSS": 88,
+      "inlineJS": 637,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://liveunion.jp/assets/js/swiper/swiper-bundle.min.css",
+          "status": 200,
+          "bytes": 17907,
+          "sha": "5c5734a6f2d84d335dd7a852ff7431345bdbf7b82bd38ba2ed74ee10ec8be6f5"
+        },
+        {
+          "type": "css",
+          "url": "https://liveunion.jp/assets/css/style.css",
+          "status": 200,
+          "bytes": 45339,
+          "sha": "ec1a93109c6793cb5c165a51e370d62c4d696f7e2373639ffd1f43efff82b630"
+        },
+        {
+          "type": "js",
+          "url": "https://liveunion.jp/assets/js/swiper/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 137031,
+          "sha": "a7a465b6a88dfda1c8511c18856cb92e055b6114c72072247fa03f91781fe2fb"
+        },
+        {
+          "type": "js",
+          "url": "https://liveunion.jp/assets/js/common.js",
+          "status": 200,
+          "bytes": 6638,
+          "sha": "4da6bfee38837a8358a36fc5f01784226fd5b836877ceb49991610f84c029826"
+        }
+      ]
+    },
+    {
+      "name": "MEWLIVE",
+      "url": "https://mewlive.jp/",
+      "final": "https://mewlive.jp/",
+      "status": 200,
+      "htmlSHA": "732bc937cdec9a692464f659dfb6887b4adb6cc025a1b8cd2fc8fb0d909f3ec3",
+      "htmlBytes": 37683,
+      "inlineCSS": 2687,
+      "inlineJS": 0,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://use.typekit.net/vry5lvx.css",
+          "status": 200,
+          "bytes": 2788,
+          "sha": "1311f18086dc28bb12e3d8248c28cddeb0ced2fa3389b67e4a0822c25bf4d3e1"
+        },
+        {
+          "type": "css",
+          "url": "https://mewlive.jp/assets/js/swiper/swiper-bundle.min.css",
+          "status": 200,
+          "bytes": 13871,
+          "sha": "7dbfae32808b2dd23158cb6ad80c4c53c3574edd6041d96316caa7ce1474faad"
+        },
+        {
+          "type": "css",
+          "url": "https://mewlive.jp/assets/css/style.css?1795708963",
+          "status": 200,
+          "bytes": 78637,
+          "sha": "28483f849e0270cfd513d5f9cec27636842069b64ee00079dba85d3795755edd"
+        },
+        {
+          "type": "js",
+          "url": "https://mewlive.jp/assets/js/swiper/swiper-bundle.min.js",
+          "status": 200,
+          "bytes": 145861,
+          "sha": "608bb705fc5568cbeb2000b2bd3b79efbfd9ebfaf2911e44a5291f4591b820d2"
+        },
+        {
+          "type": "js",
+          "url": "https://mewlive.jp/assets/js/common.js?1795708963",
+          "status": 200,
+          "bytes": 12747,
+          "sha": "5ef9e879bcc90e64b252ebb253be04c1cca2ece574f2c487ebd7b138f34e3bd2"
+        }
+      ]
+    },
+    {
+      "name": "AiRY",
+      "url": "https://airypro.jp/",
+      "final": "https://airypro.jp/",
+      "status": 200,
+      "htmlSHA": "3f4211f2d0912f8973e4dc90a5d4d18a05083e255570ac646058d78f707d49bb",
+      "htmlBytes": 126880,
+      "inlineCSS": 85638,
+      "inlineJS": 14890,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://airypro.jp/wp-content/plugins/gutenberg/build/styles/block-library/navigation/style.min.css?m=1790760570",
+          "status": 200,
+          "bytes": 21486,
+          "sha": "261ee91ef91210ae6bc1e3135e23db654e08876d7343ba789552f25bc8693b3a"
+        },
+        {
+          "type": "css",
+          "url": "https://airypro.jp/wp-content/plugins/content-views-query-and-display-post-page/public/assets/css/cv.css?m=1788377158",
+          "status": 200,
+          "bytes": 87144,
+          "sha": "1062773dccc27af0388fa84cc59c1a6d46dbb7c21d2988909a9d1e2e46d48804"
+        },
+        {
+          "type": "css",
+          "url": "https://airypro.jp/wp-content/plugins/ml-slider/admin/assets/dist/css/editor-block.css?m=1786039915",
+          "status": 200,
+          "bytes": 1050,
+          "sha": "38cbbcffdcc7b1554d2796be95c565d6953ae1163718ca82b4b153ea1eb5a8ff"
+        },
+        {
+          "type": "js",
+          "url": "https://airypro.jp/wp-content/uploads/custom-css-js/132.js?v=3584",
+          "status": 200,
+          "bytes": 3409,
+          "sha": "e6dd89cdcd3abb63c99caac799a72dd6ff9cf7832a55ac5e5e4480fb72edab5b"
+        },
+        {
+          "type": "js",
+          "url": "https://s0.wp.com/wp-content/js/bilmur.min.js?m=202648",
+          "status": 200,
+          "bytes": 13414,
+          "sha": "c10efd37e2c9f27313c2a98f88b82885f25e67b71fab5f7e3388ade515718b9c"
+        },
+        {
+          "type": "js",
+          "url": "https://airypro.jp/wp-content/plugins/gutenberg/build/modules/block-library/navigation/view.min.js?ver=459046a3816f848f72d6",
+          "status": 200,
+          "bytes": 3093,
+          "sha": "459046a3816f848f72d6d5ee2d973bfe2594a67d53c48252534513b09f16b202"
+        },
+        {
+          "type": "js",
+          "url": "https://airypro.jp/wp-content/plugins/otter-blocks/build/animation/frontend.js?ver=5478f0c7dad146423bac",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://airypro.jp/wp-content/plugins/content-views-query-and-display-post-page/public/assets/js/cv.js?m=1788377158",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://stats.wp.com/e-202648.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "FirstStage",
+      "url": "https://firststage-pro.com/",
+      "final": "https://firststage-pro.com/",
+      "status": 200,
+      "htmlSHA": "6b3341538d78cd087c05232db816e53a17d2d490784c7827f22db8e210d13566",
+      "htmlBytes": 66067,
+      "inlineCSS": 0,
+      "inlineJS": 153,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://firststage-pro.com/manage/wp-content/themes/fsp-theme/assets/css/style.css?2026-11-26-16-02-46",
+          "status": 200,
+          "bytes": 257865,
+          "sha": "73c594981bf838130288c2aad1ea2071f9f9705d53898a9cb99dc46bec294a43"
+        },
+        {
+          "type": "css",
+          "url": "https://firststage-pro.com/manage/wp-content/themes/fsp-theme/assets/css/general-sans.css?2026-11-26-16-02-46",
+          "status": 200,
+          "bytes": 1297,
+          "sha": "500bb44b22f2f505a1b8b4a1f5432fdf9e8f8107545dd300b158359b3cce3187"
+        },
+        {
+          "type": "css",
+          "url": "https://firststage-pro.com/manage/wp-content/themes/fsp-theme/assets/css/terms-style.css?2026-11-26-16-02-46",
+          "status": 200,
+          "bytes": 12109,
+          "sha": "b5890e67070a96e3a5d2b41693e4f78f1313d07b508c6f0487c6e23ece7558da"
+        },
+        {
+          "type": "js",
+          "url": "https://firststage-pro.com/manage/wp-content/themes/fsp-theme/assets/js/bundle.js?2026-11-26-16-02-46",
+          "status": 200,
+          "bytes": 162156,
+          "sha": "66914efd5fb42628f5a04e5e388c547841279198e7564d0f4e048576c0f9e459"
+        },
+        {
+          "type": "js",
+          "url": "https://platform.twitter.com/widgets.js",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Nyantasia",
+      "url": "https://clan-entertainment.com/nyantasia/",
+      "final": "https://clan-entertainment.com/nyantasia/",
+      "status": 200,
+      "htmlSHA": "1c043bba27470d2d7375e375de2f64742e49fe0cb274152efb2a134fd45229ca",
+      "htmlBytes": 46028,
+      "inlineCSS": 27485,
+      "inlineJS": 1663,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://clan-entertainment.com/nyantasia/_nuxt/entry.Bxt4TtFN.css",
+          "status": 200,
+          "bytes": 4787,
+          "sha": "50469fbf461ee077e5936683f289becbb97f0cb5b7b7f3a8eaa3ff61742f92a0"
+        },
+        {
+          "type": "css",
+          "url": "https://clan-entertainment.com/nyantasia/_nuxt/Youtubebox.DXkBDXyV.css",
+          "status": 200,
+          "bytes": 1256,
+          "sha": "34ba9e7fe24fccc83371d08964ca218244273371c1acbaaf41748ef01cbc8ad1"
+        },
+        {
+          "type": "js",
+          "url": "https://use.typekit.net/wyl5qmu.js",
+          "status": 200,
+          "bytes": 86919,
+          "sha": "3fcc7968c6e7821ba83180796537fe59bdd02a541b992517ccc8c565308c3884"
+        },
+        {
+          "type": "js",
+          "url": "https://clan-entertainment.com/nyantasia/_nuxt/BefZxMKG.js",
+          "status": 200,
+          "bytes": 350132,
+          "sha": "a9c8a3a42842a78aacfb76b65de5f902885ba11552f0c90416c48a676f29de56"
+        },
+        {
+          "type": "js",
+          "url": "https://clan-entertainment.com/nyantasia/_payload.json?d64bc20d-592e-44f8-be11-78aebb7206d7",
+          "status": 200,
+          "bytes": 22953,
+          "sha": "0f59e6cda076022cdc98abf5bb2bb001ce8cbd4533975fe572be5e99de7f96ac"
+        }
+      ]
+    },
+    {
+      "name": "RKMusic",
+      "url": "https://rkmusic.jp/",
+      "final": "https://rkmusic.jp/",
+      "status": 200,
+      "htmlSHA": "a5409cd2bbd19be28790f97397927d6742692fdfa5ceca1a517afb83f59c6f13",
+      "htmlBytes": 44560,
+      "inlineCSS": 9471,
+      "inlineJS": 920,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/reset.css",
+          "status": 200,
+          "bytes": 1456,
+          "sha": "aecf3a8a31065c9383be797bd01ad64e4bdd77080abb85b7fad73b750482d9f0"
+        },
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/swiper-bundle_8.min.css",
+          "status": 200,
+          "bytes": 16494,
+          "sha": "862687167c338b90aa741e24c4b0fab71b4d11a4c578f3717e394bdba74a2dd4"
+        },
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/settings.css",
+          "status": 200,
+          "bytes": 2289,
+          "sha": "4c643712937a7b4251ced6976d9eeaa28bf80cc2aca0f59f1e0a93f889fbc58a"
+        },
+        {
+          "type": "js",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/js/swiper-bundle_8.min.js",
+          "status": 200,
+          "bytes": 143706,
+          "sha": "f645b12f27c4e9c1210d5725cfa894b86464372e7b1becbe47126a5fe82f9ade"
+        },
+        {
+          "type": "js",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/js/script.js",
+          "status": 200,
+          "bytes": 34633,
+          "sha": "f3775b0c7fd130ddef30e66cafdf5289141cb7c4dc4ca3d9f5df6a06ec8e825a"
+        },
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/common.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/pages.css",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://rkmusic.jp/wp/wp-content/themes/rk_music_official/css/animation.css",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Sinsogumi",
+      "url": "https://sinso.tokyo/sinsogumi/",
+      "final": "https://sinso.tokyo/sinsogumi/",
+      "status": 200,
+      "htmlSHA": "b8f47c6a5b50f465311b72e4a3325f7e5824cf2a96b2140648034f761d070701",
+      "htmlBytes": 46181,
+      "inlineCSS": 10163,
+      "inlineJS": 4985,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/css/sinsogumi/common.css?v2512",
+          "status": 200,
+          "bytes": 44148,
+          "sha": "e1188049fd2bce49753cbaf57e61206726cecc19c440eb7b52355d5bb801cbd0"
+        },
+        {
+          "type": "css",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/css/sinsogumi/top.css?v=202610221638",
+          "status": 200,
+          "bytes": 53738,
+          "sha": "925d4664fea654d88721e13c6049a1811699135dffca42a0abd7dac3fc675ee2"
+        },
+        {
+          "type": "js",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/js/vendor.js",
+          "status": 200,
+          "bytes": 579580,
+          "sha": "1d516bb9fd65f7b6af8250cc6b8393573a03e0d8e79f7e6c9221b09c714efdce"
+        },
+        {
+          "type": "js",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/js/sinsogumi/common.js",
+          "status": 200,
+          "bytes": 7977,
+          "sha": "023d5506c94fc3b94fe88c3cdfd8a0d3c09ef3e80b7344c6cf26b6bdfa46da28"
+        },
+        {
+          "type": "js",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/js/sinsogumi/page/top.js?v=202610221638",
+          "status": 200,
+          "bytes": 7775,
+          "sha": "bcfd2055b142e4ae03f7085fc2f12c91b26233c92c54eba1f330fd1398f7bded"
+        },
+        {
+          "type": "js",
+          "url": "https://sinso.tokyo/wp/wp-content/themes/sinso/assets/js/sinsogumi/page/families.js?v=202610221638",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://sinso.tokyo/wp/wp-content/plugins/no-right-click-images-plugin/js/no-right-click-images-frontend.js?ver=4.1",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "GEMSCOM",
+      "url": "https://gemscompany.jp/",
+      "final": "https://gemscompany.jp/",
+      "status": 200,
+      "htmlSHA": "e49ab7380d7b71693a74e79b760d8b5c51d2d80770d617e93eb0c0487eadbfa4",
+      "htmlBytes": 37552,
+      "inlineCSS": 14438,
+      "inlineJS": 4239,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css",
+          "status": 200,
+          "bytes": 3135,
+          "sha": "7adaf08052c6a6a0f8a0d0055b4f191fd07389fe41c972b69573472b2ecb406a"
+        },
+        {
+          "type": "css",
+          "url": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css",
+          "status": 200,
+          "bytes": 1776,
+          "sha": "de1e399b07289f3b0a8d35142e363e128124a1185770e214e25e58030dad48e5"
+        },
+        {
+          "type": "css",
+          "url": "https://gemscompany.jp/wp-content/themes/GEMSCOM/assets/css/style.css",
+          "status": 200,
+          "bytes": 47009,
+          "sha": "97525f52bac4d621f2810e1bc493890424ed444da54c014f15541fcd66799a47"
+        },
+        {
+          "type": "js",
+          "url": "https://kit.fontawesome.com/5309377291.js",
+          "status": 200,
+          "bytes": 16569,
+          "sha": "1983b5ba1b4564c1f68e109f86b9b1c299881a48c3ecc5509b8936ec8f312f5b"
+        },
+        {
+          "type": "js",
+          "url": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js",
+          "status": 200,
+          "bytes": 42863,
+          "sha": "0c7178cc6ca34fb18e30f070a5e7a1c287b2d7ccfcba2cfdf06e0f46eda55740"
+        },
+        {
+          "type": "js",
+          "url": "https://gemscompany.jp/wp-content/themes/GEMSCOM/assets/js/common.js",
+          "status": 200,
+          "bytes": 3708,
+          "sha": "e742fdd2a311c823763501d1c74884498b2711833f2455d1f673698af79b2b10"
+        },
+        {
+          "type": "css",
+          "url": "https://gemscompany.jp/wp-content/themes/GEMSCOM/style.min.css?ver=3.3.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://gemscompany.jp/wp-content/themes/GEMSCOM/theme.min.css?ver=3.3.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://gemscompany.jp/wp-content/themes/GEMSCOM/header-footer.min.css?ver=3.3.0",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Uniraid",
+      "url": "https://uniraid.jp/",
+      "final": "https://uniraid.jp/",
+      "status": 200,
+      "htmlSHA": "9a957518fd3124bba954d5b9e1a85c1e6d80d9ed87035c848d1ad86396eaaa63",
+      "htmlBytes": 28378,
+      "inlineCSS": 9533,
+      "inlineJS": 2415,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://uniraid.jp/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4",
+          "status": 200,
+          "bytes": 2947,
+          "sha": "4048fd0e6c44412465449ba4f5c7272349ee1574401cec755d6b8d9c0ccc28dd"
+        },
+        {
+          "type": "css",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/css/index/style.css?ver=20261126160814",
+          "status": 200,
+          "bytes": 115513,
+          "sha": "9c81506ff33f7caf3020725fd6fb045533967ca1249b2cfff2df71572557c8d7"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/common/lib.js?ver=20261126160814",
+          "status": 200,
+          "bytes": 123346,
+          "sha": "72bb7c6b3cfb2eeea6afcbdf2845458c3fe040883f70002848f98cd3bdd9a3fd"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/common/app.bundle.js?ver=20261126160814",
+          "status": 200,
+          "bytes": 28058,
+          "sha": "64767f8b353ec288c044f0565a19ac18142e7b297629b23ba9c7a90ce021dd86"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/lib/embla-carousel.umd.js",
+          "status": 200,
+          "bytes": 17925,
+          "sha": "d0ccedc18992eec748167cae3f3eead7f0142eb6c8a517972433b7e7147dce7d"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/lib/embla-carousel-fade.umd.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/lib/embla-carousel-autoplay.umd.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://uniraid.jp/wp-content/themes/uniraid/assets/js/lib/lscache.min.js?ver=20261126160814",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    },
+    {
+      "name": "Appland",
+      "url": "https://appland.co.jp/",
+      "final": "https://appland.co.jp/",
+      "status": 200,
+      "htmlSHA": "fda1fd247c63e80f6cb72de48cc47426d97c322ee4ef286f55a5a917ce0d9f1e",
+      "htmlBytes": 106114,
+      "inlineCSS": 59622,
+      "inlineJS": 3442,
+      "assets": [
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/swell-icons.css?ver=2.16.0",
+          "status": 200,
+          "bytes": 4021,
+          "sha": "04ebd8e47992517bfe492f08aa2857859a7975649e5a74ffe7eb68a2380801c1"
+        },
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/main.css?ver=2.16.0",
+          "status": 200,
+          "bytes": 83431,
+          "sha": "ca1466aed6ab2336ff8da10fe6cc57a2a5d708095d2150ceeb939d0810481458"
+        },
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/blocks.css?ver=2.16.0",
+          "status": 200,
+          "bytes": 72194,
+          "sha": "1dd212e4061af18552963c5b79b724cdd982335b234ffd8f4000d6e8dd9d468e"
+        },
+        {
+          "type": "js",
+          "url": "https://s0.wp.com/wp-content/js/bilmur.min.js?m=202648",
+          "status": 200,
+          "bytes": 13414,
+          "sha": "c10efd37e2c9f27313c2a98f88b82885f25e67b71fab5f7e3388ade515718b9c"
+        },
+        {
+          "type": "js",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/js/main.min.js?ver=2.16.0",
+          "status": 200,
+          "bytes": 16925,
+          "sha": "1554466d233815187c8ec2401a96877fedbeca5e7058d4642d7a6e615fd72b68"
+        },
+        {
+          "type": "js",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/js/front/set_mv.min.js?ver=2.16.0",
+          "status": 200,
+          "bytes": 1855,
+          "sha": "47232e16dfaba573a3141cc8ecb1f7d1e617571fffff9d3b228de01b14e36945"
+        },
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/modules/parts/footer.css?ver=2.16.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/modules/parts/main-visual--movie.css?ver=2.16.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "css",
+          "url": "https://appland.co.jp/wp-content/themes/swell/build/css/modules/page/page.css?ver=2.16.0",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://stats.wp.com/e-202648.js",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://appland.co.jp/wp-content/plugins/blocks-animation/build/animation/frontend.js?ver=5478f0c7dad146423bac",
+          "error": "name 'get' is not defined"
+        },
+        {
+          "type": "js",
+          "url": "https://appland.co.jp/wp-content/themes/swell/assets/js/plugins/lazysizes.min.js?ver=5.3.1",
+          "error": "name 'get' is not defined"
+        }
+      ]
+    }
+  ]
+}

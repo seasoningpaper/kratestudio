@@ -1,6 +1,6 @@
 import test from'node:test';import assert from'node:assert/strict';
-import{characterExitTokens,reconcileCompletedExits,completeCharacterExit}from'../src/motion-state.mjs';
-import{applyVisual}from'../src/visual-state.mjs';
+import{characterExitTokens,reconcileCompletedExits,completeCharacterExit}from'../apps/maker/src/motion-state.mjs';
+import{applyVisual}from'../apps/maker/src/visual-state.mjs';
 const json=v=>JSON.parse(JSON.stringify(v));
 const state=()=>({actors:{A:{position:'center',exit:{token:'old',eventId:'exit',remaining:100}},B:{position:'right'}}});
 test('R4: reconcile only the same completed exit, never remove other actors or mutate live state',()=>{const live=state(),tokens=characterExitTokens(live),next=json(live);assert.ok(completeCharacterExit(live,'A','old'));const before=json(live);reconcileCompletedExits(next,live,tokens);assert.deepEqual(next.actors,{B:{position:'right'}});assert.deepEqual(live,before)});

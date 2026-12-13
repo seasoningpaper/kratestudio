@@ -1,23 +1,48 @@
 import {spawnSync} from 'node:child_process';
 import {readdirSync} from 'node:fs';
+import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const all = process.argv.slice(2);
-if (all.length && (all.length !== 1 || all[0] !== '--all')) {
-  console.error('用法：npm test 或 npm run test:all'); process.exit(1);
+const args = process.argv.slice(2);
+if (args.length && (args.length !== 1 || args[0] !== '--all')) {
+  console.error('用法：npm test 或 npm run test:all');
+  process.exit(1);
 }
-// 0.41.0 replaces historical r4 release/frozen-HTML assertions with design and data preservation checks.
-// Keep archived historical tests; their old version/HTML hashes are not the current release contract.
-const files = all.length ? readdirSync(new URL('../tests/', import.meta.url))
-  .filter(f => f.endsWith('.test.mjs')).sort() : [
-  '04012-r3-public-safety.test.mjs', '04012-r3-backup-entry.test.mjs', '04012-r3-storage.test.mjs', '04012-r4-capacity.test.mjs', '0410-r3-gui.test.mjs', '0410-r4-repairs.test.mjs', '04012-r4-blocks.test.mjs', '04012-r4-player.test.mjs', '04012-r4-debug.test.mjs', '04012-r4-storage.test.mjs', '04012-r4-directory.test.mjs', '04012-r2-palette.test.mjs', '04012-r2-editor.test.mjs', '04012-r3-layout.test.mjs', '04012-r2-player.test.mjs', 'local-development.test.mjs', 'engine.test.mjs', 'p0d-dom.test.mjs',
-  '04012-control.test.mjs', '04012-role.test.mjs', '04012-operators.test.mjs',
-  '04012-stack-stability.test.mjs', 'import-package.test.mjs'
-];
-if (all.length) console.error('完整歷史測試包含多 GB 配置、Git 歷史與舊版本斷言；不是本機安裝驗收，詳 WINDOWS-SETUP.md。');
-const result = spawnSync(process.execPath,
-  ['--test', ...(all.length ? [] : ['--test-skip-pattern=^local handoff: application source, Logo, HTML and CSS remain byte-identical$']), '--test-concurrency=1', '--test-timeout=20000', ...files.map(f => 'tests/' + f)],
-  {cwd: root, stdio: 'inherit', timeout: all.length ? 300000 : 120000});
-if (result.error) console.error('測試未完成：', result.error.message);
-process.exit(result.status ?? 1);
+
+function run(files, cwd = root, timeout = 120000) {
+  const result = spawnSync(process.execPath, [
+    '--test', '--test-concurrency=2', '--test-timeout=20000',
+    ...files.map(file => resolve(root, 'tests', file)),
+  ], {cwd, stdio: 'inherit', timeout});
+  if (result.error) console.error('測試未完成：', result.error.message);
+  return result.status ?? 1;
+}
+
+if (args.length) {
+  console.error('完整歷史測試包含舊版目錄、版號、Git 歷史與大型資料斷言。');
+  const all = readdirSync(resolve(root, 'tests')).filter(file => file.endsWith('.test.mjs')).sort();
+  process.exit(run(all, root, 300000));
+}
+
+const portal = run([
+  'portal-foundation.test.mjs', 'portal-regressions.test.mjs',
+  'portal-home-intro.test.mjs', 'works-arrow-068r3.test.mjs', 'mascot-drag-064r3.test.mjs',
+  'news-network-time.test.mjs', 'weather-warning-update.test.mjs', 'weather-025.test.mjs', 'release-071r11.test.mjs', 'creator-workspace-071r13.test.mjs', 'creator-dashboard-072.test.mjs', 'creator-weather-072r2.test.mjs',
+  'qr-027.test.mjs', 'bus-028.test.mjs', 'keyboard-064.test.mjs',
+  'engine.test.mjs', 'character-merge.test.mjs', 'piano-071r3.test.mjs', 'piano-player-071r4.test.mjs', 'touch-071r6.test.mjs', 'piano-071r7.test.mjs',
+]);
+
+// The desktop-capable editor uses its separate dist-editor output.
+const games = run([
+  '../games/window-room/interface.test.mjs', '../games/window-room/village.test.mjs',
+  '../games/star-letter/interface.test.mjs', '../games/star-letter/model.test.mjs',
+]);
+
+const editor = run([
+  '04012-r2-editor.test.mjs', '04012-r3-backup-entry.test.mjs', '04012-r3-storage.test.mjs',
+  '04012-r4-blocks.test.mjs', '04012-r4-debug.test.mjs', '04012-r4-directory.test.mjs',
+  '04012-r4-player.test.mjs', '04012-r4-storage.test.mjs', 'import-package.test.mjs',
+]);
+
+process.exit(portal || games || editor);

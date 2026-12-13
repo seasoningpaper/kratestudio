@@ -1,8 +1,8 @@
 import test from'node:test';import assert from'node:assert/strict';
-import{socketType,valueDropPlan,valueDetachPlan,inputPatch}from'../src/value-sockets.mjs';
-import{serializeEvents,compileProgram}from'../src/program-files.mjs';
-import{Engine}from'../src/engine.mjs';
-import{copyCards,pasteCards}from'../src/card-clipboard.mjs';
+import{socketType,valueDropPlan,valueDetachPlan,inputPatch}from'../apps/maker/src/value-sockets.mjs';
+import{serializeEvents,compileProgram}from'../apps/maker/src/program-files.mjs';
+import{Engine}from'../apps/maker/src/engine.mjs';
+import{copyCards,pasteCards}from'../apps/maker/src/card-clipboard.mjs';
 import{setup,wait}from'./p1c-dom-harness.mjs';
 const fixture=()=>({id:'modular',settings:{},variables:{n:123},characters:[],images:[{id:'img',name:'立繪.png'}],audio:[],editorSettings:{reporterBlocks:[]},chapters:[{id:'c',events:[{id:'show',type:'character',character:'A',image:'img',position:'right',motion:'fade',motionDuration:400,wait:false,zIndex:12,custom:{keep:true}},{id:'d',type:'dialogue',name:'A',text:'後續',speed:35}]}]});
 function apply(p,plan){assert.ok(plan);for(const row of plan.patches)Object.assign(p.chapters[0].events.find(e=>e.id===row.id),row.patch);p.editorSettings.reporterBlocks=plan.reporters}

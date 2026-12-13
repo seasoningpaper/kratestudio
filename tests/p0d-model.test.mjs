@@ -1,8 +1,8 @@
 import test from'node:test';import assert from'node:assert/strict';
-import{programDefaults,compileProgram}from'../src/program-files.mjs';
-import{synchronizeWorkspace,synchronizeProgramFiles,canonicalEventSource,updateProgramFiles,planProgramApply,applyProgramResult,ensureChapterProgram}from'../src/program-sync.mjs';
-import{putVariable,deleteVariable,reconcileVariables}from'../src/variables.mjs';
-import{boundReporter,valueDropPlan}from'../src/value-sockets.mjs';import{transferStack}from'../src/stack-model.mjs';import{copyCards,pasteCards}from'../src/card-clipboard.mjs';import{deleteCards}from'../src/bulk-cards.mjs';import{Engine}from'../src/engine.mjs';
+import{programDefaults,compileProgram}from'../apps/maker/src/program-files.mjs';
+import{synchronizeWorkspace,synchronizeProgramFiles,canonicalEventSource,updateProgramFiles,planProgramApply,applyProgramResult,ensureChapterProgram}from'../apps/maker/src/program-sync.mjs';
+import{putVariable,deleteVariable,reconcileVariables}from'../apps/maker/src/variables.mjs';
+import{boundReporter,valueDropPlan}from'../apps/maker/src/value-sockets.mjs';import{transferStack}from'../apps/maker/src/stack-model.mjs';import{copyCards,pasteCards}from'../apps/maker/src/card-clipboard.mjs';import{deleteCards}from'../apps/maker/src/bulk-cards.mjs';import{Engine}from'../apps/maker/src/engine.mjs';
 const fixture=()=>({id:'sync-model',settings:{},images:[],audio:[],videos:[],variables:{主角:'小春',score:2},variableTypes:{主角:'text',score:'number'},chapters:[{id:'c',title:'第一章',events:[{id:'a',type:'dialogue',name:'{主角}',text:'原文',speed:35,custom:{keep:[1,2]}},{id:'b',type:'dialogue',text:'下句'},{id:'end',type:'end',text:'結尾'}]},{id:'other',title:'第二章',events:[{id:'j',type:'jump',targetChapter:'c',target:1}]}]});
 function draft(p,source){const file={...p.programFiles[0],source};updateProgramFiles(p,p.programFiles.map((f,i)=>i?f:file));return p.programFiles[0]}
 function drop(p,id,key,r){const plan=valueDropPlan(p,0,id,key,r);assert.ok(plan);for(const{ id,patch}of plan.patches)Object.assign(p.chapters[0].events.find(e=>e.id===id),patch);p.editorSettings={reporterBlocks:plan.reporters}}

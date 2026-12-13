@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>手機連點檢查</title>
+<body style="margin:0;display:flex;gap:24px;background:#ddd;font:16px sans-serif">
+<iframe title="合成手機390" src="/games/merge/" style="width:390px;height:960px;border:0;flex-shrink:0"></iframe>
+<aside><h1>390px 手機版連點檢查</h1><p>開始遊戲後，第一次點畫布會開始記錄。</p><button id="reset">重設記錄</button><pre id="metrics">等待點擊</pre></aside>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('#metrics');
+let active=false,last=0,start=0,deltas=[],images=0,duplicateNext=0,canvasResets=0;
+function reset(){active=false;last=start=0;deltas=[];images=duplicateNext=canvasResets=0;out.textContent='等待點擊';}
+document.querySelector('#reset').onclick=reset;
+frame.onload=()=>{
+ const win=frame.contentWindow,doc=win.document,board=doc.querySelector('#board');
+ board.addEventListener('pointerdown',()=>{if(!active){active=true;last=start=0;}});
+ new win.MutationObserver(records=>{if(active)images+=records.filter(r=>r.type==='childList').length;}).observe(doc.querySelector('#pause'),{childList:true,subtree:true});
+ new win.MutationObserver(records=>{if(active)duplicateNext+=records.filter(r=>r.attributeName==='style'&&r.oldValue===r.target.getAttribute('style')).length;}).observe(doc.querySelector('#next'),{attributes:true,attributeOldValue:true});
+ new win.MutationObserver(records=>{if(active)canvasResets+=records.filter(r=>r.attributeName==='width'||r.attributeName==='height').length;}).observe(board,{attributes:true});
+ let published=0;
+ function tick(t){if(active){if(last)deltas.push(t-last);if(!start)start=t;last=t;if(t-published>500){published=t;const sorted=[...deltas].sort((a,b)=>a-b),elapsed=t-start;out.textContent=JSON.stringify({seconds:+(elapsed/1000).toFixed(1),frames:deltas.length,fps:elapsed?+(1000*deltas.length/elapsed).toFixed(1):0,p95ms:sorted.length?+sorted[Math.floor(sorted.length*.95)].toFixed(1):0,maxMs:sorted.length?+sorted.at(-1).toFixed(1):0,over50ms:deltas.filter(n=>n>50).length,pauseImageRebuilds:images,redundantNextWrites:duplicateNext,canvasResets},null,2);}}win.requestAnimationFrame(tick);}
+ win.requestAnimationFrame(tick);
+};
+</script>

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [feature/desktop-0.41.0]
-    paths: [desktop/**, src/**, dist/**, package-lock.json, .github/workflows/desktop-windows.yml]
+    paths: [desktop/**, apps/maker/**, scripts/**, package-lock.json, .github/workflows/desktop-windows.yml]
 permissions:
   contents: read
 concurrency:
@@ -30,8 +30,6 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: 原版與桌面建置
         run: |
-          npm run build
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           npm run typecheck --prefix desktop
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           npm run build --prefix desktop

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {JSDOM,VirtualConsole} from 'jsdom';
-import {zoomAt,fitView,positions,edges} from '../src/flow-math.mjs';
+import {zoomAt,fitView,positions,edges} from '../apps/maker/src/flow-math.mjs';
 test('zoom keeps the touched world coordinate fixed and clamps the scale',()=>{const v={s:.5,x:25,y:-20},p={x:120,y:170};for(const scale of [.01,1,5]){const z=zoomAt(v,scale,p);assert.ok(z.s>=.2&&z.s<=2);assert.equal((p.x-z.x)/z.s,(p.x-v.x)/v.s);assert.equal((p.y-z.y)/z.s,(p.y-v.y)/v.s)}});
 test('fit places all nodes inside a phone viewport and branch layout has separate lanes',()=>{const es=[{type:'dialogue'},{type:'choice',options:[{target:2,text:'A'},{target:4,text:'B'}]},{type:'dialogue'},{type:'end'},{type:'dialogue'},{type:'end'}];const ps=positions(es),v=fitView(ps,390,460);assert.notEqual(ps[2].x,ps[4].x);for(const p of ps){assert.ok(p.x*v.s+v.x>=23);assert.ok(p.y*v.s+v.y>=23);assert.ok((p.x+216)*v.s+v.x<=367);assert.ok((p.y+88)*v.s+v.y<=437)}assert.equal(edges(es).filter(x=>x.from===1).length,2);assert.equal(edges(es).filter(x=>x.from===3).length,0)});
 test('mobile editing, zoom, pinch, pan, drag, persistence, and branch editing',async()=>{const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e));

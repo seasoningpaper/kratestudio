@@ -1,3 +1,34 @@
-import{readFile,readdir}from'node:fs/promises';import{join}from'node:path';import worker from'../worker/index.js';
-import{assetPath}from'./asset-path.mjs';
-let count=0;async function walk(dir){for(const entry of await readdir(dir,{withFileTypes:true})){if(['server','.openai'].includes(entry.name))continue;const file=join(dir,entry.name);if(entry.isDirectory()){await walk(file);continue}const path=assetPath('dist',file),r=await worker.fetch(new Request('https://koi.test/'+path)),actual=Buffer.from(await r.arrayBuffer());if(r.status!==200||!actual.equals(await readFile(file)))throw Error(path+' asset mismatch');count++}}await walk('dist');const root=await worker.fetch(new Request('https://koi.test/')),html=await root.text();if(!html.includes('Koi Maker 視覺化故事創作平台 0.41.0_r4'))throw Error('Wrong product/version');console.log(JSON.stringify({assetCount:count,allAssetsExact:true,rootStatus:root.status,version:'0.41.0_r4',scope:'local Worker fetch; no production/browser verification'},null,2));
+import assert from 'node:assert/strict';
+import {readdir, readFile} from 'node:fs/promises';
+import {join} from 'node:path';
+import {createRequestHandler} from './serve-local.mjs';
+const dispatch = await createRequestHandler();
+import {assetPath} from './asset-path.mjs';
+
+const root = 'dist';
+const origin = 'https://koi.test';
+let count = 0;
+
+async function verifyAssets(dir) {
+  for (const entry of await readdir(dir, {withFileTypes: true})) {
+    if (dir === root && ['server', '.openai'].includes(entry.name)) continue;
+    const file = join(dir, entry.name);
+    if (entry.isDirectory()) {
+      await verifyAssets(file);
+      continue;
+    }
+    const path = '/' + assetPath(root, file).split('/').map(encodeURIComponent).join('/');
+    const response = await dispatch(new Request(origin + path));
+    assert.equal(response.status, 200, path);
+    assert.deepEqual(Buffer.from(await response.arrayBuffer()), await readFile(file), path);
+    count++;
+  }
+}
+
+await verifyAssets(root);
+for (const [path, file] of [['/', 'index.html'], ['/maker/04012r4/local/', 'maker/04012r4/local/index.html']]) {
+  const response = await dispatch(new Request(origin + path));
+  assert.equal(response.status, 200, path);
+  assert.equal(await response.text(), await readFile(join(root, file), 'utf8'), path);
+}
+console.log(JSON.stringify({assetCount: count, allAssetsExact: true, scope: 'local Vercel static routing'}, null, 2));

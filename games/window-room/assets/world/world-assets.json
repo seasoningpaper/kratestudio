@@ -1,0 +1,1125 @@
+{
+  "license": "CC0-1.0",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "authors": [
+    "Pixel-boy",
+    "AAA"
+  ],
+  "tileSize": 16,
+  "images": {
+    "grass": {
+      "file": "grass.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        0,
+        192,
+        16,
+        16
+      ]
+    },
+    "grassDetail": {
+      "file": "grassDetail.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        32,
+        192,
+        16,
+        16
+      ]
+    },
+    "grassDark": {
+      "file": "grassDark.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        176,
+        192,
+        16,
+        16
+      ]
+    },
+    "path": {
+      "file": "path.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        16,
+        128,
+        16,
+        16
+      ]
+    },
+    "grassPathEdges": {
+      "file": "grassPathEdges.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        0,
+        112,
+        48,
+        48
+      ]
+    },
+    "tree": {
+      "file": "tree.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    "cherry": {
+      "file": "cherry.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        224,
+        0,
+        32,
+        32
+      ]
+    },
+    "treeLarge": {
+      "file": "treeLarge.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        64,
+        32,
+        64,
+        48
+      ]
+    },
+    "yellowFlower": {
+      "file": "yellowFlower.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        0,
+        176,
+        16,
+        16
+      ]
+    },
+    "pinkFlower": {
+      "file": "pinkFlower.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        48,
+        176,
+        16,
+        16
+      ]
+    },
+    "whiteFlower": {
+      "file": "whiteFlower.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        96,
+        176,
+        16,
+        16
+      ]
+    },
+    "shrub": {
+      "file": "shrub.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        0,
+        160,
+        16,
+        16
+      ]
+    },
+    "rock": {
+      "file": "rock.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        0,
+        192,
+        32,
+        32
+      ]
+    },
+    "ore": {
+      "file": "ore.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        64,
+        224,
+        16,
+        16
+      ]
+    },
+    "boulder": {
+      "file": "boulder.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        240,
+        224,
+        48,
+        48
+      ]
+    },
+    "house": {
+      "file": "house.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        0,
+        0,
+        64,
+        48
+      ]
+    },
+    "houseRed": {
+      "file": "houseRed.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        192,
+        0,
+        64,
+        48
+      ]
+    },
+    "store": {
+      "file": "store.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        256,
+        0,
+        48,
+        48
+      ]
+    },
+    "bridge": {
+      "file": "bridge.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        160,
+        240,
+        48,
+        48
+      ]
+    },
+    "water": {
+      "file": "water.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        16,
+        112,
+        16,
+        16
+      ]
+    },
+    "waterEdges": {
+      "file": "waterEdges.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        0,
+        96,
+        48,
+        48
+      ]
+    },
+    "bench": {
+      "file": "bench.png",
+      "width": 48,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        32,
+        160,
+        48,
+        16
+      ]
+    },
+    "bookshelf": {
+      "file": "bookshelf.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        128,
+        112,
+        32,
+        32
+      ]
+    },
+    "bed": {
+      "file": "bed.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        112,
+        176,
+        16,
+        32
+      ]
+    },
+    "table": {
+      "file": "table.png",
+      "width": 48,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        176,
+        16,
+        48,
+        16
+      ]
+    },
+    "lamp": {
+      "file": "lamp.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        96,
+        48,
+        16,
+        32
+      ]
+    },
+    "pottedPlant": {
+      "file": "pottedPlant.png",
+      "width": 16,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetElement.png",
+      "crop": [
+        0,
+        112,
+        16,
+        32
+      ]
+    },
+    "shore-0-0": {
+      "file": "shore-0-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        0,
+        96,
+        16,
+        16
+      ]
+    },
+    "shore-1-0": {
+      "file": "shore-1-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        16,
+        96,
+        16,
+        16
+      ]
+    },
+    "shore-2-0": {
+      "file": "shore-2-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        32,
+        96,
+        16,
+        16
+      ]
+    },
+    "shore-0-1": {
+      "file": "shore-0-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        0,
+        112,
+        16,
+        16
+      ]
+    },
+    "shore-1-1": {
+      "file": "shore-1-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        16,
+        112,
+        16,
+        16
+      ]
+    },
+    "shore-2-1": {
+      "file": "shore-2-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        32,
+        112,
+        16,
+        16
+      ]
+    },
+    "shore-0-2": {
+      "file": "shore-0-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        0,
+        128,
+        16,
+        16
+      ]
+    },
+    "shore-1-2": {
+      "file": "shore-1-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        16,
+        128,
+        16,
+        16
+      ]
+    },
+    "shore-2-2": {
+      "file": "shore-2-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        32,
+        128,
+        16,
+        16
+      ]
+    },
+    "path-edge-0-0": {
+      "file": "path-edge-0-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        0,
+        112,
+        16,
+        16
+      ]
+    },
+    "path-edge-1-0": {
+      "file": "path-edge-1-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        16,
+        112,
+        16,
+        16
+      ]
+    },
+    "path-edge-2-0": {
+      "file": "path-edge-2-0.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        32,
+        112,
+        16,
+        16
+      ]
+    },
+    "path-edge-0-1": {
+      "file": "path-edge-0-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        0,
+        128,
+        16,
+        16
+      ]
+    },
+    "path-edge-1-1": {
+      "file": "path-edge-1-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        16,
+        128,
+        16,
+        16
+      ]
+    },
+    "path-edge-2-1": {
+      "file": "path-edge-2-1.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        32,
+        128,
+        16,
+        16
+      ]
+    },
+    "path-edge-0-2": {
+      "file": "path-edge-0-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        0,
+        144,
+        16,
+        16
+      ]
+    },
+    "path-edge-1-2": {
+      "file": "path-edge-1-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        16,
+        144,
+        16,
+        16
+      ]
+    },
+    "path-edge-2-2": {
+      "file": "path-edge-2-2.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetFloor.png",
+      "crop": [
+        32,
+        144,
+        16,
+        16
+      ]
+    },
+    "houseBlue": {
+      "file": "houseBlue.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        0,
+        0,
+        64,
+        48
+      ]
+    },
+    "homeLarge": {
+      "file": "homeLarge.png",
+      "width": 64,
+      "height": 80,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        400,
+        224,
+        64,
+        80
+      ]
+    },
+    "shopBread": {
+      "file": "shopBread.png",
+      "width": 48,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        368,
+        0,
+        48,
+        48
+      ]
+    },
+    "shopFlower": {
+      "file": "shopFlower.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        304,
+        0,
+        64,
+        48
+      ]
+    },
+    "treePinkLarge": {
+      "file": "treePinkLarge.png",
+      "width": 64,
+      "height": 48,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        192,
+        32,
+        64,
+        48
+      ]
+    },
+    "stump": {
+      "file": "stump.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        64,
+        128,
+        32,
+        32
+      ]
+    },
+    "mushrooms": {
+      "file": "mushrooms.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        0,
+        176,
+        16,
+        16
+      ]
+    },
+    "fountain": {
+      "file": "fountain.png",
+      "width": 64,
+      "height": 64,
+      "source": "Backgrounds/Tilesets/TilesetWater.png",
+      "crop": [
+        64,
+        0,
+        64,
+        64
+      ]
+    },
+    "stoneSmall": {
+      "file": "stoneSmall.png",
+      "width": 16,
+      "height": 16,
+      "source": "Backgrounds/Tilesets/TilesetNature.png",
+      "crop": [
+        272,
+        272,
+        16,
+        16
+      ]
+    },
+    "fence": {
+      "file": "fence.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        160,
+        64,
+        32,
+        32
+      ]
+    },
+    "hina-walk": {
+      "file": "hina-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Princess/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "hina-idle": {
+      "file": "hina-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Princess/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "hina-face": {
+      "file": "hina-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Princess/Faceset.png",
+      "crop": null
+    },
+    "mio-walk": {
+      "file": "mio-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Woman/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "mio-idle": {
+      "file": "mio-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Woman/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "mio-face": {
+      "file": "mio-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Woman/Faceset.png",
+      "crop": null
+    },
+    "suzu-walk": {
+      "file": "suzu-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Villager4/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "suzu-idle": {
+      "file": "suzu-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Villager4/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "suzu-face": {
+      "file": "suzu-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Villager4/Faceset.png",
+      "crop": null
+    },
+    "yui-walk": {
+      "file": "yui-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Villager6/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "yui-idle": {
+      "file": "yui-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Villager6/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "yui-face": {
+      "file": "yui-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Villager6/Faceset.png",
+      "crop": null
+    },
+    "toma-walk": {
+      "file": "toma-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Villager/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "toma-idle": {
+      "file": "toma-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Villager/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "toma-face": {
+      "file": "toma-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Villager/Faceset.png",
+      "crop": null
+    },
+    "gen-walk": {
+      "file": "gen-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/OldMan/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "gen-idle": {
+      "file": "gen-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/OldMan/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "gen-face": {
+      "file": "gen-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/OldMan/Faceset.png",
+      "crop": null
+    },
+    "player-walk": {
+      "file": "player-walk.png",
+      "width": 64,
+      "height": 64,
+      "source": "Actor/Character/Villager5/SeparateAnim/Walk.png",
+      "crop": null
+    },
+    "player-idle": {
+      "file": "player-idle.png",
+      "width": 64,
+      "height": 16,
+      "source": "Actor/Character/Villager5/SeparateAnim/Idle.png",
+      "crop": null
+    },
+    "player-face": {
+      "file": "player-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Character/Villager5/Faceset.png",
+      "crop": null
+    },
+    "cat": {
+      "file": "cat.png",
+      "width": 32,
+      "height": 16,
+      "source": "Actor/Animal/Cat/SpriteSheet.png",
+      "crop": null
+    },
+    "cat-face": {
+      "file": "cat-face.png",
+      "width": 38,
+      "height": 38,
+      "source": "Actor/Animal/Cat/Faceset.png",
+      "crop": null
+    },
+    "dog": {
+      "file": "dog.png",
+      "width": 32,
+      "height": 16,
+      "source": "Actor/Animal/Dog/SpriteSheet.png",
+      "crop": null
+    },
+    "bird": {
+      "file": "bird.png",
+      "width": 32,
+      "height": 16,
+      "source": "Actor/Animal/Parrot/SpriteSheetBlue.png",
+      "crop": null
+    },
+    "wood": {
+      "file": "wood.png",
+      "width": 24,
+      "height": 24,
+      "source": "Items/Resource/Log.png",
+      "crop": null
+    },
+    "stone": {
+      "file": "stone.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Resource/Rock.png",
+      "crop": null
+    },
+    "berry": {
+      "file": "berry.png",
+      "width": 15,
+      "height": 15,
+      "source": "Items/Food/Nut.png",
+      "crop": null
+    },
+    "flower": {
+      "file": "flower.png",
+      "width": 24,
+      "height": 24,
+      "source": "Items/Resource/Plant.png",
+      "crop": null
+    },
+    "fish-item": {
+      "file": "fish-item.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Food/Fish.png",
+      "crop": null
+    },
+    "tea": {
+      "file": "tea.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Food/TeaLeaf.png",
+      "crop": null
+    },
+    "cake": {
+      "file": "cake.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Food/FortuneCookie.png",
+      "crop": null
+    },
+    "bouquet": {
+      "file": "bouquet.png",
+      "width": 24,
+      "height": 24,
+      "source": "Items/Resource/Plant.png",
+      "crop": null
+    },
+    "cookie": {
+      "file": "cookie.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Food/FortuneCookie.png",
+      "crop": null
+    },
+    "soup": {
+      "file": "soup.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Food/Noodle.png",
+      "crop": null
+    },
+    "token": {
+      "file": "token.png",
+      "width": 24,
+      "height": 24,
+      "source": "Items/Equipment/Jewelry/PendantBlue.png",
+      "crop": null
+    },
+    "coin": {
+      "file": "coin.png",
+      "width": 7,
+      "height": 7,
+      "source": "Items/Treasure/GoldCoin.png",
+      "crop": null
+    },
+    "axe": {
+      "file": "axe.png",
+      "width": 9,
+      "height": 14,
+      "source": "Items/WeaponCharacter/AxeTool/Sprite.png",
+      "crop": null
+    },
+    "pickaxe": {
+      "file": "pickaxe.png",
+      "width": 11,
+      "height": 13,
+      "source": "Items/WeaponCharacter/Pickaxe/Sprite.png",
+      "crop": null
+    },
+    "rod": {
+      "file": "rod.png",
+      "width": 10,
+      "height": 14,
+      "source": "Items/WeaponCharacter/Fishing Rod/Sprite.png",
+      "crop": null
+    },
+    "book": {
+      "file": "book.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Object/Book.png",
+      "crop": null
+    },
+    "bag": {
+      "file": "bag.png",
+      "width": 16,
+      "height": 16,
+      "source": "Items/Object/Bag.png",
+      "crop": null
+    },
+    "window-lattice": {
+      "file": "window-lattice.png",
+      "width": 64,
+      "height": 40,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "processing": "source-only nine-slice PNG composition; transparent center"
+    },
+    "window-lattice-small": {
+      "file": "window-lattice-small.png",
+      "width": 32,
+      "height": 32,
+      "source": "Backgrounds/Tilesets/TilesetHouse.png",
+      "crop": [
+        128,
+        96,
+        32,
+        32
+      ]
+    }
+  },
+  "characters": {
+    "hina": {
+      "sourceCharacter": "Princess",
+      "walk": "hina-walk",
+      "idle": "hina-idle",
+      "face": "hina-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "mio": {
+      "sourceCharacter": "Woman",
+      "walk": "mio-walk",
+      "idle": "mio-idle",
+      "face": "mio-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "suzu": {
+      "sourceCharacter": "Villager4",
+      "walk": "suzu-walk",
+      "idle": "suzu-idle",
+      "face": "suzu-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "yui": {
+      "sourceCharacter": "Villager6",
+      "walk": "yui-walk",
+      "idle": "yui-idle",
+      "face": "yui-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "toma": {
+      "sourceCharacter": "Villager",
+      "walk": "toma-walk",
+      "idle": "toma-idle",
+      "face": "toma-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "gen": {
+      "sourceCharacter": "OldMan",
+      "walk": "gen-walk",
+      "idle": "gen-idle",
+      "face": "gen-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "player": {
+      "sourceCharacter": "Villager5",
+      "walk": "player-walk",
+      "idle": "player-idle",
+      "face": "player-face",
+      "frameSize": 16,
+      "directionColumns": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      },
+      "walkFrameRows": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
