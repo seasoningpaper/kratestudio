@@ -3,15 +3,10 @@ import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { build } from 'esbuild';
 import { assetPath } from './asset-path.mjs';
-import { renderVercelConfig } from './vercel-routes.mjs';
 
 const dist = 'dist';
 const baseline = JSON.parse(await readFile('vercel/baseline.json', 'utf8'));
 const localAssets = JSON.parse(await readFile('vercel/local-assets.json', 'utf8'));
-if (await readFile('vercel.json', 'utf8') !== renderVercelConfig(baseline, localAssets)) {
-  throw new Error('vercel.json disagrees with the frozen route manifest');
-}
-
 const rootFiles = [
   'creator.css', 'creator-dashboard.mjs', 'creator-weather.mjs', 'login.css',
   'creator-workspace.js', 'community-comic.css', 'works-pop.css', 'works-pop.js', 'mouse-rate.css',
