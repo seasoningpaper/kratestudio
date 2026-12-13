@@ -1,37 +1,47 @@
 # Krate Studio
 
-正式站位於 [kratestudio.vercel.app](https://kratestudio.vercel.app/)。本專案使用 Node.js 24，網站由靜態檔案及一個 Vercel Function 組成。
+Krate Studio 是主站、KOI Maker、三款遊戲與線上鋼琴的共同專案。[開啟正式站](https://kratestudio.vercel.app/)
 
-| 目錄 | 維護內容 |
+## 在 Windows 上跑起來
+
+安裝 Git 和 Node.js **24.x**，在 PowerShell 執行以下指令。使用 `npm.cmd` 可直接執行 npm。macOS 或 Linux 請用 `npm` 取代 `npm.cmd`。
+
+```powershell
+git clone https://github.com/seasoningpaper/kratestudio.git
+cd kratestudio
+npm.cmd install
+npm.cmd run dev
+```
+
+開啟 [http://127.0.0.1:4173/](http://127.0.0.1:4173/)。`npm run dev` 會先建置再開啟預覽。修改後按 `Ctrl+C` 停止，再執行一次即可看到更新。使用既有鎖定版本重裝時，可執行 `npm.cmd ci`。
+
+## 改哪裡
+
+| 想改的內容 | 入口 |
 | --- | --- |
-| `apps/portal/` | 主站頁面、共用版面與各工具的前端模組 |
-| `apps/maker/` | 公開 Maker 0.40.12_r4 執行檔、後續編輯器原始碼、品牌素材、文件資料 |
-| `games/` | 晴花鎮、角色碰碰樂、《你是不是偷偷喜歡我呀？》及各自素材 |
-| `tools/piano/` | 鋼琴與 MIDI 播放器 |
-| `public/audio/` | Piano 與 GM 音色庫 |
-| `api/` | 時鐘、新聞、氣象、即時資訊與公開搜尋 |
-| `scripts/`、`vercel/` | 建置、驗收、Rev 304／305 網址清單與相容規則 |
+| 首頁橫幅、文案、版面與共用導航 | [`apps/portal/pages.json`](apps/portal/pages.json) 的 `/` 項目。主站圖片放在 [`apps/portal/images/`](apps/portal/images/)，首頁進場動畫在 [`home-intro.js`](apps/portal/home-intro.js)。 |
+| 首頁即時新聞 | [`news.js`](apps/portal/news.js) 控制前端顯示，[`news-server.mjs`](apps/portal/news-server.mjs) 處理新聞來源與資料。 |
+| KOI Maker | [`apps/maker/runtime/`](apps/maker/runtime/) 是現行公開的 0.40.12_r4。開發中的編輯器在 `apps/maker/editor/` 與 `apps/maker/src/`，文件產生器的資料在 `apps/maker/data/`。用 `npm.cmd run build:editor-r4` 建置獨立編輯器到 `dist-editor/`。 |
+| 晴花鎮、角色碰碰樂、戀愛遊戲 | 各自位於 [`games/window-room/`](games/window-room/)、[`games/merge/`](games/merge/) 和 [`games/star-letter/`](games/star-letter/)。從各遊戲的 `index.html` 和 `game.mjs` 找入口。新增素材放在對應遊戲目錄，並更新該遊戲的載入路徑。戀愛遊戲的本機素材在 `games/star-letter/media/`，修改現有素材時也要更新相鄰的 `media-manifest.json`。 |
+| 鋼琴、MIDI 與音色 | [`tools/piano/`](tools/piano/) 放播放與操作程式，[`public/audio/`](public/audio/) 放 Piano 和 GM 音色與清單。 |
+| API 路由 | [`api/router.js`](api/router.js) 負責分流，新聞、氣象和聊天的處理程式放在 `apps/portal/`。 |
+| 建置、舊網址與資產相容性 | [`scripts/build-vercel.mjs`](scripts/build-vercel.mjs) 產生靜態檔案。[`vercel.json`](vercel.json) 的相容規則由 [`scripts/vercel-routes.mjs`](scripts/vercel-routes.mjs) 與 [`vercel/`](vercel/) 的資料產生。調整路由時請一起更新規則來源與成品，並驗證舊網址。 |
 
-## 開發與驗收
+## 本機驗證
 
-```sh
-npm ci
-npm run dev
+在專案根目錄執行。Chromium 每台電腦首次執行瀏覽器驗證前安裝一次。
+
+```powershell
+npm.cmd test
+npm.cmd run check:assets
+npx.cmd playwright install chromium
+node scripts/verify-site.mjs
 ```
 
-在 [127.0.0.1:4173](http://127.0.0.1:4173/) 開啟本機網站。修改後重新啟動即重新建置。
+`npm test` 會先建置網站與編輯器並執行自動測試。`check:assets` 與 `verify-site.mjs` 使用先前產生的 `dist/`。只想跑瀏覽器驗證時，先執行 `npm.cmd run build`。驗證程式會自行啟動本機服務與 Chromium，檢查頁面、API、遊戲素材和舊網址。外部氣象與地理定位等服務在本機驗證使用固定測試資料。
 
-```sh
-npm test
-npm run check:assets
-npx playwright install chromium
-npm run verify:site
-```
+## 發布到 Vercel
 
-`verify:site` 會啟動本機服務及 Chromium，實測頁面與操作，逐一驗證舊網址的內容。用 `CHROMIUM_PATH` 指定現有 Chromium，或以 `KRATE_TRACE` 指定輸出請求與靜態引用記錄的路徑。外部地理定位與氣象等服務在本機測試使用固定回應。可用 `npm run verify:site -- https://網址` 測試可直接連線的部署。
+Vercel 的 `kratestudio` 專案已連到 GitHub 的 `seasoningpaper/kratestudio`。將變更推到其他分支可檢查 Preview。推送或合併至 `main` 後，Vercel 會執行 `npm run build:vercel`，建置成功後發布到 [kratestudio.vercel.app](https://kratestudio.vercel.app/)。發布後可在 Vercel 的 Deployments 核對提交與狀態。
 
-## 部署
-
-Vercel 專案使用根目錄的 `vercel.json`，執行 `npm run build:vercel` 並發布 `dist/`。它保留 Maker 舊路徑、MP3 音色網址和靜態資產別名。網站與外部服務使用的 API 應先在 Preview 驗收再部署正式版。
-
-公開 Maker 的執行檔位於 `apps/maker/runtime/`。若要建置供桌面版使用的獨立編輯器，執行 `npm run build:editor-r4`，輸出在 `dist-editor/`。桌面相關指令見 [desktop/README.md](desktop/README.md)。原 Rev 305 開發資料存於本機的 `backup/rev305-vercel-verified` 備份分支。
+`dist/` 和 `dist-editor/` 都由建置產生。請在原始碼目錄修改內容。
