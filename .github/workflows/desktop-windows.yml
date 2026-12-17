@@ -1,9 +1,6 @@
 name: Koi Maker Windows 開發驗證
 on:
   workflow_dispatch:
-  push:
-    branches: [feature/desktop-0.41.0]
-    paths: [desktop/**, apps/maker/**, scripts/**, package-lock.json, .github/workflows/desktop-windows.yml]
 permissions:
   contents: read
 concurrency:
