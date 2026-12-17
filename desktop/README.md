@@ -19,7 +19,7 @@ npm test --prefix desktop
 npm start --prefix desktop
 ```
 
-Electron 第一次安裝需要網路下載二進位程式。上述步驟在 Linux 已執行對應版本的安裝、型別檢查、建置及測試；**Windows 實機執行仍待驗**。原本網頁本機開發請參閱根目錄 `WINDOWS-SETUP.md`，不要把 `desktop/out/renderer/index.html` 當成一般網頁開啟。
+Electron 第一次安裝需要網路下載二進位程式。上述步驟在 Linux 已執行對應版本的安裝、型別檢查、建置及測試；**Windows 實機執行仍待驗**。原本網頁本機開發請參閱根目錄 `README.md`，不要把 `desktop/out/renderer/index.html` 當成一般網頁開啟。
 
 產生 Windows x64 解壓開發包：
 
